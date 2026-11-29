@@ -102,7 +102,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Avionics",
+              "prompt": "Radio Master",
               "expectation": "OFF",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -411,7 +411,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Radios, Avionics",
+              "prompt": "Radio Master",
               "expectation": "OFF",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -476,7 +476,11 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "No oil pressure in 30 seconds: shut down. Limit cranking to 30 seconds with a 2 minute rest.",
+              "prompt": "No oil pressure in 30 seconds: shut down. 25V: crank 30 sec max, 2 min rest.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "58K starter placard: crank 10 sec max, 20 sec cool, 6 tries, then 30 min.",
               "type": "ITEM_NOTE"
             },
             {
@@ -490,7 +494,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Avionics",
+              "prompt": "Radio Master",
               "expectation": "ON, SET",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -1246,7 +1250,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Radios",
+              "prompt": "Radio Master",
               "expectation": "OFF",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -1519,6 +1523,30 @@
             },
             {
               "prompt": "The OFF then ON resets the overvoltage relay. With ALT off the battery is the only power.",
+              "type": "ITEM_NOTE"
+            }
+          ]
+        },
+        {
+          "title": "Static Source Blocked",
+          "items": [
+            {
+              "prompt": "Alternate Static",
+              "expectation": "OPEN (PULL AFT)",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Cabin Vents, Storm Window",
+              "expectation": "CLOSED",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Heater, Defroster",
+              "expectation": "ON",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Per 58K placard. Expect small airspeed and altitude errors.",
               "type": "ITEM_NOTE"
             }
           ]
@@ -1935,6 +1963,35 @@
               "prompt": "Landing",
               "expectation": "POWER OFF LANDING",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            }
+          ]
+        },
+        {
+          "title": "Electric Trim Runaway",
+          "items": [
+            {
+              "prompt": "Control Wheel",
+              "expectation": "HOLD FIRMLY",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Elec Pitch Trim Switch",
+              "expectation": "PUSH OFF",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Trim",
+              "expectation": "RESET MANUALLY",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Electric Trim",
+              "expectation": "LEAVE OFF",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Switch is above the ignition key (POH Supplement 4).",
+              "type": "ITEM_NOTE"
             }
           ]
         },

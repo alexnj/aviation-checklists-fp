@@ -18,7 +18,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "N9658K: 1976, POH VB-760, MPH/knot ASI, GTN 650.",
+              "prompt": "N9658K: 1976, POH VB-760, MPH/knot ASI, GTN 650, BendixKing nav/com 2, GMA 350.",
               "type": "ITEM_NOTE"
             },
             {
@@ -143,7 +143,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Avionics",
+              "prompt": "Radio Master",
               "expectation": "OFF",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -468,9 +468,13 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Radios, Avionics",
+              "prompt": "Radio Master",
               "expectation": "OFF",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "58K placard: leave radios on, use the radio master. 25V: Radio Master switch beside the CDI.",
+              "type": "ITEM_NOTE"
             },
             {
               "prompt": "Autopilot (25V)",
@@ -557,7 +561,11 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "No oil pressure in 30 seconds: shut down. Limit cranking to 30 seconds with a 2 minute rest.",
+              "prompt": "No oil pressure in 30 seconds: shut down. 25V: crank 30 sec max, 2 min rest.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "58K Sky-Tec starter placard: crank no more than 10 seconds, allow 20 seconds to cool, up to 6 tries, then cool 30 minutes.",
               "type": "ITEM_NOTE"
             },
             {
@@ -571,7 +579,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Avionics",
+              "prompt": "Radio Master",
               "expectation": "ON, SET",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -1407,7 +1415,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Radios",
+              "prompt": "Radio Master",
               "expectation": "OFF",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -1684,6 +1692,38 @@
             },
             {
               "prompt": "The OFF then ON resets the overvoltage relay. With ALT off the battery is the only power.",
+              "type": "ITEM_NOTE"
+            }
+          ]
+        },
+        {
+          "title": "Static Source Blocked",
+          "items": [
+            {
+              "prompt": "Alternate Static",
+              "expectation": "OPEN (PULL AFT)",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Cabin Vents, Storm Window",
+              "expectation": "CLOSED",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Heater, Defroster",
+              "expectation": "ON",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Use it if airspeed, altimeter or VSI is erratic or frozen with pitot heat on. Valve: below the panel, left (POH 7.21).",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "58K placard: all cabin vents and storm window closed, heater and defroster on, pull aft to open.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "The POHs give no alternate static correction: expect small errors in airspeed and altitude.",
               "type": "ITEM_NOTE"
             }
           ]
@@ -2123,6 +2163,43 @@
             },
             {
               "prompt": "Wing fire, not POH: nav, strobe and pitot heat OFF. Slip to keep flames away from the cabin. Land ASAP.",
+              "type": "ITEM_NOTE"
+            }
+          ]
+        },
+        {
+          "title": "Electric Trim Runaway",
+          "items": [
+            {
+              "prompt": "Control Wheel",
+              "expectation": "HOLD FIRMLY",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Elec Pitch Trim Switch",
+              "expectation": "PUSH OFF",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Trim",
+              "expectation": "RESET MANUALLY",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Electric Trim",
+              "expectation": "LEAVE OFF",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "ELEC PITCH TRIM PUSH-ON/OFF switch: above the ignition key. Overpower at either wheel (POH Supplement 4).",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "A 4 second delay can cost 800 ft in a descent, 100 ft on approach (Supplement 4).",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Electric trim disconnects itself above about 143 KIAS (25V) or 165 MPH IAS (58K). Manual trim still works.",
               "type": "ITEM_NOTE"
             }
           ]
