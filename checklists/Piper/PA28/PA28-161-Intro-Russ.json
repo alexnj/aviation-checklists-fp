@@ -32,6 +32,10 @@
             {
               "prompt": "TBC: propeller model (sets static RPM) and whether an alternate static source is installed.",
               "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "TBC: electric pitch trim (POH Supplement 1). If fitted: OFF switch above the ignition key, overpower by hand.",
+              "type": "ITEM_NOTE"
             }
           ]
         },
@@ -243,7 +247,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Look in the tank. A full tank is 24 gal usable, and 17 gal is the bottom of the filler neck tab.",
+              "prompt": "A full tank is 24 gal usable, and 17 gal is the bottom of the filler neck tab.",
               "type": "ITEM_NOTE"
             },
             {
@@ -417,10 +421,6 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Lift the stall detector on the left wing leading edge: the horn should sound. The pitot head gets hot.",
-              "type": "ITEM_NOTE"
-            },
-            {
               "prompt": "All Switches",
               "expectation": "OFF",
               "type": "ITEM_CHALLENGE_RESPONSE"
@@ -475,15 +475,6 @@
               "type": "ITEM_WARNING"
             },
             {
-              "prompt": "# Primer",
-              "expectation": "3 STROKES, LOCK",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Three strokes is the club practice for N2933A. If it does not start in 5 to 10 seconds, prime and try again.",
-              "type": "ITEM_NOTE"
-            },
-            {
               "prompt": "Throttle",
               "expectation": "OPEN 1/4 INCH",
               "type": "ITEM_CHALLENGE_RESPONSE"
@@ -507,6 +498,27 @@
               "prompt": "Beacon",
               "expectation": "ON",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "# Primer",
+              "expectation": "3 STROKES, LOCK",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "3 strokes is club practice, primed last so the fuel stays atomized. No start in 5 to 10 seconds: prime and try again.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Pull the primer out slowly so it fills with fuel, push it in firmly and lock it.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "An unlocked primer leaks fuel into the engine: rough running or power loss.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Never pump the throttle before cranking: raw fuel in the intake is a fire risk on a backfire.",
+              "type": "ITEM_NOTE"
             },
             {
               "prompt": "Propeller Area",
@@ -662,7 +674,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Club practice: lean on the ground to avoid plug fouling. Full rich again before takeoff.",
+              "prompt": "Club practice: lean on the ground to avoid plug fouling. Enrich before takeoff.",
               "type": "ITEM_NOTE"
             },
             {
@@ -868,9 +880,17 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
+              "prompt": "Club practice: strobes on when crossing the hold short line, not before.",
+              "type": "ITEM_NOTE"
+            },
+            {
               "prompt": "Transponder",
               "expectation": "ALT",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Lineup: confirm the runway. The heading matches and the signs and markings agree.",
+              "type": "ITEM_NOTE"
             }
           ]
         },
@@ -910,10 +930,6 @@
               "prompt": "Climb",
               "expectation": "79 KIAS",
               "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Takeoff trim is slightly aft of neutral. Raising the nose early delays liftoff.",
-              "type": "ITEM_NOTE"
             }
           ]
         },
@@ -1071,7 +1087,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Alternate tanks: one for 1 hour after takeoff, then the other 2 hours. Fuel pump ON to switch, then OFF. Never run a tank dry.",
+              "prompt": "Alternate tanks hourly. Fuel pump ON to switch, then OFF. Never run a tank dry.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1154,7 +1170,7 @@
             },
             {
               "prompt": "Carburetor Heat",
-              "expectation": "ONLY IF ICING",
+              "expectation": "ONLY IF REQD",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -1198,6 +1214,10 @@
             },
             {
               "prompt": "Braking is most effective with flaps up and back pressure on the wheel.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Flat main tire, not POH: touch down on the good tire first and hold the flat side off with aileron.",
               "type": "ITEM_NOTE"
             }
           ]
@@ -1357,6 +1377,10 @@
               "prompt": "FPI: Tach",
               "expectation": "RECORD",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Record the tach time in the FPI tach logbook as appropriate.",
+              "type": "ITEM_NOTE"
             },
             {
               "prompt": "Master Switch",
@@ -1659,6 +1683,110 @@
           ]
         },
         {
+          "title": "Static Source Blocked",
+          "items": [
+            {
+              "prompt": "Alternate Static (TBC)",
+              "expectation": "ALTERNATE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Cabin Vents, Storm Window",
+              "expectation": "CLOSED",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Heater, Defroster",
+              "expectation": "ON",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Use it if airspeed, altimeter or VSI is erratic or frozen with pitot heat on. Valve: below the panel, left (POH 7.21).",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "TBC: the POH lists alternate static as optional. Confirm it is fitted before relying on this checklist.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Altimeter error is under 50 ft unless placarded (POH 7.21).",
+              "type": "ITEM_NOTE"
+            }
+          ]
+        },
+        {
+          "title": "Lost Communications",
+          "items": [
+            {
+              "prompt": "Mic Button",
+              "expectation": "NOT STUCK",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Audio Panel",
+              "expectation": "CORRECT RADIO",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Volume, Squelch",
+              "expectation": "UP, CHECK",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Frequency",
+              "expectation": "CORRECT",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Headset, Mic Jacks",
+              "expectation": "PLUGGED IN",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Circuit Breakers",
+              "expectation": "IN",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Still No Contact: Transponder",
+              "expectation": "7600",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Class D",
+              "expectation": "STAY OUTSIDE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Traffic Flow",
+              "expectation": "DETERMINE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Pattern",
+              "expectation": "JOIN, WATCH TOWER",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Light Signals",
+              "expectation": "ACKNOWLEDGE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Acknowledge light signals: day, rock the wings; night, flash the landing or nav lights (AIM).",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Steady green: cleared to land. Flashing green: return for landing. Steady red: give way, keep circling.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Flashing red: airport unsafe, do not land. Alternating red and green: exercise extreme caution (14 CFR 91.125).",
+              "type": "ITEM_NOTE"
+            }
+          ]
+        },
+        {
           "title": "Open Door",
           "items": [
             {
@@ -1905,6 +2033,11 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
+              "prompt": "Passengers",
+              "expectation": "BRIEF",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
               "prompt": "Doors",
               "expectation": "UNLATCH",
               "type": "ITEM_CHALLENGE_RESPONSE"
@@ -1980,6 +2113,18 @@
             },
             {
               "prompt": "Increase airspeed to help extinguish an engine fire.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Technique, not POH: if power is essential, master ON, then avionics and switches one at a time to find the short.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Cabin fire, not POH: master OFF, vents and heat closed, extinguisher, then vents open to clear smoke. Land ASAP.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Wing fire, not POH: nav, strobe and pitot heat OFF. Slip to keep flames away from the cabin. Land ASAP.",
               "type": "ITEM_NOTE"
             }
           ]

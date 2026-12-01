@@ -430,11 +430,6 @@
               "type": "ITEM_WARNING"
             },
             {
-              "prompt": "Primer",
-              "expectation": "3 STROKES, LOCK",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
               "prompt": "Throttle",
               "expectation": "OPEN 1/4 INCH",
               "type": "ITEM_CHALLENGE_RESPONSE"
@@ -460,6 +455,11 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
+              "prompt": "Primer",
+              "expectation": "3 STROKES, LOCK",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
               "prompt": "Propeller Area",
               "expectation": "CLEAR",
               "type": "ITEM_CHALLENGE_RESPONSE"
@@ -480,7 +480,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "No oil pressure in 30 seconds: shut down. Limit cranking to 30 seconds with a 2 minute rest.",
+              "prompt": "Limit cranking to 30 seconds with a 2 minute rest.",
               "type": "ITEM_NOTE"
             },
             {
@@ -604,10 +604,6 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Warm up no more than 2 minutes in warm weather, 4 in cold. Avoid prolonged idling.",
-              "type": "ITEM_NOTE"
-            },
-            {
               "prompt": "Mixture",
               "expectation": "LEAN FOR TAXI",
               "type": "ITEM_CHALLENGE_RESPONSE"
@@ -695,10 +691,6 @@
               "prompt": "Carburetor Heat",
               "expectation": "CHECK",
               "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Avoid prolonged ground operation with carburetor heat on: the air is unfiltered.",
-              "type": "ITEM_NOTE"
             },
             {
               "prompt": "Electric Fuel Pump",
@@ -980,10 +972,6 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Normal cruise is 55% to 75% power.",
-              "type": "ITEM_NOTE"
-            },
-            {
               "prompt": "Mixture",
               "expectation": "FULL RICH ABOVE 75%",
               "type": "ITEM_CHALLENGE_RESPONSE"
@@ -998,7 +986,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Alternate tanks: one for 1 hour after takeoff, then the other 2 hours. Fuel pump ON to switch, then OFF. Never run a tank dry.",
+              "prompt": "Alternate tanks hourly. Fuel pump ON to switch, then OFF. Never run a tank dry.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1081,12 +1069,8 @@
             },
             {
               "prompt": "Carburetor Heat",
-              "expectation": "ONLY IF ICING",
+              "expectation": "ONLY IF REQD",
               "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Heat reduces power, which matters in a go around. Full throttle with heat on can cause detonation.",
-              "type": "ITEM_NOTE"
             }
           ]
         },
@@ -1274,6 +1258,10 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
+              "prompt": "Record the tach time in the FPI tach logbook as appropriate.",
+              "type": "ITEM_NOTE"
+            },
+            {
               "prompt": "Master Switch",
               "expectation": "OFF",
               "type": "ITEM_CHALLENGE_RESPONSE"
@@ -1426,10 +1414,6 @@
               "prompt": "Power Off Landing",
               "expectation": "BE READY",
               "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Complete loss may be oil exhaustion or a bad gauge. The engine may stop suddenly.",
-              "type": "ITEM_NOTE"
             }
           ]
         },
@@ -1566,6 +1550,90 @@
             {
               "prompt": "Overload means alternator output over 20 amps above known load. ALT ON with BATT OFF only for an electrical failure.",
               "type": "ITEM_NOTE"
+            }
+          ]
+        },
+        {
+          "title": "Static Source Blocked",
+          "items": [
+            {
+              "prompt": "Alternate Static (TBC)",
+              "expectation": "ALTERNATE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Cabin Vents, Storm Window",
+              "expectation": "CLOSED",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Heater, Defroster",
+              "expectation": "ON",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "If fitted (TBC). Altimeter error under 50 ft unless placarded (POH 7.21).",
+              "type": "ITEM_NOTE"
+            }
+          ]
+        },
+        {
+          "title": "Lost Communications",
+          "items": [
+            {
+              "prompt": "Mic Button",
+              "expectation": "NOT STUCK",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Audio Panel",
+              "expectation": "CORRECT RADIO",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Volume, Squelch",
+              "expectation": "UP, CHECK",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Frequency",
+              "expectation": "CORRECT",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Headset, Mic Jacks",
+              "expectation": "PLUGGED IN",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Circuit Breakers",
+              "expectation": "IN",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Still No Contact: Transponder",
+              "expectation": "7600",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Class D",
+              "expectation": "STAY OUTSIDE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Traffic Flow",
+              "expectation": "DETERMINE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Pattern",
+              "expectation": "JOIN, WATCH TOWER",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Light Signals",
+              "expectation": "ACKNOWLEDGE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
             }
           ]
         },
@@ -1813,6 +1881,11 @@
             {
               "prompt": "Seat Belts, Harness",
               "expectation": "TIGHT",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Passengers",
+              "expectation": "BRIEF",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {

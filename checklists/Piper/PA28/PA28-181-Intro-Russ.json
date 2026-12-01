@@ -1220,7 +1220,7 @@
             },
             {
               "prompt": "Carburetor Heat",
-              "expectation": "ONLY IF ICING",
+              "expectation": "ONLY IF REQD",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -1435,6 +1435,14 @@
               "prompt": "FPI: Tach",
               "expectation": "RECORD",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "25V tach hours: hold the Hours (L) button on the Horizon digital tachometer and read the display.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "58K tach hours: read the hour counter on the tachometer face.",
+              "type": "ITEM_NOTE"
             },
             {
               "prompt": "Master Switch",
