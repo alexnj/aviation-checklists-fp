@@ -127,6 +127,15 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
+              "prompt": "Tach Hours",
+              "expectation": "READ",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "25V: hold Hours (L) on the Horizon digital tach. 58K: hour counter on the tachometer.",
+              "type": "ITEM_NOTE"
+            },
+            {
               "prompt": "Fuel Quantity",
               "expectation": "CHECK",
               "type": "ITEM_CHALLENGE_RESPONSE"

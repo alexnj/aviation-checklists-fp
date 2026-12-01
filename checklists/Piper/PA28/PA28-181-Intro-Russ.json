@@ -172,6 +172,19 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
+              "prompt": "Tach Hours",
+              "expectation": "READ",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "25V tach hours: hold the Hours (L) button on the Horizon digital tachometer and read the display.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "58K tach hours: read the hour counter on the tachometer face.",
+              "type": "ITEM_NOTE"
+            },
+            {
               "prompt": "Fuel Quantity",
               "expectation": "CHECK",
               "type": "ITEM_CHALLENGE_RESPONSE"
