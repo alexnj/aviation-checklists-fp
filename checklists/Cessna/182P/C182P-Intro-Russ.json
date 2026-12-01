@@ -1581,6 +1581,10 @@
               "expectation": "RECORD"
             },
             {
+              "prompt": "Tach hours: hold the Hours (L) button on the Horizon digital tachometer and read the display.",
+              "type": "ITEM_NOTE"
+            },
+            {
               "prompt": "Master Switch",
               "expectation": "OFF",
               "type": "ITEM_CHALLENGE_RESPONSE"

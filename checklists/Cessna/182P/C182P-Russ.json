@@ -1432,6 +1432,10 @@
               "expectation": "RECORD"
             },
             {
+              "prompt": "Tach hours: hold Hours (L) on the Horizon digital tach.",
+              "type": "ITEM_NOTE"
+            },
+            {
               "prompt": "Master Switch",
               "expectation": "OFF",
               "type": "ITEM_CHALLENGE_RESPONSE"
