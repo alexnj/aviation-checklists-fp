@@ -1258,7 +1258,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Record the tach time in the FPI tach logbook as appropriate.",
+              "prompt": "Record the tach time in the FPI tach logbook.",
               "type": "ITEM_NOTE"
             },
             {
