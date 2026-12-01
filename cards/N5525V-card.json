@@ -250,7 +250,7 @@
           "Securing Airplane|Mixture => Mixture – Idle Cutoff",
           "Securing Airplane|Ignition => Ignition – Off, Key Out",
           "Securing Airplane|FPI: Keys => FPI: Keys – On Dash",
-          "Securing Airplane|FPI: Tach => FPI: Tach – Record",
+          "Securing Airplane|FPI: Tach => FPI: Tach – Hold L, Record",
           "Securing Airplane|Master Switch => Master – Off",
           "Securing Airplane|Control Lock => Control Lock – Belt (POH)",
           "Securing Airplane|Oil Level => Oil Level – Check, 2 Qt Spare"

@@ -313,7 +313,7 @@
           "Securing Airplane|Mixture => Mixture – Idle Cutoff",
           "Securing Airplane|Ignition Switch~2 => Ignition – Off, Key Out",
           "Securing Airplane|FPI: Keys => FPI: Keys – On Dash",
-          "Securing Airplane|FPI: Tach (Hold L Button) => FPI: Tach – Record",
+          "Securing Airplane|FPI: Tach (Hold L Button) => FPI: Tach – Hold L, Record",
           "Securing Airplane|Master Switch => Master – Off",
           "Securing Airplane|Control Lock => Control Lock – Install",
           "Securing Airplane|Cabin Door => Cabin Door – Lock"

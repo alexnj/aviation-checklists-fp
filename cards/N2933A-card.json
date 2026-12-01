@@ -76,12 +76,12 @@
         "head": "START",
         "color": "green",
         "lines": [
-          "Cold Start|Primer => Primer – 3 Strokes, Lock",
           "Cold Start|Throttle~1 => Throttle – Open 1/4 Inch",
           "Cold Start|Master Switch => Master Switch – On",
           "Cold Start|Electric Fuel Pump~1 => Electric Fuel Pump – On",
           "Cold Start|Mixture => Mixture – Full Rich",
           "Cold Start|Beacon => Beacon – On",
+          "Cold Start|Primer => Primer – 3 Strokes, Lock",
           "Cold Start|Propeller Area => Propeller Area – Clear",
           "Cold Start|Starter => Starter – Engage",
           "Cold Start|Throttle~2 => Throttle – Adjust, 800 RPM",
@@ -312,6 +312,7 @@
           "Power Off Landing|Fuel Selector => Fuel Selector – Off",
           "Power Off Landing|Mixture => Mixture – Idle Cutoff",
           "Power Off Landing|Seat Belts, Harness => Seat Belts, Harness – Tight",
+          "Power Off Landing|Passengers => Passengers – Brief",
           "Power Off Landing|Doors => Doors – Unlatch"
         ]
       }
