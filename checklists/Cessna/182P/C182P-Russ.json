@@ -45,6 +45,10 @@
               "type": "ITEM_PLAINTEXT"
             },
             {
+              "prompt": "VS, VS0 are estimates: the manual gives stall speeds in CAS only.",
+              "type": "ITEM_NOTE"
+            },
+            {
               "prompt": "VR 60",
               "type": "ITEM_PLAINTEXT"
             },

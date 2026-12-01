@@ -58,6 +58,10 @@
               "type": "ITEM_PLAINTEXT"
             },
             {
+              "prompt": "VS and VS0 are estimates: the manual gives stall speeds only as calibrated airspeed.",
+              "type": "ITEM_NOTE"
+            },
+            {
               "prompt": "The needle reads far below the arc at the stall. Do not use the arc bottom as the stall speed. The horn sounds 5 to 10 MPH above the stall.",
               "type": "ITEM_NOTE"
             },
@@ -94,7 +98,7 @@
               "type": "ITEM_PLAINTEXT"
             },
             {
-              "prompt": "VX 70, VA 104 at 2,000 lb and crosswind 17 come from the FPI checkout sheet (rev. 11/18/2026), not from the 1975 owner's manual. Stall figures are indicated, worked from the manual's stall and airspeed correction tables.",
+              "prompt": "VX 70, VA 104 at 2,000 lb and crosswind 17 come from the FPI checkout sheet (rev. 11/18/2026), not from the 1975 owner's manual.",
               "type": "ITEM_NOTE"
             }
           ]
