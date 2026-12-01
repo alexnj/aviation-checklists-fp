@@ -177,7 +177,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "25V tach hours: hold the Hours (L) button on the Horizon digital tachometer and read the display.",
+              "prompt": "25V tach: hold Hours (L) to see whole hours. On release the fraction shows for 5 seconds (P-1000 manual).",
               "type": "ITEM_NOTE"
             },
             {
@@ -1450,7 +1450,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "25V tach hours: hold the Hours (L) button on the Horizon digital tachometer and read the display.",
+              "prompt": "25V tach: hold Hours (L) to see whole hours. On release the fraction shows for 5 seconds (P-1000 manual).",
               "type": "ITEM_NOTE"
             },
             {

@@ -1379,7 +1379,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Record the tach time in the FPI tach logbook.",
+              "prompt": "Tach hours: read the hour counter on the tachometer face. The last two digits are tenths and hundredths.",
               "type": "ITEM_NOTE"
             },
             {
