@@ -30,10 +30,6 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Club rule: a private pilot certificate is required to fly N5525V.",
-              "type": "ITEM_NOTE"
-            },
-            {
               "prompt": "N5525V: AutoControl IIIB (roll only). Max 149 KIAS; OFF for takeoff and landing (POH Supplement 3).",
               "type": "ITEM_NOTE"
             },
@@ -258,7 +254,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Look in the tank: 24 gal usable per side when full.",
+              "prompt": "24 gal usable per side when full.",
               "type": "ITEM_NOTE"
             },
             {
@@ -432,10 +428,6 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Lift the stall detector on the left wing leading edge: the horn should sound. The pitot head gets hot.",
-              "type": "ITEM_NOTE"
-            },
-            {
               "prompt": "All Switches",
               "expectation": "OFF",
               "type": "ITEM_CHALLENGE_RESPONSE"
@@ -542,10 +534,6 @@
             },
             {
               "prompt": "Never pump the throttle before cranking: raw fuel in the intake is a fire risk on a backfire.",
-              "type": "ITEM_NOTE"
-            },
-            {
-              "prompt": "A common habit, even among experienced pilots. Break it: the primer is there for a reason.",
               "type": "ITEM_NOTE"
             },
             {
@@ -718,16 +706,12 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Warm up no more than 2 minutes in warm weather, 4 in cold. Avoid prolonged idling.",
-              "type": "ITEM_NOTE"
-            },
-            {
               "prompt": "Mixture",
               "expectation": "LEAN FOR TAXI",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Club practice: lean on the ground to avoid plug fouling. Enrich again before takeoff.",
+              "prompt": "Club practice: lean on the ground to avoid plug fouling. Enrich before takeoff.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1000,10 +984,6 @@
             {
               "prompt": "Rotate speed depends on weight. VB-790 text gives 48 to 53 KIAS; VB-760 and the VB-790 checklist give 52 to 65.",
               "type": "ITEM_NOTE"
-            },
-            {
-              "prompt": "Takeoff trim is slightly aft of neutral. Raising the nose early delays liftoff.",
-              "type": "ITEM_NOTE"
             }
           ]
         },
@@ -1148,7 +1128,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Alternate tanks (VB-790: 1 hour, then 2 hours; VB-760: hourly). Fuel pump ON to switch, then OFF. Never run a tank dry.",
+              "prompt": "Alternate tanks hourly. Fuel pump ON to switch, then OFF. Never run a tank dry.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1174,10 +1154,6 @@
               "prompt": "Airspeed",
               "expectation": "BELOW YELLOW ARC",
               "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "VB-790 descent: 2500 RPM, mixture rich, 126 KIAS (checklist page, 1984; 122 in 4.28 text). VB-760 has none.",
-              "type": "ITEM_NOTE"
             },
             {
               "prompt": "Mixture",
@@ -1836,10 +1812,6 @@
             },
             {
               "prompt": "AutoControl IIIB: rocker OFF or pull the AP breaker (25V S/N is in range). Overpower at either wheel (Supplement 3).",
-              "type": "ITEM_NOTE"
-            },
-            {
-              "prompt": "A 3 second delay can give 45° bank and 180 ft lost; on approach, 1 second gives 18° and 10 ft.",
               "type": "ITEM_NOTE"
             }
           ]
