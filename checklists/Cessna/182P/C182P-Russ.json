@@ -119,6 +119,15 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
+              "prompt": "Tach Hours",
+              "expectation": "READ",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Tach hours: hold Hours (L) on the Horizon digital tach.",
+              "type": "ITEM_NOTE"
+            },
+            {
               "prompt": "AUX INST AIR",
               "expectation": "OFF",
               "type": "ITEM_CHALLENGE_RESPONSE"
