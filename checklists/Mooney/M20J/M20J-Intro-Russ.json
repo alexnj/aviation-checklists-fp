@@ -2025,8 +2025,12 @@
           ]
         },
         {
-          "title": "Propeller Overspeed",
+          "title": "*** Propeller Overspeed ***",
           "items": [
+                        {
+              "prompt": "MEMORY ITEMS",
+              "type": "ITEM_TITLE"
+            },
             {
               "prompt": "Throttle",
               "expectation": "RETARD",
@@ -2041,6 +2045,10 @@
               "prompt": "Propeller",
               "expectation": "DECREASE (SET IF ANY CONTROL AVAILABLE)",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "CONFIRM, THEN CONTINUE",
+              "type": "ITEM_TITLE"
             },
             {
               "prompt": "Airspeed",
@@ -2175,8 +2183,16 @@
       "category": "emergency",
       "checklists": [
         {
-          "title": "Engine Failure During T/O Roll",
+          "title": "*** Engine Failure During T/O Roll ***",
           "items": [
+                                                {
+                          "prompt": "*** marks a memory checklist. Fly the MEMORY ITEMS from memory, then confirm them with the checklist and continue.",
+                          "type": "ITEM_NOTE"
+                        },
+                        {
+              "prompt": "MEMORY ITEMS",
+              "type": "ITEM_TITLE"
+            },
             {
               "prompt": "Throttle",
               "expectation": "CLOSED",
@@ -2186,6 +2202,10 @@
               "prompt": "Brakes",
               "expectation": "MAXIMUM",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "CONFIRM, THEN CONTINUE",
+              "type": "ITEM_TITLE"
             },
             {
               "prompt": "Fuel Selector",
@@ -2215,8 +2235,12 @@
           ]
         },
         {
-          "title": "Engine Failure After Takeoff",
+          "title": "*** Engine Failure After Takeoff ***",
           "items": [
+                        {
+              "prompt": "MEMORY ITEMS",
+              "type": "ITEM_TITLE"
+            },
             {
               "prompt": "Airspeed",
               "expectation": "LOWER NOSE, 91 KIAS (BEST GLIDE, MAX GROSS)",
@@ -2251,6 +2275,10 @@
               "prompt": "Boost Pump",
               "expectation": "ON (HIGH)",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "CONFIRM, THEN CONTINUE",
+              "type": "ITEM_TITLE"
             },
             {
               "prompt": "If Engine Does Not Restart - Power Off Landing:",
@@ -2308,8 +2336,12 @@
           ]
         },
         {
-          "title": "Engine Failure In Flight - Restart",
+          "title": "*** Engine Failure In Flight - Restart ***",
           "items": [
+                        {
+              "prompt": "MEMORY ITEMS",
+              "type": "ITEM_TITLE"
+            },
             {
               "prompt": "Airspeed",
               "expectation": "91 KIAS (BEST GLIDE, MAX GROSS)",
@@ -2344,6 +2376,10 @@
               "prompt": "Ignition Switch",
               "expectation": "CHECK ON BOTH (START IF PROPELLER STOPPED)",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "CONFIRM, THEN CONTINUE",
+              "type": "ITEM_TITLE"
             },
             {
               "prompt": "Mixture",
@@ -2382,9 +2418,9 @@
           ]
         },
         {
-          "title": "Forced Landing Without Power",
+          "title": "*** Forced Landing Without Power ***",
           "items": [
-            {
+                        {
               "prompt": "Airspeed",
               "expectation": "91 KIAS (BEST GLIDE, MAX GROSS)",
               "type": "ITEM_CHALLENGE_RESPONSE"
@@ -2408,6 +2444,10 @@
               "prompt": "Seat Belts & Shoulder Harnesses",
               "expectation": "SECURE",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "MEMORY ITEMS",
+              "type": "ITEM_TITLE"
             },
             {
               "prompt": "Fuel Selector",
@@ -2456,8 +2496,12 @@
           ]
         },
         {
-          "title": "Engine Fire In Flight",
+          "title": "*** Engine Fire In Flight ***",
           "items": [
+                        {
+              "prompt": "MEMORY ITEMS",
+              "type": "ITEM_TITLE"
+            },
             {
               "prompt": "Fuel Selector",
               "expectation": "OFF",
@@ -2505,8 +2549,12 @@
           ]
         },
         {
-          "title": "Electrical / Cabin Fire",
+          "title": "*** Electrical / Cabin Fire ***",
           "items": [
+                        {
+              "prompt": "MEMORY ITEMS",
+              "type": "ITEM_TITLE"
+            },
             {
               "prompt": "Master Switch",
               "expectation": "OFF",
@@ -2535,6 +2583,10 @@
               "prompt": "Heating Controls",
               "expectation": "CLOSED (CONTROL FORWARD)",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "CONFIRM, THEN CONTINUE",
+              "type": "ITEM_TITLE"
             },
             {
               "prompt": "Fire Extinguisher",
@@ -2646,12 +2698,20 @@
             {
               "prompt": "A tripped main alternator circuit breaker can only be caused by a shorted alternator circuit and cannot be corrected by resetting the breaker. Verify by attempting to reset it no more than once. If that fails, pull the alternator field breaker, turn off all non-essential electrical equipment and terminate the flight as soon as practical.",
               "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Battery power could be depleted within 10 to 15 minutes, depending on load.",
+              "type": "ITEM_NOTE"
             }
           ]
         },
         {
-          "title": "Engine Fire On Ground",
+          "title": "*** Engine Fire On Ground ***",
           "items": [
+                        {
+              "prompt": "MEMORY ITEMS",
+              "type": "ITEM_TITLE"
+            },
             {
               "prompt": "Mixture",
               "expectation": "IDLE CUTOFF (FULL AFT)",
@@ -2839,11 +2899,23 @@
           ]
         },
         {
-          "title": "Spin Recovery",
+          "title": "*** Spin Recovery ***",
           "items": [
-            {
+                        {
               "prompt": "Intentional spins are prohibited. Up to 2,000 feet of altitude may be lost in a one-turn spin and recovery.",
               "type": "ITEM_WARNING"
+            },
+            {
+              "prompt": "Mooney POH order differs from PARE: rudder and wheel first, then ailerons and throttle.",
+              "type": "ITEM_WARNING"
+            },
+            {
+              "prompt": "PARE (Power, Ailerons, Rudder, Elevator) is the common memory aid. Fly the actions in the POH order below.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "MEMORY ITEMS",
+              "type": "ITEM_TITLE"
             },
             {
               "prompt": "Rudder",
