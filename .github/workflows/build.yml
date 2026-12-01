@@ -5,6 +5,12 @@ on:
     branches:
       - main
   pull_request:
+  workflow_dispatch:
+    inputs:
+      only:
+        description: 'Build one aircraft: folder under checklists/, e.g. Mooney/M20J or Piper/PA28. Leave blank for all.'
+        required: false
+        default: ''
 
 permissions:
   contents: write
@@ -13,6 +19,9 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
+    env:
+      ONLY: ${{ inputs.only }}
+      CHECKLIST_DIR: ${{ inputs.only != '' && format('checklists/{0}', inputs.only) || 'checklists' }}
 
     steps:
       - name: Checkout current repository
@@ -28,7 +37,8 @@ jobs:
 
       - name: Stamp copyright, revision and build into each checklist
         run: |
-          for f in $(find checklists -name '*.json'); do
+          test -d "$CHECKLIST_DIR" || { echo "No folder $CHECKLIST_DIR"; exit 1; }
+          for f in $(find "$CHECKLIST_DIR" -name '*.json'); do
             d=$(git log -1 --format=%cs -- "$f")
             n=$(git rev-list --count HEAD -- "$f")
             jq --arg d "$d" --arg n "$n" --arg s "$BUILD_STAMP" --arg dr "$DRAFT_LABEL" '
@@ -45,6 +55,7 @@ jobs:
         uses: alexnj/aviation-checklist-compiler-action@main
         with:
           create_release: false
+          checklists_directory: ${{ env.CHECKLIST_DIR }}
           formats: 4col,csv,ace,gplt,fmd
 
       - name: Build half-letter checklist cards (PDF)
@@ -52,6 +63,8 @@ jobs:
           npm install --no-save pdfkit@0.20.2
           mkdir -p output-release
           for s in cards/*-card.json; do
+            # with ONLY set, build just the cards whose source checklist is in that folder
+            if [ -n "$ONLY" ] && ! jq -r .source "$s" | grep -q "checklists/$ONLY/"; then continue; fi
             node cards/make-card.js "$s" "output-release/$(basename "$s" .json).pdf"
           done
 
