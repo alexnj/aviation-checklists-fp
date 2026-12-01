@@ -179,7 +179,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Tach time: EIS outer knob to the Summary page, Timers, TACH. It should match the last logbook entry.",
+              "prompt": "Tach time: EIS outer knob to the Summary page, Timers, TACH.",
               "type": "ITEM_NOTE"
             },
             {
