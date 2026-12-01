@@ -40,6 +40,14 @@
             {
               "prompt": "N5525V GPS steering: A/P SEL switch to GPS, autopilot in HDG mode (DAC GDC31 AFMS).",
               "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "25V: left roller wheel is nav lights, right is panel lights. Wingtip lights: STEADY/OFF/PULSE switch (high current draw).",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "25V: the oil cooler winterization placard is legacy. No plate is fitted.",
+              "type": "ITEM_NOTE"
             }
           ]
         },
@@ -512,6 +520,10 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
+              "prompt": "Beacon is the left half of the split beacon/strobe rocker. Leave strobes off on the ramp (placard).",
+              "type": "ITEM_NOTE"
+            },
+            {
               "prompt": "Primer",
               "expectation": "3-4 STROKES, LOCK",
               "type": "ITEM_CHALLENGE_RESPONSE"
@@ -561,11 +573,11 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "No oil pressure in 30 seconds: shut down. 25V: crank 30 sec max, 2 min rest.",
+              "prompt": "No oil pressure in 30 seconds: shut down.",
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "58K Sky-Tec starter placard: crank no more than 10 seconds, allow 20 seconds to cool, up to 6 tries, then cool 30 minutes.",
+              "prompt": "Sky-Tec starters (placard): crank 10 seconds max, cool 20 seconds between tries, up to 6 tries, then cool 30 minutes.",
               "type": "ITEM_NOTE"
             },
             {
@@ -936,6 +948,10 @@
               "prompt": "Lights",
               "expectation": "ON",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Club practice: strobes on when crossing the hold short line, not before. Placard: off near other aircraft.",
+              "type": "ITEM_NOTE"
             },
             {
               "prompt": "Transponder",

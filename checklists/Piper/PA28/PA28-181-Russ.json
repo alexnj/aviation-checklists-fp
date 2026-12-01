@@ -476,11 +476,11 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "No oil pressure in 30 seconds: shut down. 25V: crank 30 sec max, 2 min rest.",
+              "prompt": "No oil pressure in 30 seconds: shut down.",
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "58K starter placard: crank 10 sec max, 20 sec cool, 6 tries, then 30 min.",
+              "prompt": "Sky-Tec placard: crank 10 sec max, 20 sec cool, 6 tries, then 30 min.",
               "type": "ITEM_NOTE"
             },
             {
