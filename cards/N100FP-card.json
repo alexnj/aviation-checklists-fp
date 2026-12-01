@@ -11,6 +11,7 @@
         "lines": [
           "Preflight Inspection|Wx, W&B, Performance => Wx · W&B · Performance",
           "Preflight Inspection|Documents (ARROW) => Papers – ARROW",
+          "Preflight Inspection|Tach Hours => Tach – Hold L, Read",
           "Preflight Inspection|Control Lock => Control Lock – Remove",
           "Preflight Inspection|Master Switch~1 => Master – On",
           "Preflight Inspection|AUX INST AIR => AUX INST AIR – Off",

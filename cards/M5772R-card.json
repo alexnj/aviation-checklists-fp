@@ -55,6 +55,7 @@
         "lines": [
           "Preflight Inspection|Control Wheel Lock => Control Lock – Remove",
           "Preflight Inspection|Documents (ARROW) => Papers – ARROW",
+          "Preflight Inspection|Tach Hours => Tach – Hold L, Read",
           "Preflight Inspection|Ignition Switch => Ignition – Off",
           "Preflight Inspection|Landing Gear Switch => Gear Sw – Down (Pull Out)",
           "Preflight Inspection|Master Switch~1 => Master – On",

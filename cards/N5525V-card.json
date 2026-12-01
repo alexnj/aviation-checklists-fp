@@ -37,7 +37,8 @@
           "Preflight Inspection|Flaps, Trim => Flaps · Trim – Check",
           "Preflight Inspection|Pitot, Static Drains => Pitot · Static Drains",
           "Preflight Inspection|Spare Oil (2 qt) => Spare Oil – 2 Qt",
-          "Preflight Inspection|FPI Tach Logbook => FPI Tach Log – Check"
+          "Preflight Inspection|FPI Tach Logbook => FPI Tach Log – Check",
+          "Preflight Inspection|Tach Hours => Tach – Hold L, Read"
         ]
       },
       {
