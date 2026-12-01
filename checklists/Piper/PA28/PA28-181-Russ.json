@@ -476,10 +476,6 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "No oil pressure in 30 seconds: shut down.",
-              "type": "ITEM_NOTE"
-            },
-            {
               "prompt": "Sky-Tec placard: crank 10 sec max, 20 sec cool, 6 tries, then 30 min.",
               "type": "ITEM_NOTE"
             },
@@ -609,10 +605,6 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Warm up no more than 2 minutes in warm weather, 4 in cold. Avoid prolonged idling.",
-              "type": "ITEM_NOTE"
-            },
-            {
               "prompt": "Mixture",
               "expectation": "LEAN FOR TAXI",
               "type": "ITEM_CHALLENGE_RESPONSE"
@@ -700,10 +692,6 @@
               "prompt": "Carburetor Heat",
               "expectation": "CHECK",
               "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Avoid prolonged ground operation with carburetor heat on: the air is unfiltered.",
-              "type": "ITEM_NOTE"
             },
             {
               "prompt": "Electric Fuel Pump",
@@ -986,20 +974,12 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Normal max cruise is 75% power.",
-              "type": "ITEM_NOTE"
-            },
-            {
               "prompt": "Mixture",
               "expectation": "LEAN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Lean above 5,000 ft, or lower at 75% power or less. Lean until rough, then enrich until smooth. In doubt below 5,000 ft: full rich.",
-              "type": "ITEM_NOTE"
-            },
-            {
-              "prompt": "Alternate tanks (VB-790: 1 hour, then 2 hours; VB-760: hourly). Fuel pump ON to switch, then OFF. Never run a tank dry.",
+              "prompt": "Alternate tanks hourly. Fuel pump ON to switch, then OFF. Never run a tank dry.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1087,12 +1067,8 @@
             },
             {
               "prompt": "Carburetor Heat",
-              "expectation": "ONLY IF ICING",
+              "expectation": "ONLY IF REQD",
               "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Heat reduces power, which matters in a go around. Full throttle with heat on can cause detonation.",
-              "type": "ITEM_NOTE"
             }
           ]
         },
@@ -1432,10 +1408,6 @@
               "prompt": "Power Off Landing",
               "expectation": "BE READY",
               "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Complete loss may be oil exhaustion or a bad gauge. The engine may stop suddenly.",
-              "type": "ITEM_NOTE"
             }
           ]
         },
@@ -1631,10 +1603,6 @@
             },
             {
               "prompt": "Rocker OFF or pull the AP breaker. Overpower at either wheel (POH Supplement 3).",
-              "type": "ITEM_NOTE"
-            },
-            {
-              "prompt": "A 3 second delay can give 45° bank and 180 ft lost; on approach, 1 second gives 18° and 10 ft.",
               "type": "ITEM_NOTE"
             }
           ]
