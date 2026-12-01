@@ -57,6 +57,10 @@
               "type": "ITEM_PLAINTEXT"
             },
             {
+              "prompt": "Manual obstacle climb: flaps 20° at 60 MPH IAS (Section 1, Fig. 6-3).",
+              "type": "ITEM_NOTE"
+            },
+            {
               "prompt": "VY 89 (85 at 10,000 ft)",
               "type": "ITEM_PLAINTEXT"
             },
