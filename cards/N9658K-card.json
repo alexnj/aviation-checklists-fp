@@ -101,11 +101,12 @@
           "Cold Start|Primer => Primer – 3-4 Strokes, Lock",
           "Cold Start|Propeller Area => Propeller Area – Clear",
           "Cold Start|Starter => Starter – Engage",
+          "!Crank 10s Max, Cool 20s",
           "Cold Start|Throttle~2 => Throttle – 800-1000 RPM",
           "Cold Start|Oil Pressure => Oil Press. – Check in 30s",
           "Cold Start|Electric Fuel Pump~2 => Electric Fuel Pump – Off",
           "Cold Start|Fuel Pressure => Fuel Pressure – Check",
-          "Cold Start|Avionics => Avionics – On, Set",
+          "Cold Start|Radio Master => Radio Master – On, Set",
           "Cold Start|ADS-B (GDL 88) => ADS-B – No Fail Annunc."
         ]
       }
@@ -364,6 +365,15 @@
           "Fire In Flight|Heater, Defroster => Heater, Defroster – Off",
           "Fire In Flight|Master Switch => Master Switch – Off",
           "Fire In Flight|Landing~2 => Landing – Power Off Landing"
+        ]
+      },
+      {
+        "head": "ELECTRIC TRIM RUNAWAY",
+        "color": "orange",
+        "lines": [
+          "Electric Trim Runaway|Control Wheel => Control Wheel – Hold Firmly",
+          "Electric Trim Runaway|Elec Pitch Trim Switch => Elec Trim – Push Off",
+          "Electric Trim Runaway|Trim => Trim – Reset Manually"
         ]
       },
       {

@@ -154,6 +154,9 @@
         "color": "orange",
         "lines": [
           "Pre Takeoff|CDI Source => CDI Source – Set (HSI)",
+          "Pre Takeoff|Altitude Preselect => Alt Preselect – Set",
+          "Pre Takeoff|GA Button => GA – Press (TO)",
+          "Pre Takeoff|FD Lateral Mode => FD – HDG or NAV",
           "Pre Takeoff|Autopilot => Autopilot – Off",
           "Pre Takeoff|Trim (Elevator, Rudder) => Trim – Takeoff",
           "Pre Takeoff|Flaps => Flaps – 10° (20° Short/Soft)",
