@@ -502,6 +502,10 @@
               "type": "ITEM_NOTE"
             },
             {
+              "prompt": "If the recognition lights are not working, use the strobes for the start and turn them off after start.",
+              "type": "ITEM_NOTE"
+            },
+            {
               "prompt": "Propeller Area",
               "expectation": "CLEAR",
               "type": "ITEM_CHALLENGE_RESPONSE"
@@ -1563,6 +1567,14 @@
               "prompt": "FPI: HOLD L BUTTON DOWN TACH",
               "expectation": "RECORD TACH HRS",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Tach hours: hold the Hours (L) button on the Horizon digital tachometer and read the display.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "The JPI EDM-830 is for EGT, CHT and the other engine temperatures, not tach hours.",
+              "type": "ITEM_NOTE"
             },
             {
               "prompt": "Master Switch",

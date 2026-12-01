@@ -1467,6 +1467,10 @@
               "prompt": "FPI: Tach (Hold L Button)",
               "expectation": "RECORD",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Horizon digital tach, not the JPI: hold Hours (L).",
+              "type": "ITEM_NOTE"
             },         
             {
               "prompt": "Master Switch",
