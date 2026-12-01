@@ -328,8 +328,8 @@
         "head": "ENGINE FAILURE: TAKEOFF ROLL",
         "color": "red",
         "lines": [
-          "Engine Failure During T/O Roll|Throttle => Throttle – Closed",
-          "Engine Failure During T/O Roll|Brakes => Brakes – Maximum",
+          "*Engine Failure During T/O Roll|Throttle => Throttle – Closed",
+          "*Engine Failure During T/O Roll|Brakes => Brakes – Maximum",
           "Engine Failure During T/O Roll|Fuel Selector => Fuel Selector – Off",
           "Engine Failure During T/O Roll|Flaps => Flaps – Retract",
           "Engine Failure During T/O Roll|Mixture => Mixture – Idle Cutoff",
@@ -341,13 +341,13 @@
         "head": "ENGINE FAILURE: AFTER TAKEOFF",
         "color": "red",
         "lines": [
-          "Engine Failure After Takeoff|Airspeed => Nose Down – 91 KIAS",
-          "Engine Failure After Takeoff|Fuel Selector => Fuel Selector – Other Tank",
-          "Engine Failure After Takeoff|Throttle => Throttle – Full",
-          "Engine Failure After Takeoff|Mixture => Mixture – Full Rich",
-          "Engine Failure After Takeoff|Ignition Switch => Ignition – Both",
-          "Engine Failure After Takeoff|Propeller => Prop – High RPM",
-          "Engine Failure After Takeoff|Boost Pump => Boost Pump – On",
+          "*Engine Failure After Takeoff|Airspeed => Nose Down – 91 KIAS",
+          "*Engine Failure After Takeoff|Fuel Selector => Fuel Selector – Other Tank",
+          "*Engine Failure After Takeoff|Throttle => Throttle – Full",
+          "*Engine Failure After Takeoff|Mixture => Mixture – Full Rich",
+          "*Engine Failure After Takeoff|Ignition Switch => Ignition – Both",
+          "*Engine Failure After Takeoff|Propeller => Prop – High RPM",
+          "*Engine Failure After Takeoff|Boost Pump => Boost Pump – On",
           "Engine Failure After Takeoff|Landing Gear => No Restart: Gear – Per Terrain",
           "Engine Failure After Takeoff|Mixture~2 => Mixture – Idle Cutoff",
           "Engine Failure After Takeoff|Fuel Selector~2 => Fuel Selector – Off",
@@ -361,18 +361,29 @@
         "head": "ENGINE FAILURE: RESTART",
         "color": "red",
         "lines": [
-          "Engine Failure In Flight - Restart|Airspeed => Best Glide – 91 KIAS",
-          "Engine Failure In Flight - Restart|Throttle => Throttle – ¼ Open",
-          "Engine Failure In Flight - Restart|Propeller => Prop – 2700 RPM",
-          "Engine Failure In Flight - Restart|Fuel Pressure => Fuel Pressure – Check",
-          "Engine Failure In Flight - Restart|Boost Pump => Boost Pump – On (No Pressure)",
-          "Engine Failure In Flight - Restart|Fuel Selector => Fuel Selector – Other Tank",
-          "Engine Failure In Flight - Restart|Ignition => Ignition – Both",
+          "*Engine Failure In Flight - Restart|Airspeed => Best Glide – 91 KIAS",
+          "*Engine Failure In Flight - Restart|Throttle => Throttle – ¼ Open",
+          "*Engine Failure In Flight - Restart|Propeller => Prop – 2700 RPM",
+          "*Engine Failure In Flight - Restart|Fuel Pressure => Fuel Pressure – Check",
+          "*Engine Failure In Flight - Restart|Boost Pump => Boost Pump – On (No Pressure)",
+          "*Engine Failure In Flight - Restart|Fuel Selector => Fuel Selector – Other Tank",
+          "*Engine Failure In Flight - Restart|Ignition => Ignition – Both",
           "Engine Failure In Flight - Restart|Mixture~1 => Mixture – Idle Cutoff",
           "Engine Failure In Flight - Restart|Mixture~2 => Mixture – Advance Slowly to Rich",
           "Engine Failure In Flight - Restart|Boost Pump~2 => Boost Pump – Off"
         ]
-      }
+      },
+        {
+          "head": "PROPELLER OVERSPEED",
+          "color": "blue",
+          "lines": [
+            "*Propeller Overspeed|Throttle => Throttle – Retard",
+            "*Propeller Overspeed|Oil Pressure => Oil Pressure – Check",
+            "*Propeller Overspeed|Propeller => Prop – Decrease if Able",
+            "Propeller Overspeed|Airspeed => Airspeed – Reduce",
+            "Propeller Overspeed|Throttle~2 => Throttle – Keep RPM < 2700"
+          ]
+        }
     ],
     [
       {
@@ -384,46 +395,49 @@
           "Forced Landing Without Power|Transponder => Transponder – 7700",
           "Forced Landing Without Power|ELT => ELT – Armed",
           "Forced Landing Without Power|Seat Belts & Shoulder Harnesses => Belts, Harness – Secure",
-          "Forced Landing Without Power|Fuel Selector => Fuel Selector – Off",
-          "Forced Landing Without Power|Mixture => Mixture – Idle Cutoff",
-          "Forced Landing Without Power|Ignition Switch => Ignition – Off",
-          "Forced Landing Without Power|Landing Gear => Gear – Per Terrain",
-          "Forced Landing Without Power|Flaps (Landing Assured) => Flaps – Full (33°)",
-          "Forced Landing Without Power|Approach Speed => Approach – 71 KIAS",
-          "Forced Landing Without Power|Master Switch => Master – Off (Before Landing)",
-          "Forced Landing Without Power|Cabin Door => Cabin Door – Unlatch"
+          "*Forced Landing Without Power|Fuel Selector => Fuel Selector – Off",
+          "*Forced Landing Without Power|Mixture => Mixture – Idle Cutoff",
+          "*Forced Landing Without Power|Ignition Switch => Ignition – Off",
+          "*Forced Landing Without Power|Landing Gear => Gear – Per Terrain",
+          "*Forced Landing Without Power|Flaps (Landing Assured) => Flaps – Full (33°)",
+          "*Forced Landing Without Power|Approach Speed => Approach – 71 KIAS",
+          "*Forced Landing Without Power|Master Switch => Master – Off (Before Landing)",
+          "*Forced Landing Without Power|Cabin Door => Cabin Door – Unlatch"
         ]
       },
       {
         "head": "ENGINE FIRE IN FLIGHT",
         "color": "red",
         "lines": [
-          "Engine Fire In Flight|Fuel Selector => Fuel Selector – Off",
-          "Engine Fire In Flight|Throttle => Throttle – Closed (Full Aft)",
-          "Engine Fire In Flight|Mixture => Mixture – Idle Cutoff (Full Aft)",
-          "Engine Fire In Flight|Ignition Switch => Ignition Switch – Off",
-          "Engine Fire In Flight|Cabin Vents & Heat => Cabin Vents & Heat – Closed"
+          "*Engine Fire In Flight|Fuel Selector => Fuel Selector – Off",
+          "*Engine Fire In Flight|Throttle => Throttle – Closed (Full Aft)",
+          "*Engine Fire In Flight|Mixture => Mixture – Idle Cutoff (Full Aft)",
+          "*Engine Fire In Flight|Ignition Switch => Ignition Switch – Off",
+          "*Engine Fire In Flight|Cabin Vents & Heat => Cabin Vents & Heat – Closed",
+          "*Engine Fire In Flight|Landing Gear => Gear – Per Terrain",
+          "*Engine Fire In Flight|Wing Flaps => Flaps – As Necessary",
+          "*Engine Fire In Flight|Forced Landing => Forced Landing – Execute"
         ]
       },
       {
         "head": "ENGINE FIRE ON GROUND",
         "color": "red",
         "lines": [
-          "Engine Fire On Ground|Mixture => Mixture – Idle Cutoff (Full Aft)",
-          "Engine Fire On Ground|Fuel Selector => Fuel Selector – Off",
-          "Engine Fire On Ground|Ignition Switch => Ignition Switch – Off",
-          "Engine Fire On Ground|Master Switch => Master Switch – Off",
-          "Engine Fire On Ground|Fire => Fire – Extinguish"
+          "*Engine Fire On Ground|Mixture => Mixture – Idle Cutoff (Full Aft)",
+          "*Engine Fire On Ground|Fuel Selector => Fuel Selector – Off",
+          "*Engine Fire On Ground|Ignition Switch => Ignition Switch – Off",
+          "*Engine Fire On Ground|Master Switch => Master Switch – Off",
+          "*Engine Fire On Ground|Fire => Fire – Extinguish"
         ]
       },
       {
         "head": "ELECTRICAL / CABIN FIRE",
         "color": "red",
         "lines": [
-          "Electrical / Cabin Fire|Master Switch => Master Switch – Off",
-          "Electrical / Cabin Fire|Avionics Master => Avionics Master – Off",
-          "Electrical / Cabin Fire|All Electrical Switches => All Electrical Switches – Off",
-          "Electrical / Cabin Fire|Cabin Ventilation => Cabin Ventilation – Open",
+          "*Electrical / Cabin Fire|Master Switch => Master Switch – Off",
+          "*Electrical / Cabin Fire|Avionics Master => Avionics Master – Off",
+          "*Electrical / Cabin Fire|All Electrical Switches => All Electrical Switches – Off",
+          "*Electrical / Cabin Fire|Cabin Ventilation => Cabin Ventilation – Open",
           "Electrical / Cabin Fire|Fire Extinguisher => Fire Extinguisher – Activate (if Reqd)",
           "Electrical / Cabin Fire|Circuit Breakers => Circuit Breakers – Find Fault, No Reset"
         ]
@@ -432,13 +446,13 @@
         "head": "SPIN RECOVERY",
         "color": "red",
         "lines": [
-          "Spin Recovery|Rudder => Rudder – Full Opposite Spin",
-          "Spin Recovery|Control Wheel => Control Wheel – Briskly Fwd of Neutral",
-          "Spin Recovery|Ailerons => Ailerons – Neutral",
-          "Spin Recovery|Throttle => Throttle – Retard to Idle",
-          "Spin Recovery|Flaps => Flaps – Retract if Extended",
-          "Spin Recovery|Rudder~2 => Rudder – Neutral, Spin Stops",
-          "Spin Recovery|Control Wheel~2 => Control Wheel – Smoothly Aft to Level"
+          "*Spin Recovery|Rudder => Rudder – Full Opposite Spin",
+          "*Spin Recovery|Control Wheel => Control Wheel – Briskly Fwd of Neutral",
+          "*Spin Recovery|Ailerons => Ailerons – Neutral",
+          "*Spin Recovery|Throttle => Throttle – Retard to Idle",
+          "*Spin Recovery|Flaps => Flaps – Retract if Extended",
+          "*Spin Recovery|Rudder~2 => Rudder – Neutral, Spin Stops",
+          "*Spin Recovery|Control Wheel~2 => Control Wheel – Smoothly Aft to Level"
         ]
       }
     ],
@@ -549,5 +563,6 @@
       "!Max gross weight 2,740 lb (V Speeds title)"
     ]
   },
+  "backSubtitle": "FLY THE PLANE first. Boxed items are memory items (*** in the checklist). Then confirm with the full checklist.",
   "backTitle": "Flying Particles  N5772R  EMERGENCY AND ABNORMAL"
 }

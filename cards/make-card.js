@@ -5,7 +5,8 @@ const fs=require('fs'),path=require('path');
 const [,, sidecarPath, outPath]=process.argv;
 const side=JSON.parse(fs.readFileSync(sidecarPath,'utf8'));
 const main=JSON.parse(fs.readFileSync(path.resolve(path.dirname(sidecarPath),side.source),'utf8'));
-const strip=t=>t.replace(/\s+#$/,'');
+// Titles may carry a checkout mark (' #') and memory-checklist asterisks ('*** Title ***').
+const strip=t=>t.replace(/\s+#$/,'').replace(/^\*{3}\s*/,'').replace(/\s*\*{3}$/,'');
 const norm=p=>p.replace(/^# /,'');
 const srcPath=path.resolve(path.dirname(sidecarPath),side.source);
 let srcDate;
@@ -49,12 +50,21 @@ function fit(x,y,w,block,limit,label){
   doc.fillColor('#fff').text(block.head,x+2,y+1.9,{width:w-4,lineBreak:false});
   y+=11.5;
   doc.font('Helvetica').fontSize(FS).fillColor('#000');
-  for(const spec of block.lines){
+  // A line spec starting with '*' is a memory item; each run of memory items gets a box.
+  let boxTop=null;
+  const closeBox=()=>{if(boxTop!==null){doc.rect(x,boxTop-1,w,y-boxTop+1.2).lineWidth(.6).strokeColor('#b3261e').stroke();boxTop=null;y+=1.6;}};
+  for(const raw of block.lines){
+    const mem=raw.startsWith('*');
+    const spec=mem?raw.slice(1):raw;
+    if(mem&&boxTop===null){y+=0.6;boxTop=y;}
+    if(!mem)closeBox();
     const t=resolve(spec);
-    const h=doc.heightOfString(t,{width:w-2});
-    if(y+h<H-2)doc.text(t,x+1,y,{width:w-2});
+    const h=doc.heightOfString(t,{width:w-(mem?4:2)});
+    doc.fillColor('#000');
+    if(y+h<H-2)doc.text(t,x+(mem?2:1),y,{width:w-(mem?4:2)});
     y+=h+LH;
   }
+  closeBox();
   if(y>limit)problems.push(`OVERFLOW ${label} ${block.head}: y=${y.toFixed(0)} > ${limit}`);
   return y+3;
 }
@@ -128,7 +138,7 @@ else{
 }
 // BACK
 doc.addPage();
-header(side.backTitle||'EMERGENCY AND ABNORMAL','FLY THE PLANE first. Memory items only. Use the full checklist and Owner\'s Manual when time allows.');
+header(side.backTitle||'EMERGENCY AND ABNORMAL',side.backSubtitle||'FLY THE PLANE first. Memory items only. Use the full checklist and Owner\'s Manual when time allows.');
 cols(side.back,32,H-M-70,3,'back');
 // data strip
 const dy=H-M-62;
