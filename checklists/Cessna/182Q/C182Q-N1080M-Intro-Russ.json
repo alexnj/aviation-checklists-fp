@@ -930,6 +930,29 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
+              "prompt": "Altitude Preselect",
+              "expectation": "SET",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "GA Button",
+              "expectation": "PRESS (TO MODE)",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "FD Lateral Mode",
+              "expectation": "HDG OR NAV",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "On the ground the GA button gives the flight director Takeoff (TO) mode (GFC 500 AFMS mode table).",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Then select HDG or NAV. The autopilot stays OFF for takeoff (AFMS Section 2).",
+              "type": "ITEM_NOTE"
+            },
+            {
               "prompt": "The GI 275 HSI selects its own CDI source. The autopilot follows the source shown on the HSI, not the GTN (GI 275 AFMS 4.2.2).",
               "type": "ITEM_NOTE"
             },
