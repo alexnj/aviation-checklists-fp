@@ -2153,8 +2153,16 @@
       "category": "emergency",
       "checklists": [
         {
-          "title": "Autopilot Malfunction / Trim Runaway #",
+          "title": "*** Autopilot Malfunction / Trim Runaway *** #",
           "items": [
+                                                {
+                          "prompt": "*** marks a memory checklist. Fly the MEMORY ITEMS from memory, then confirm them with the checklist and continue.",
+                          "type": "ITEM_NOTE"
+                        },
+                        {
+              "prompt": "MEMORY ITEMS",
+              "type": "ITEM_TITLE"
+            },
             {
               "prompt": "Control Wheel",
               "expectation": "GRIP FIRMLY",
@@ -2164,6 +2172,10 @@
               "prompt": "# AP DISC/TRIM INT",
               "expectation": "PRESS AND HOLD",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "CONFIRM, THEN CONTINUE",
+              "type": "ITEM_TITLE"
             },
             {
               "prompt": "Be prepared for high elevator control forces.",
@@ -2253,8 +2265,12 @@
           ]
         },
         {
-          "title": "Engine Failure During Takeoff Roll",
+          "title": "*** Engine Failure During Takeoff Roll ***",
           "items": [
+                        {
+              "prompt": "MEMORY ITEMS",
+              "type": "ITEM_TITLE"
+            },
             {
               "prompt": "Throttle",
               "expectation": "IDLE",
@@ -2264,6 +2280,10 @@
               "prompt": "Brakes",
               "expectation": "APPLY",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "CONFIRM, THEN CONTINUE",
+              "type": "ITEM_TITLE"
             },
             {
               "prompt": "Flaps",
@@ -2293,7 +2313,7 @@
           ]
         },
         {
-          "title": "Engine Failure After Takeoff",
+          "title": "*** Engine Failure After Takeoff ***",
           "items": [
             {
               "prompt": "Lower the nose first and hold the glide. Plan straight ahead with small turns only.",
@@ -2302,6 +2322,10 @@
             {
               "prompt": "There is seldom enough altitude to return to the runway.",
               "type": "ITEM_NOTE"
+            },
+                        {
+              "prompt": "MEMORY ITEMS",
+              "type": "ITEM_TITLE"
             },
             {
               "prompt": "Airspeed",
@@ -2341,8 +2365,12 @@
           ]
         },
         {
-          "title": "Engine Failure In Flight - Restart",
+          "title": "*** Engine Failure In Flight - Restart ***",
           "items": [
+                        {
+              "prompt": "MEMORY ITEMS",
+              "type": "ITEM_TITLE"
+            },
             {
               "prompt": "Airspeed",
               "expectation": "70 KIAS",
@@ -2380,12 +2408,16 @@
           ]
         },
         {
-          "title": "Forced Landing Without Power",
+          "title": "*** Forced Landing Without Power ***",
           "items": [
             {
               "prompt": "Airspeed",
               "expectation": "70 UP, 65 DOWN (KIAS)",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+                        {
+              "prompt": "MEMORY ITEMS",
+              "type": "ITEM_TITLE"
             },
             {
               "prompt": "Mixture",
@@ -2494,8 +2526,12 @@
           ]
         },
         {
-          "title": "Engine Fire In Flight",
+          "title": "*** Engine Fire In Flight ***",
           "items": [
+                        {
+              "prompt": "MEMORY ITEMS",
+              "type": "ITEM_TITLE"
+            },
             {
               "prompt": "Mixture",
               "expectation": "IDLE CUTOFF",
@@ -2534,8 +2570,12 @@
           ]
         },
         {
-          "title": "Engine Fire During Start",
+          "title": "*** Engine Fire During Start ***",
           "items": [
+                        {
+              "prompt": "MEMORY ITEMS",
+              "type": "ITEM_TITLE"
+            },
             {
               "prompt": "Cranking",
               "expectation": "CONTINUE",
@@ -2583,8 +2623,12 @@
           ]
         },
         {
-          "title": "Electrical Fire In Flight",
+          "title": "*** Electrical Fire In Flight ***",
           "items": [
+                        {
+              "prompt": "MEMORY ITEMS",
+              "type": "ITEM_TITLE"
+            },
             {
               "prompt": "Master Switch",
               "expectation": "OFF",
@@ -2620,8 +2664,12 @@
           ]
         },
         {
-          "title": "Cabin Fire",
+          "title": "*** Cabin Fire ***",
           "items": [
+                        {
+              "prompt": "MEMORY ITEMS",
+              "type": "ITEM_TITLE"
+            },
             {
               "prompt": "Master Switch",
               "expectation": "OFF",
@@ -2638,6 +2686,10 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
+              "prompt": "CONFIRM, THEN CONTINUE",
+              "type": "ITEM_TITLE"
+            },
+            {
               "prompt": "Landing",
               "expectation": "AS SOON AS POSSIBLE",
               "type": "ITEM_CHALLENGE_RESPONSE"
@@ -2645,11 +2697,15 @@
           ]
         },
         {
-          "title": "Spin Recovery",
+          "title": "*** Spin Recovery ***",
           "items": [
             {
               "prompt": "Intentional spins are prohibited.",
               "type": "ITEM_NOTE"
+            },
+                        {
+              "prompt": "MEMORY ITEMS",
+              "type": "ITEM_TITLE"
             },
             {
               "prompt": "Throttle",
@@ -2685,6 +2741,10 @@
               "prompt": "Dive",
               "expectation": "SMOOTH RECOVERY",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "This POH order matches PARE (Power, Ailerons, Rudder, Elevator).",
+              "type": "ITEM_NOTE"
             }
           ]
         }
