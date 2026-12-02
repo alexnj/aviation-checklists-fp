@@ -55,6 +55,9 @@ jobs:
             node cards/make-card.js "$s" "output-release/$(basename "$s" .json).pdf"
           done
 
+      - name: Add the card table to the release notes
+        run: node cards/card-table.js latest >> output.md
+
       - name: Upload cards as build artifact
         uses: actions/upload-artifact@v4
         with:
