@@ -64,7 +64,7 @@ jobs:
           done
 
       - name: Add the card table to the release notes
-        run: node cards/card-table.js latest >> output.md
+        run: node cards/release-table.js latest > output.md
 
       - name: Write release notes
         env:
