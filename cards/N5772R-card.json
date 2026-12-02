@@ -1,7 +1,7 @@
 {
   "title": "Flying Particles  Mooney M20J  N5772R",
   "subtitle": "Memory aid for proficient pilots. Not a substitute for the POH or the full checklist. KIAS.",
-  "source": "../checklists/Mooney/M20J/M20J-Russ.json",
+  "source": "../checklists/Mooney/M20J/M20J-N5772R-FPI.json",
   "speedsChecklist": "V Speeds",
   "boxes": [
     {

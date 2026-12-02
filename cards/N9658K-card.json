@@ -1,7 +1,7 @@
 {
   "title": "Flying Particles  Piper PA-28-181  N9658K",
   "subtitle": "Memory aid for proficient pilots. Not a substitute for the POH or the full checklist. KIAS: fly the inner knot ring. MPH in brackets matches the outer ring and arcs. POH VB-760.",
-  "source": "../checklists/Piper/PA28/PA28-181-Russ.json",
+  "source": "../checklists/Piper/PA28/PA28-181-N5525V-N9658K-FPI.json",
   "speedsChecklist": "V Speeds",
   "speedsTitle": "V SPEEDS KIAS (MPH) MGW 2,550 LB",
   "speeds": [

@@ -1,7 +1,7 @@
 {
   "title": "Flying Particles  Cessna 182P  N100FP",
   "subtitle": "Memory aid for proficient pilots. Not a substitute for the Owner's Manual or the full checklist. MPH.",
-  "source": "../checklists/Cessna/182P/C182P-Russ.json",
+  "source": "../checklists/Cessna/182P/C182P-N100FP-FPI.json",
   "speedsChecklist": "V Speeds",
   "front": [
     [

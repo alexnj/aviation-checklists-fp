@@ -1,7 +1,7 @@
 {
   "title": "Flying Particles  Cessna 172N  N733BE",
   "subtitle": "Memory aid for proficient pilots. Not a substitute for the POH or the full checklist. KIAS. STC SA1945CE: 2,400 lb, flaps 30° max.",
-  "source": "../checklists/Cessna/172N/C172N-Russ.json",
+  "source": "../checklists/Cessna/172N/C172N-N733BE-FPI.json",
   "speedsChecklist": "V Speeds",
   "bandHeight": 150,
   "front": [

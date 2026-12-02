@@ -1,7 +1,7 @@
 {
   "title": "Flying Particles  Piper PA-28-161  N2933A",
   "subtitle": "Memory aid for proficient pilots. Not a substitute for the POH or the full checklist. KIAS. STC SA00397NY: 2,440 lb, POH VB-1180.",
-  "source": "../checklists/Piper/PA28/PA28-161-Russ.json",
+  "source": "../checklists/Piper/PA28/PA28-161-N2933A-FPI.json",
   "speedsChecklist": "V Speeds",
   "bandHeight": 150,
   "front": [

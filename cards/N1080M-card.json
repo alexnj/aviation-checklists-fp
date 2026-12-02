@@ -1,7 +1,7 @@
 {
   "title": "Flying Particles  Cessna 182Q  N1080M",
   "subtitle": "Memory aid for proficient pilots. Not a substitute for the POH, AFMS or the full checklist. KIAS. Club: CHT <380°F, redline 400°F.",
-  "source": "../checklists/Cessna/182Q/C182Q-N1080M-Russ.json",
+  "source": "../checklists/Cessna/182Q/C182Q-N1080M-FPI.json",
   "speedsChecklist": "V Speeds",
   "speeds": [
     "V Speeds|VNE 179 (red line) => VNE 179 (red line)",
