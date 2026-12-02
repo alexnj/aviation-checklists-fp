@@ -275,8 +275,8 @@
         "head": "ENGINE FAILURE: TAKEOFF ROLL",
         "color": "red",
         "lines": [
-          "Engine Failure During Takeoff Roll|Throttle => Throttle – Idle",
-          "Engine Failure During Takeoff Roll|Brakes => Brakes – Apply",
+          "*Engine Failure During Takeoff Roll|Throttle => Throttle – Idle",
+          "*Engine Failure During Takeoff Roll|Brakes => Brakes – Apply",
           "Engine Failure During Takeoff Roll|Flaps => Flaps – Retract",
           "Engine Failure During Takeoff Roll|Mixture => Mixture – Idle Cutoff",
           "Engine Failure During Takeoff Roll|Ignition => Mags – Off",
@@ -288,13 +288,13 @@
         "color": "red",
         "lines": [
           "!FLY THE PLANE",
-          "Engine Failure After Takeoff|Airspeed => Airspeed – 80",
-          "Engine Failure After Takeoff|Mixture => Mixture – Idle Cutoff",
-          "Engine Failure After Takeoff|Fuel Selector => Fuel – Off",
-          "Engine Failure After Takeoff|Ignition => Mags – Off",
-          "Engine Failure After Takeoff|Flaps => Flaps – As Req (40°)",
-          "Engine Failure After Takeoff|Master Switch => Master – Off",
-          "Engine Failure After Takeoff|Doors => Unlatch Doors"
+          "*Engine Failure After Takeoff|Airspeed => Airspeed – 80",
+          "*Engine Failure After Takeoff|Mixture => Mixture – Idle Cutoff",
+          "*Engine Failure After Takeoff|Fuel Selector => Fuel – Off",
+          "*Engine Failure After Takeoff|Ignition => Mags – Off",
+          "*Engine Failure After Takeoff|Flaps => Flaps – As Req (40°)",
+          "*Engine Failure After Takeoff|Master Switch => Master – Off",
+          "*Engine Failure After Takeoff|Doors => Unlatch Doors"
         ]
       },
       {
@@ -302,12 +302,12 @@
         "color": "red",
         "lines": [
           "!FLY THE PLANE",
-          "Engine Failure In Flight - Restart|Airspeed => Airspeed – 80",
-          "Engine Failure In Flight - Restart|Carb Heat => Carb Heat – On",
-          "Engine Failure In Flight - Restart|Fuel Selector => Fuel – Both",
-          "Engine Failure In Flight - Restart|Mixture => Mixture – Rich",
-          "Engine Failure In Flight - Restart|Ignition => Mags – Both (Start)",
-          "Engine Failure In Flight - Restart|Primer => Primer – In & Locked"
+          "*Engine Failure In Flight - Restart|Airspeed => Airspeed – 80",
+          "*Engine Failure In Flight - Restart|Carb Heat => Carb Heat – On",
+          "*Engine Failure In Flight - Restart|Fuel Selector => Fuel – Both",
+          "*Engine Failure In Flight - Restart|Mixture => Mixture – Rich",
+          "*Engine Failure In Flight - Restart|Ignition => Mags – Both (Start)",
+          "*Engine Failure In Flight - Restart|Primer => Primer – In & Locked"
         ]
       },
       {
@@ -327,56 +327,58 @@
         "color": "red",
         "lines": [
           "Forced Landing Without Power|Airspeed => 80 Up · 75 Down",
-          "Forced Landing Without Power|Mixture => Mixture – Idle Cutoff",
-          "Forced Landing Without Power|Fuel Selector => Fuel – Off",
-          "Forced Landing Without Power|Ignition => Mags – Off",
-          "Forced Landing Without Power|Flaps => Flaps – As Req (40°)",
-          "Forced Landing Without Power|Transponder => XPDR – 7700",
-          "Forced Landing Without Power|Mayday => Mayday – 121.5 or ATC",
-          "Forced Landing Without Power|Master Switch => Master – Off",
-          "Forced Landing Without Power|Doors => Unlatch Doors",
-          "Forced Landing Without Power|Touchdown => Touchdown – Tail Low"
+          "*Forced Landing Without Power|Mixture => Mixture – Idle Cutoff",
+          "*Forced Landing Without Power|Fuel Selector => Fuel – Off",
+          "*Forced Landing Without Power|Ignition => Mags – Off",
+          "*Forced Landing Without Power|Flaps => Flaps – As Req (40°)",
+          "*Forced Landing Without Power|Transponder => XPDR – 7700",
+          "*Forced Landing Without Power|Mayday => Mayday – 121.5 or ATC",
+          "*Forced Landing Without Power|Master Switch => Master – Off",
+          "*Forced Landing Without Power|Doors => Unlatch Doors",
+          "*Forced Landing Without Power|Touchdown => Touchdown – Tail Low"
         ]
       },
       {
         "head": "ENGINE FIRE IN FLIGHT",
         "color": "red",
         "lines": [
-          "Engine Fire In Flight|Mixture => Mixture – Idle Cutoff",
-          "Engine Fire In Flight|Fuel Selector => Fuel – Off",
-          "Engine Fire In Flight|Master Switch => Master – Off",
-          "Engine Fire In Flight|Cabin Heat, Air => Cabin Heat · Air – Off",
-          "Engine Fire In Flight|Airspeed => Airspeed – 100",
-          "Engine Fire In Flight|Forced Landing => Forced Landing"
+          "*Engine Fire In Flight|Mixture => Mixture – Idle Cutoff",
+          "*Engine Fire In Flight|Fuel Selector => Fuel – Off",
+          "*Engine Fire In Flight|Master Switch => Master – Off",
+          "*Engine Fire In Flight|Cabin Heat, Air => Cabin Heat · Air – Off",
+          "*Engine Fire In Flight|Airspeed => Airspeed – 100",
+          "*Engine Fire In Flight|Forced Landing => Forced Landing"
         ]
       },
       {
         "head": "ELECTRICAL FIRE",
         "color": "red",
         "lines": [
-          "Electrical Fire In Flight|Master Switch => Master – Off",
-          "Electrical Fire In Flight|All Other Switches => All Switches – Off",
-          "Electrical Fire In Flight|Vents, Cabin Air, Heat => Vents · Heat – Closed",
-          "Electrical Fire In Flight|Fire Extinguisher => Fire Extinguisher"
+          "*Electrical Fire In Flight|Master Switch => Master – Off",
+          "*Electrical Fire In Flight|All Other Switches => All Switches – Off",
+          "*Electrical Fire In Flight|Vents, Cabin Air, Heat => Vents · Heat – Closed",
+          "*Electrical Fire In Flight|Fire Extinguisher => Fire Extinguisher"
         ]
       },
       {
         "head": "FIRE DURING START",
         "color": "red",
         "lines": [
-          "Engine Fire During Start|Cranking => Keep Cranking",
-          "Engine Fire During Start|Master, Ignition, Fuel => Master · Mags · Fuel – Off",
-          "Engine Fire During Start|Flames => Extinguish"
+          "*Engine Fire During Start|Cranking => Keep Cranking",
+          "*Engine Fire During Start|Master, Ignition, Fuel => Master · Mags · Fuel – Off",
+          "*Engine Fire During Start|Flames => Extinguish"
         ]
       },
       {
         "head": "SPIN RECOVERY",
         "color": "red",
         "lines": [
-          "Spin Recovery|Throttle => Throttle – Idle",
-          "Spin Recovery|Rudder~1 => Rudder – Full Opposite",
-          "Spin Recovery|Control Wheel => Wheel – Briskly Forward",
-          "Spin Recovery|Rudder~2 => Rudder – Neutral"
+          "*Spin Recovery|Throttle => Throttle – Idle",
+            "*Spin Recovery|Ailerons => Ailerons – Neutral",
+          "*Spin Recovery|Rudder~1 => Rudder – Full Opposite",
+          "*Spin Recovery|Control Wheel => Wheel – Briskly Forward",
+            "*Spin Recovery|Inputs => Inputs – Hold Until Stopped",
+          "*Spin Recovery|Rudder~2 => Rudder – Neutral"
         ]
       }
     ],
@@ -470,5 +472,6 @@
       "!Red lines on EDM too high: use club limit"
     ]
   },
+  "backSubtitle": "FLY THE PLANE first. Boxed items are memory items (*** in the checklist). Then confirm with the full checklist.",
   "backTitle": "Flying Particles  N100FP  EMERGENCY AND ABNORMAL"
 }

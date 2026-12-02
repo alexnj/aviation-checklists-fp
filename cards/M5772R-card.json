@@ -534,8 +534,8 @@
         "head": "AUTOPILOT / TRIM RUNAWAY",
         "color": "blue",
         "lines": [
-          "Autopilot / Electric Trim Malfunction|Control Wheel => Control Wheel – Grasp",
-          "Autopilot / Electric Trim Malfunction|A/P DISC/TRIM INTER => A/P DISC/TRIM INTER – Press, Hold",
+          "*Autopilot / Electric Trim Malfunction|Control Wheel => Control Wheel – Grasp",
+          "*Autopilot / Electric Trim Malfunction|A/P DISC/TRIM INTER => A/P DISC/TRIM INTER – Press, Hold",
           "Autopilot / Electric Trim Malfunction|ELEV TRIM Switch => ELEV TRIM Switch – Off",
           "Autopilot / Electric Trim Malfunction|Aircraft => Aircraft – Retrim Manually"
         ]

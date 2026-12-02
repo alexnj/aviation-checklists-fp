@@ -288,8 +288,8 @@
         "head": "ENGINE FAILURE: TAKEOFF ROLL",
         "color": "red",
         "lines": [
-          "Engine Failure During Takeoff Roll|Throttle => Throttle – Idle",
-          "Engine Failure During Takeoff Roll|Brakes => Brakes – Apply",
+          "*Engine Failure During Takeoff Roll|Throttle => Throttle – Idle",
+          "*Engine Failure During Takeoff Roll|Brakes => Brakes – Apply",
           "Engine Failure During Takeoff Roll|Flaps => Flaps – Retract",
           "Engine Failure During Takeoff Roll|Mixture => Mixture – Idle Cutoff",
           "Engine Failure During Takeoff Roll|Ignition => Ignition – Off",
@@ -300,24 +300,24 @@
         "head": "ENGINE FAILURE: AFTER TAKEOFF",
         "color": "red",
         "lines": [
-          "Engine Failure After Takeoff|Airspeed => Airspeed – 65 (Flaps Up), 60 (Down)",
-          "Engine Failure After Takeoff|Mixture => Mixture – Idle Cutoff",
-          "Engine Failure After Takeoff|Fuel Selector => Fuel Selector – Off",
-          "Engine Failure After Takeoff|Ignition => Ignition – Off",
-          "Engine Failure After Takeoff|Flaps => Flaps – As Required",
-          "Engine Failure After Takeoff|Master Switch => Master Switch – Off"
+          "*Engine Failure After Takeoff|Airspeed => Airspeed – 65 (Flaps Up), 60 (Down)",
+          "*Engine Failure After Takeoff|Mixture => Mixture – Idle Cutoff",
+          "*Engine Failure After Takeoff|Fuel Selector => Fuel Selector – Off",
+          "*Engine Failure After Takeoff|Ignition => Ignition – Off",
+          "*Engine Failure After Takeoff|Flaps => Flaps – As Required",
+          "*Engine Failure After Takeoff|Master Switch => Master Switch – Off"
         ]
       },
       {
         "head": "ENGINE FAILURE: RESTART",
         "color": "red",
         "lines": [
-          "Engine Failure In Flight - Restart|Airspeed => Airspeed – 65 KIAS (Best Glide)",
-          "Engine Failure In Flight - Restart|Carburetor Heat => Carburetor Heat – On",
-          "Engine Failure In Flight - Restart|Fuel Selector => Fuel Selector – Both",
-          "Engine Failure In Flight - Restart|Mixture => Mixture – Rich",
-          "Engine Failure In Flight - Restart|Ignition => Ignition – Both (Or Start)",
-          "Engine Failure In Flight - Restart|Primer => Primer – In, Locked"
+          "*Engine Failure In Flight - Restart|Airspeed => Airspeed – 65 KIAS (Best Glide)",
+          "*Engine Failure In Flight - Restart|Carburetor Heat => Carburetor Heat – On",
+          "*Engine Failure In Flight - Restart|Fuel Selector => Fuel Selector – Both",
+          "*Engine Failure In Flight - Restart|Mixture => Mixture – Rich",
+          "*Engine Failure In Flight - Restart|Ignition => Ignition – Both (Or Start)",
+          "*Engine Failure In Flight - Restart|Primer => Primer – In, Locked"
         ]
       }
     ],
@@ -327,13 +327,13 @@
         "color": "red",
         "lines": [
           "Forced Landing Without Power|Airspeed => Airspeed – 65 (Up), 60 (Down)",
-          "Forced Landing Without Power|Mixture => Mixture – Idle Cutoff",
-          "Forced Landing Without Power|Fuel Selector => Fuel Selector – Off",
-          "Forced Landing Without Power|Flaps => Flaps – As Required (30° Max)",
-          "Forced Landing Without Power|Ignition, Master => Ignition, Master – Off",
-          "Forced Landing Without Power|Doors => Doors – Unlatch",
-          "Forced Landing Without Power|Touchdown => Touchdown – Slightly Tail Low",
-          "Forced Landing Without Power|Brakes => Brakes – Apply Heavily"
+          "*Forced Landing Without Power|Mixture => Mixture – Idle Cutoff",
+          "*Forced Landing Without Power|Fuel Selector => Fuel Selector – Off",
+          "*Forced Landing Without Power|Flaps => Flaps – As Required (30° Max)",
+          "*Forced Landing Without Power|Ignition, Master => Ignition, Master – Off",
+          "*Forced Landing Without Power|Doors => Doors – Unlatch",
+          "*Forced Landing Without Power|Touchdown => Touchdown – Slightly Tail Low",
+          "*Forced Landing Without Power|Brakes => Brakes – Apply Heavily"
         ]
       },
       {
@@ -356,14 +356,14 @@
         "head": "ENGINE FIRE: START",
         "color": "red",
         "lines": [
-          "Engine Fire During Start|Cranking~1 => Cranking – Continue",
-          "Engine Fire During Start|If It Starts => If It Starts – 1700 RPM, Few Min",
-          "Engine Fire During Start|If Not Started => If Not Started – Throttle Full Open",
-          "Engine Fire During Start|Mixture => Mixture – Idle Cutoff",
-          "Engine Fire During Start|Cranking~2 => Cranking – Continue",
-          "Engine Fire During Start|Fire Extinguisher => Fire Extinguisher – Obtain",
-          "Engine Fire During Start|Master, Ignition, Fuel => Master, Ignition, Fuel – Off",
-          "Engine Fire During Start|Airplane => Airplane – Evacuate"
+          "*Engine Fire During Start|Cranking~1 => Cranking – Continue",
+          "*Engine Fire During Start|If It Starts => If It Starts – 1700 RPM, Few Min",
+          "*Engine Fire During Start|If Not Started => If Not Started – Throttle Full Open",
+          "*Engine Fire During Start|Mixture => Mixture – Idle Cutoff",
+          "*Engine Fire During Start|Cranking~2 => Cranking – Continue",
+          "*Engine Fire During Start|Fire Extinguisher => Fire Extinguisher – Obtain",
+          "*Engine Fire During Start|Master, Ignition, Fuel => Master, Ignition, Fuel – Off",
+          "*Engine Fire During Start|Airplane => Airplane – Evacuate"
         ]
       }
     ],
@@ -372,22 +372,22 @@
         "head": "ENGINE FIRE: FLIGHT",
         "color": "red",
         "lines": [
-          "Engine Fire In Flight|Mixture => Mixture – Idle Cutoff",
-          "Engine Fire In Flight|Fuel Selector => Fuel Selector – Off",
-          "Engine Fire In Flight|Master Switch => Master Switch – Off",
-          "Engine Fire In Flight|Cabin Heat, Air => Cabin Heat, Air – Off",
-          "Engine Fire In Flight|Airspeed => Airspeed – 100 KIAS",
-          "Engine Fire In Flight|Forced Landing => Forced Landing – Execute"
+          "*Engine Fire In Flight|Mixture => Mixture – Idle Cutoff",
+          "*Engine Fire In Flight|Fuel Selector => Fuel Selector – Off",
+          "*Engine Fire In Flight|Master Switch => Master Switch – Off",
+          "*Engine Fire In Flight|Cabin Heat, Air => Cabin Heat, Air – Off",
+          "*Engine Fire In Flight|Airspeed => Airspeed – 100 KIAS",
+          "*Engine Fire In Flight|Forced Landing => Forced Landing – Execute"
         ]
       },
       {
         "head": "ELECTRICAL FIRE",
         "color": "red",
         "lines": [
-          "Electrical Fire In Flight|Master Switch => Master Switch – Off",
-          "Electrical Fire In Flight|All Other Switches => All Other Switches – Off (Not Ignition)",
-          "Electrical Fire In Flight|Vents, Cabin Air, Heat => Vents, Cabin Air, Heat – Closed",
-          "Electrical Fire In Flight|Fire Extinguisher => Fire Extinguisher – Activate"
+          "*Electrical Fire In Flight|Master Switch => Master Switch – Off",
+          "*Electrical Fire In Flight|All Other Switches => All Other Switches – Off (Not Ignition)",
+          "*Electrical Fire In Flight|Vents, Cabin Air, Heat => Vents, Cabin Air, Heat – Closed",
+          "*Electrical Fire In Flight|Fire Extinguisher => Fire Extinguisher – Activate"
         ]
       },
       {
@@ -426,16 +426,17 @@
         "head": "SPIN",
         "color": "orange",
         "lines": [
-          "Spin Recovery|Throttle => Throttle – Idle",
-          "Spin Recovery|Ailerons => Ailerons – Neutral",
-          "Spin Recovery|Rudder~1 => Rudder – Full Opposite",
-          "Spin Recovery|Control Wheel => Control Wheel – Briskly Forward",
-          "Spin Recovery|Rudder~2 => Rudder – Neutral When Stopped",
-          "Spin Recovery|Dive => Dive – Smooth Recovery"
+          "*Spin Recovery|Throttle => Throttle – Idle",
+          "*Spin Recovery|Ailerons => Ailerons – Neutral",
+          "*Spin Recovery|Rudder~1 => Rudder – Full Opposite",
+          "*Spin Recovery|Control Wheel => Control Wheel – Briskly Forward",
+          "*Spin Recovery|Rudder~2 => Rudder – Neutral When Stopped",
+          "*Spin Recovery|Dive => Dive – Smooth Recovery"
         ]
       }
     ]
   ],
+  "backSubtitle": "FLY THE PLANE first. Boxed items are memory items (*** in the checklist). Then confirm with the full checklist.",
   "backTitle": "Flying Particles  N733BE  EMERGENCY AND ABNORMAL",
   "backData": {
     "head": "N733BE DATA",

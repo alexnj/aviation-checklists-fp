@@ -56,7 +56,7 @@ function fit(x,y,w,block,limit,label){
   for(const raw of block.lines){
     const mem=raw.startsWith('*');
     const spec=mem?raw.slice(1):raw;
-    if(mem&&boxTop===null){y+=0.6;boxTop=y;}
+    if(mem&&boxTop===null){y+=1.4;boxTop=y;}
     if(!mem)closeBox();
     const t=resolve(spec);
     const h=doc.heightOfString(t,{width:w-(mem?4:2)});

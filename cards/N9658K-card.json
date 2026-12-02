@@ -289,30 +289,30 @@
         "head": "ENGINE FAILURE: TAKEOFF",
         "color": "red",
         "lines": [
-          "Engine Power Loss During Takeoff|Runway Left => Runway Left – Land Ahead",
-          "Engine Power Loss During Takeoff|Airspeed => Airspeed – Maintain Safe Speed",
-          "Engine Power Loss During Takeoff|Turns => Turns – Shallow Only",
-          "Engine Power Loss During Takeoff|Flaps => Flaps – As Situation Requires",
-          "Engine Power Loss During Takeoff|Restart: Fuel => Restart: Fuel – Switch Tanks",
-          "Engine Power Loss During Takeoff|Electric Fuel Pump => Electric Fuel Pump – On",
-          "Engine Power Loss During Takeoff|Mixture => Mixture – Rich",
-          "Engine Power Loss During Takeoff|Carburetor Heat => Carburetor Heat – On",
-          "Engine Power Loss During Takeoff|Primer => Primer – Locked",
-          "Engine Power Loss During Takeoff|No Power => No Power – Power Off Landing"
+          "*Engine Power Loss During Takeoff|Runway Left => Runway Left – Land Ahead",
+          "*Engine Power Loss During Takeoff|Airspeed => Airspeed – Maintain Safe Speed",
+          "*Engine Power Loss During Takeoff|Turns => Turns – Shallow Only",
+          "*Engine Power Loss During Takeoff|Flaps => Flaps – As Situation Requires",
+          "*Engine Power Loss During Takeoff|Restart: Fuel => Restart: Fuel – Switch Tanks",
+          "*Engine Power Loss During Takeoff|Electric Fuel Pump => Electric Fuel Pump – On",
+          "*Engine Power Loss During Takeoff|Mixture => Mixture – Rich",
+          "*Engine Power Loss During Takeoff|Carburetor Heat => Carburetor Heat – On",
+          "*Engine Power Loss During Takeoff|Primer => Primer – Locked",
+          "*Engine Power Loss During Takeoff|No Power => No Power – Power Off Landing"
         ]
       },
       {
         "head": "ENGINE FAILURE: RESTART",
         "color": "red",
         "lines": [
-          "Engine Power Loss In Flight|Airspeed => Airspeed – 76 (87 MPH) Glide",
-          "Engine Power Loss In Flight|Fuel Selector => Fuel Selector – Switch Tanks",
-          "Engine Power Loss In Flight|Electric Fuel Pump => Electric Fuel Pump – On",
-          "Engine Power Loss In Flight|Mixture => Mixture – Rich",
-          "Engine Power Loss In Flight|Carburetor Heat => Carburetor Heat – On",
-          "Engine Power Loss In Flight|Engine Gauges => Engine Gauges – Check Cause",
-          "Engine Power Loss In Flight|Primer => Primer – Locked",
-          "Engine Power Loss In Flight|Magnetos => Magnetos – L, R, Then Both",
+          "*Engine Power Loss In Flight|Airspeed => Airspeed – 76 (87 MPH) Glide",
+          "*Engine Power Loss In Flight|Fuel Selector => Fuel Selector – Switch Tanks",
+          "*Engine Power Loss In Flight|Electric Fuel Pump => Electric Fuel Pump – On",
+          "*Engine Power Loss In Flight|Mixture => Mixture – Rich",
+          "*Engine Power Loss In Flight|Carburetor Heat => Carburetor Heat – On",
+          "*Engine Power Loss In Flight|Engine Gauges => Engine Gauges – Check Cause",
+          "*Engine Power Loss In Flight|Primer => Primer – Locked",
+          "*Engine Power Loss In Flight|Magnetos => Magnetos – L, R, Then Both",
           "Engine Power Loss In Flight|Power Restored => Power Restored – Heat Off, Pump Off",
           "Engine Power Loss In Flight|No Power => No Power – Power Off Landing"
         ]
@@ -326,13 +326,13 @@
           "Power Off Landing|Downwind => Downwind – 1000 Ft Above Field",
           "Power Off Landing|Field Made => Field Made – 66 (76 MPH), Flaps",
           "Power Off Landing|Radio => Radio – Mayday, 7700",
-          "Power Off Landing|Ignition => Ignition – Off",
-          "Power Off Landing|Master Switch => Master Switch – Off",
-          "Power Off Landing|Fuel Selector => Fuel Selector – Off",
-          "Power Off Landing|Mixture => Mixture – Idle Cutoff",
-          "Power Off Landing|Seat Belts, Harness => Seat Belts, Harness – Tight",
-          "Power Off Landing|Passengers => Passengers – Brief",
-          "Power Off Landing|Doors => Doors – Unlatch"
+          "*Power Off Landing|Ignition => Ignition – Off",
+          "*Power Off Landing|Master Switch => Master Switch – Off",
+          "*Power Off Landing|Fuel Selector => Fuel Selector – Off",
+          "*Power Off Landing|Mixture => Mixture – Idle Cutoff",
+          "*Power Off Landing|Seat Belts, Harness => Seat Belts, Harness – Tight",
+          "*Power Off Landing|Passengers => Passengers – Brief",
+          "*Power Off Landing|Doors => Doors – Unlatch"
         ]
       }
     ],
@@ -341,38 +341,38 @@
         "head": "ENGINE FIRE: START",
         "color": "red",
         "lines": [
-          "Engine Fire During Start|Starter => Starter – Crank Engine",
-          "Engine Fire During Start|Mixture => Mixture – Idle Cutoff",
-          "Engine Fire During Start|Throttle => Throttle – Open",
-          "Engine Fire During Start|Electric Fuel Pump => Electric Fuel Pump – Off",
-          "Engine Fire During Start|Fuel Selector => Fuel Selector – Off",
-          "Engine Fire During Start|If Fire Continues => If Fire Continues – Abandon, Extinguish"
+          "*Engine Fire During Start|Starter => Starter – Crank Engine",
+          "*Engine Fire During Start|Mixture => Mixture – Idle Cutoff",
+          "*Engine Fire During Start|Throttle => Throttle – Open",
+          "*Engine Fire During Start|Electric Fuel Pump => Electric Fuel Pump – Off",
+          "*Engine Fire During Start|Fuel Selector => Fuel Selector – Off",
+          "*Engine Fire During Start|If Fire Continues => If Fire Continues – Abandon, Extinguish"
         ]
       },
       {
         "head": "FIRE IN FLIGHT",
         "color": "red",
         "lines": [
-          "Fire In Flight|Source Of Fire => Source Of Fire – Check",
-          "Fire In Flight|Electrical (Smoke): Master => Electrical (Smoke): Master – Off",
-          "Fire In Flight|Vents => Vents – Open",
-          "Fire In Flight|Cabin Heat => Cabin Heat – Off",
-          "Fire In Flight|Landing~1 => Landing – ASAP",
-          "Fire In Flight|Engine: Fuel Selector => Engine: Fuel Selector – Off",
-          "Fire In Flight|Throttle => Throttle – Closed",
-          "Fire In Flight|Mixture => Mixture – Idle Cutoff",
-          "Fire In Flight|Electric Fuel Pump => Electric Fuel Pump – Off",
-          "Fire In Flight|Heater, Defroster => Heater, Defroster – Off",
-          "Fire In Flight|Master Switch => Master Switch – Off",
-          "Fire In Flight|Landing~2 => Landing – Power Off Landing"
+          "*Fire In Flight|Source Of Fire => Source Of Fire – Check",
+          "*Fire In Flight|Electrical (Smoke): Master => Electrical (Smoke): Master – Off",
+          "*Fire In Flight|Vents => Vents – Open",
+          "*Fire In Flight|Cabin Heat => Cabin Heat – Off",
+          "*Fire In Flight|Landing~1 => Landing – ASAP",
+          "*Fire In Flight|Engine: Fuel Selector => Engine: Fuel Selector – Off",
+          "*Fire In Flight|Throttle => Throttle – Closed",
+          "*Fire In Flight|Mixture => Mixture – Idle Cutoff",
+          "*Fire In Flight|Electric Fuel Pump => Electric Fuel Pump – Off",
+          "*Fire In Flight|Heater, Defroster => Heater, Defroster – Off",
+          "*Fire In Flight|Master Switch => Master Switch – Off",
+          "*Fire In Flight|Landing~2 => Landing – Power Off Landing"
         ]
       },
       {
         "head": "ELECTRIC TRIM RUNAWAY",
         "color": "orange",
         "lines": [
-          "Electric Trim Runaway|Control Wheel => Control Wheel – Hold Firmly",
-          "Electric Trim Runaway|Elec Pitch Trim Switch => Elec Trim – Push Off",
+          "*Electric Trim Runaway|Control Wheel => Control Wheel – Hold Firmly",
+          "*Electric Trim Runaway|Elec Pitch Trim Switch => Elec Trim – Push Off",
           "Electric Trim Runaway|Trim => Trim – Reset Manually"
         ]
       },
@@ -380,12 +380,12 @@
         "head": "SPIN",
         "color": "orange",
         "lines": [
-          "Spin Recovery|Throttle => Throttle – Idle",
-          "Spin Recovery|Ailerons => Ailerons – Neutral",
-          "Spin Recovery|Rudder~1 => Rudder – Full Opposite",
-          "Spin Recovery|Control Wheel~1 => Control Wheel – Full Forward",
-          "Spin Recovery|Rudder~2 => Rudder – Neutral When Stopped",
-          "Spin Recovery|Control Wheel~2 => Control Wheel – Ease Back to Level"
+          "*Spin Recovery|Throttle => Throttle – Idle",
+          "*Spin Recovery|Ailerons => Ailerons – Neutral",
+          "*Spin Recovery|Rudder~1 => Rudder – Full Opposite",
+          "*Spin Recovery|Control Wheel~1 => Control Wheel – Full Forward",
+          "*Spin Recovery|Rudder~2 => Rudder – Neutral When Stopped",
+          "*Spin Recovery|Control Wheel~2 => Control Wheel – Ease Back to Level"
         ]
       },
       {
@@ -438,6 +438,7 @@
       }
     ]
   ],
+  "backSubtitle": "FLY THE PLANE first. Boxed items are memory items (*** in the checklist). Then confirm with the full checklist.",
   "backTitle": "Flying Particles  N9658K  EMERGENCY AND ABNORMAL",
   "backData": {
     "head": "N9658K DATA",
