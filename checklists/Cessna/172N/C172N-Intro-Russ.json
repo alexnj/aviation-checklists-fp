@@ -1387,8 +1387,16 @@
       "category": "emergency",
       "checklists": [
         {
-          "title": "Engine Failure During Takeoff Roll",
+          "title": "*** Engine Failure During Takeoff Roll ***",
           "items": [
+                                                {
+                          "prompt": "*** marks a memory checklist. Fly the MEMORY ITEMS from memory, then confirm them with the checklist and continue.",
+                          "type": "ITEM_NOTE"
+                        },
+                        {
+              "prompt": "MEMORY ITEMS",
+              "type": "ITEM_TITLE"
+            },
             {
               "prompt": "Throttle",
               "expectation": "IDLE",
@@ -1398,6 +1406,10 @@
               "prompt": "Brakes",
               "expectation": "APPLY",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "CONFIRM, THEN CONTINUE",
+              "type": "ITEM_TITLE"
             },
             {
               "prompt": "Flaps",
@@ -1422,8 +1434,12 @@
           ]
         },
         {
-          "title": "Engine Failure After Takeoff",
+          "title": "*** Engine Failure After Takeoff ***",
           "items": [
+                        {
+              "prompt": "MEMORY ITEMS",
+              "type": "ITEM_TITLE"
+            },
             {
               "prompt": "Airspeed",
               "expectation": "65 (FLAPS UP), 60 (DOWN)",
@@ -1461,8 +1477,12 @@
           ]
         },
         {
-          "title": "Engine Failure In Flight - Restart",
+          "title": "*** Engine Failure In Flight - Restart ***",
           "items": [
+                        {
+              "prompt": "MEMORY ITEMS",
+              "type": "ITEM_TITLE"
+            },
             {
               "prompt": "Airspeed",
               "expectation": "65 KIAS (BEST GLIDE)",
@@ -1500,7 +1520,7 @@
           ]
         },
         {
-          "title": "Forced Landing Without Power",
+          "title": "*** Forced Landing Without Power ***",
           "items": [
             {
               "prompt": "Airspeed",
@@ -1526,6 +1546,10 @@
               "prompt": "Transponder",
               "expectation": "7700",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+                        {
+              "prompt": "MEMORY ITEMS",
+              "type": "ITEM_TITLE"
             },
             {
               "prompt": "Mixture",
@@ -1624,8 +1648,12 @@
           ]
         },
         {
-          "title": "Engine Fire During Start",
+          "title": "*** Engine Fire During Start ***",
           "items": [
+                        {
+              "prompt": "MEMORY ITEMS",
+              "type": "ITEM_TITLE"
+            },
             {
               "prompt": "Cranking",
               "expectation": "CONTINUE",
@@ -1673,8 +1701,12 @@
           ]
         },
         {
-          "title": "Engine Fire In Flight",
+          "title": "*** Engine Fire In Flight ***",
           "items": [
+                        {
+              "prompt": "MEMORY ITEMS",
+              "type": "ITEM_TITLE"
+            },
             {
               "prompt": "Mixture",
               "expectation": "IDLE CUTOFF",
@@ -1712,8 +1744,12 @@
           ]
         },
         {
-          "title": "Electrical Fire In Flight",
+          "title": "*** Electrical Fire In Flight ***",
           "items": [
+                        {
+              "prompt": "MEMORY ITEMS",
+              "type": "ITEM_TITLE"
+            },
             {
               "prompt": "Master Switch",
               "expectation": "OFF",
@@ -1785,11 +1821,15 @@
           ]
         },
         {
-          "title": "Spin Recovery",
+          "title": "*** Spin Recovery ***",
           "items": [
             {
               "prompt": "Intentional spins are not approved.",
               "type": "ITEM_NOTE"
+            },
+                        {
+              "prompt": "MEMORY ITEMS",
+              "type": "ITEM_TITLE"
             },
             {
               "prompt": "Throttle",
@@ -1820,6 +1860,10 @@
               "prompt": "Dive",
               "expectation": "SMOOTH RECOVERY",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "This POH order matches PARE (Power, Ailerons, Rudder, Elevator).",
+              "type": "ITEM_NOTE"
             }
           ]
         }
