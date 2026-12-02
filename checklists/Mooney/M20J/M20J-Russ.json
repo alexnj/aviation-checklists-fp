@@ -2640,10 +2640,14 @@
           ]
         },
         {
-          "title": "Autopilot / Electric Trim Malfunction",
+          "title": "*** Autopilot / Electric Trim Malfunction ***",
           "items": [
             {
               "prompt": "A/P Malfunction (Steps 1 & 2 Together):",
+              "type": "ITEM_TITLE"
+            },
+                        {
+              "prompt": "MEMORY ITEMS",
               "type": "ITEM_TITLE"
             },
             {
@@ -2655,6 +2659,10 @@
               "prompt": "A/P DISC/TRIM INTER",
               "expectation": "PRESS, HOLD",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "CONFIRM, THEN CONTINUE",
+              "type": "ITEM_TITLE"
             },
             {
               "prompt": "A/P DISC/TRIM INTER",
