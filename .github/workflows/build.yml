@@ -5,13 +5,7 @@ on:
     branches:
       - main
   pull_request:
-  workflow_dispatch:
-    inputs:
-      only:
-        description: 'Build one aircraft: folder under checklists/, e.g. Mooney/M20J or Piper/PA28. Leave blank for all.'
-        required: false
-        default: ''
-        
+
 permissions:
   contents: write
   pull-requests: write
