@@ -1791,6 +1791,10 @@
         {
           "title": "Alternator and Main Battery Failure",
           "items": [
+                        {
+              "prompt": "*** around a title marks memory items: fly them from memory, then confirm with the checklist.",
+              "type": "ITEM_NOTE"
+            },
             {
               "prompt": "Signs: continuous discharge or LOW VOLTAGE light.",
               "type": "ITEM_NOTE"
@@ -1886,8 +1890,12 @@
           ]
         },
         {
-          "title": "Engine Failure During Takeoff Roll",
+          "title": "*** Engine Failure During Takeoff Roll ***",
           "items": [
+                        {
+              "prompt": "MEMORY ITEMS",
+              "type": "ITEM_TITLE"
+            },
             {
               "prompt": "Throttle",
               "expectation": "IDLE",
@@ -1897,6 +1905,10 @@
               "prompt": "Brakes",
               "expectation": "APPLY",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "CONFIRM, THEN CONTINUE",
+              "type": "ITEM_TITLE"
             },
             {
               "prompt": "Flaps",
@@ -1926,8 +1938,12 @@
           ]
         },
         {
-          "title": "Engine Failure After Takeoff",
+          "title": "*** Engine Failure After Takeoff ***",
           "items": [
+                        {
+              "prompt": "MEMORY ITEMS",
+              "type": "ITEM_TITLE"
+            },
             {
               "prompt": "Airspeed",
               "expectation": "80 MPH",
@@ -1966,8 +1982,12 @@
           ]
         },
         {
-          "title": "Engine Failure In Flight - Restart",
+          "title": "*** Engine Failure In Flight - Restart ***",
           "items": [
+                        {
+              "prompt": "MEMORY ITEMS",
+              "type": "ITEM_TITLE"
+            },
             {
               "prompt": "Airspeed",
               "expectation": "80 MPH",
@@ -2001,12 +2021,16 @@
           ]
         },
         {
-          "title": "Forced Landing Without Power",
+          "title": "*** Forced Landing Without Power ***",
           "items": [
             {
               "prompt": "Airspeed",
               "expectation": "80 UP, 75 DOWN (MPH)",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+                        {
+              "prompt": "MEMORY ITEMS",
+              "type": "ITEM_TITLE"
             },
             {
               "prompt": "Mixture",
@@ -2111,8 +2135,12 @@
           ]
         },
         {
-          "title": "Engine Fire In Flight",
+          "title": "*** Engine Fire In Flight ***",
           "items": [
+                        {
+              "prompt": "MEMORY ITEMS",
+              "type": "ITEM_TITLE"
+            },
             {
               "prompt": "Mixture",
               "expectation": "IDLE CUTOFF",
@@ -2151,8 +2179,12 @@
           ]
         },
         {
-          "title": "Engine Fire During Start",
+          "title": "*** Engine Fire During Start ***",
           "items": [
+                        {
+              "prompt": "MEMORY ITEMS",
+              "type": "ITEM_TITLE"
+            },
             {
               "prompt": "Cranking",
               "expectation": "CONTINUE",
@@ -2186,8 +2218,12 @@
           ]
         },
         {
-          "title": "Electrical Fire In Flight",
+          "title": "*** Electrical Fire In Flight ***",
           "items": [
+                        {
+              "prompt": "MEMORY ITEMS",
+              "type": "ITEM_TITLE"
+            },
             {
               "prompt": "Master Switch",
               "expectation": "OFF",
@@ -2215,15 +2251,24 @@
           ]
         },
         {
-          "title": "Spin Recovery",
+          "title": "*** Spin Recovery ***",
           "items": [
             {
               "prompt": "Intentional spins are prohibited.",
               "type": "ITEM_NOTE"
             },
+                        {
+              "prompt": "MEMORY ITEMS",
+              "type": "ITEM_TITLE"
+            },
             {
               "prompt": "Throttle",
               "expectation": "IDLE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Ailerons",
+              "expectation": "NEUTRAL",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -2235,6 +2280,15 @@
               "prompt": "Control Wheel",
               "expectation": "BRISKLY FORWARD",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Inputs",
+              "expectation": "HOLD UNTIL STOPPED",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Ailerons NEUTRAL and Inputs HOLD are from the later 182Q POH (as N1080M), not the 1975 manual.",
+              "type": "ITEM_NOTE"
             },
             {
               "prompt": "Rudder",
