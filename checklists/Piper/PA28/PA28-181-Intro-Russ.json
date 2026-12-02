@@ -1878,8 +1878,16 @@
       "category": "emergency",
       "checklists": [
         {
-          "title": "Engine Fire During Start",
+          "title": "*** Engine Fire During Start ***",
           "items": [
+                                                {
+                          "prompt": "*** marks a memory checklist. Fly the MEMORY ITEMS from memory, then confirm them with the checklist and continue.",
+                          "type": "ITEM_NOTE"
+                        },
+                        {
+              "prompt": "MEMORY ITEMS",
+              "type": "ITEM_TITLE"
+            },
             {
               "prompt": "Starter",
               "expectation": "CRANK ENGINE",
@@ -1917,8 +1925,12 @@
           ]
         },
         {
-          "title": "Engine Power Loss During Takeoff",
+          "title": "*** Engine Power Loss During Takeoff ***",
           "items": [
+                        {
+              "prompt": "MEMORY ITEMS",
+              "type": "ITEM_TITLE"
+            },
             {
               "prompt": "Runway Left",
               "expectation": "LAND AHEAD",
@@ -1972,8 +1984,12 @@
           ]
         },
         {
-          "title": "Engine Power Loss In Flight",
+          "title": "*** Engine Power Loss In Flight ***",
           "items": [
+                        {
+              "prompt": "MEMORY ITEMS",
+              "type": "ITEM_TITLE"
+            },
             {
               "prompt": "Airspeed",
               "expectation": "76 KIAS (87 MPH)",
@@ -2015,6 +2031,10 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
+              "prompt": "CONFIRM, THEN CONTINUE",
+              "type": "ITEM_TITLE"
+            },
+            {
               "prompt": "Power Restored",
               "expectation": "HEAT OFF, PUMP OFF",
               "type": "ITEM_CHALLENGE_RESPONSE"
@@ -2031,7 +2051,7 @@
           ]
         },
         {
-          "title": "Power Off Landing",
+          "title": "*** Power Off Landing ***",
           "items": [
             {
               "prompt": "Trim",
@@ -2057,6 +2077,10 @@
               "prompt": "Radio",
               "expectation": "MAYDAY, 7700",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+                        {
+              "prompt": "MEMORY ITEMS",
+              "type": "ITEM_TITLE"
             },
             {
               "prompt": "Ignition",
@@ -2100,8 +2124,12 @@
           ]
         },
         {
-          "title": "Fire In Flight",
+          "title": "*** Fire In Flight ***",
           "items": [
+                        {
+              "prompt": "MEMORY ITEMS",
+              "type": "ITEM_TITLE"
+            },
             {
               "prompt": "Source Of Fire",
               "expectation": "CHECK",
@@ -2177,8 +2205,12 @@
           ]
         },
         {
-          "title": "Electric Trim Runaway",
+          "title": "*** Electric Trim Runaway ***",
           "items": [
+                        {
+              "prompt": "MEMORY ITEMS",
+              "type": "ITEM_TITLE"
+            },
             {
               "prompt": "Control Wheel",
               "expectation": "HOLD FIRMLY",
@@ -2188,6 +2220,10 @@
               "prompt": "Elec Pitch Trim Switch",
               "expectation": "PUSH OFF",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "CONFIRM, THEN CONTINUE",
+              "type": "ITEM_TITLE"
             },
             {
               "prompt": "Trim",
@@ -2214,11 +2250,15 @@
           ]
         },
         {
-          "title": "Spin Recovery",
+          "title": "*** Spin Recovery ***",
           "items": [
             {
               "prompt": "Intentional spins are prohibited.",
               "type": "ITEM_NOTE"
+            },
+                        {
+              "prompt": "MEMORY ITEMS",
+              "type": "ITEM_TITLE"
             },
             {
               "prompt": "Throttle",
@@ -2249,6 +2289,10 @@
               "prompt": "Control Wheel",
               "expectation": "EASE BACK TO LEVEL",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "This POH order matches PARE (Power, Ailerons, Rudder, Elevator).",
+              "type": "ITEM_NOTE"
             }
           ]
         }
