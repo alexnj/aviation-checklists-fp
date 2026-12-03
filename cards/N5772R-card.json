@@ -35,6 +35,7 @@
     "V Speeds|VNE 198 (red line) => VNE 198 (red line)",
     "V Speeds|VNO 176 (top of green arc) => VNO 176 (top green arc)",
     "V Speeds|VA 116 (maneuvering) => VA 116 (maneuvering)",
+    "V Speeds|VA 110/105/97 at 2,470/2,250/1,941 lb => VA 110/105/97 (2,470/2,250/1,941)",
     "V Speeds|VFE 115 (flaps extended) => VFE 115 (flaps)",
     "V Speeds|VLE 132 (gear extended) => VLE 132 (gear ext)",
     "V Speeds|VLO 132 down, 107 up (gear operating) => VLO 132 down, 107 up",
