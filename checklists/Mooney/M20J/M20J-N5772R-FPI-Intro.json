@@ -11,6 +11,115 @@
       "category": "normal",
       "checklists": [
         {
+          "title": "V Speeds (KIAS) Max Gr. Wt. 2,740 lb",
+          "items": [
+            {
+              "prompt": "LIMITS",
+              "type": "ITEM_TITLE"
+            },
+            {
+              "prompt": "VNE 198 (red line)",
+              "type": "ITEM_PLAINTEXT"
+            },
+            {
+              "prompt": "VNO 176 (top of green arc)",
+              "type": "ITEM_PLAINTEXT"
+            },
+            {
+              "prompt": "VA 116 (maneuvering)",
+              "type": "ITEM_PLAINTEXT"
+            },
+            {
+              "prompt": "VA 110/105/97 at 2,470/2,250/1,941 lb",
+              "type": "ITEM_PLAINTEXT"
+            },
+            {
+              "prompt": "VFE 115 (flaps extended)",
+              "type": "ITEM_PLAINTEXT"
+            },
+            {
+              "prompt": "VLE 132 (gear extended)",
+              "type": "ITEM_PLAINTEXT"
+            },
+            {
+              "prompt": "VLO 132 down, 107 up (gear operating)",
+              "type": "ITEM_PLAINTEXT"
+            },
+            {
+              "prompt": "STALL, WINGS LEVEL",
+              "type": "ITEM_TITLE"
+            },
+            {
+              "prompt": "VS Gear up, flaps 0: 61",
+              "type": "ITEM_PLAINTEXT"
+            },
+            {
+              "prompt": "VS0 Gear down, flaps full: 54",
+              "type": "ITEM_PLAINTEXT"
+            },
+            {
+              "prompt": "TAKEOFF",
+              "type": "ITEM_TITLE"
+            },
+            {
+              "prompt": "VR 63 (62 max performance)",
+              "type": "ITEM_PLAINTEXT"
+            },
+            {
+              "prompt": "Gear up before 106",
+              "type": "ITEM_PLAINTEXT"
+            },
+            {
+              "prompt": "CLIMB",
+              "type": "ITEM_TITLE"
+            },
+            {
+              "prompt": "VX 69 (+1 per 5,000 ft)",
+              "type": "ITEM_PLAINTEXT"
+            },
+            {
+              "prompt": "VY 88 (82 at 10,000 ft)",
+              "type": "ITEM_PLAINTEXT"
+            },
+            {
+              "prompt": "Normal climb 91 to 100",
+              "type": "ITEM_PLAINTEXT"
+            },
+            {
+              "prompt": "FPI practice: 100",
+              "type": "ITEM_PLAINTEXT"
+            },
+            {
+              "prompt": "GLIDE",
+              "type": "ITEM_TITLE"
+            },
+            {
+              "prompt": "VG 91 (gear, flaps up)",
+              "type": "ITEM_PLAINTEXT"
+            },
+            {
+              "prompt": "APPROACH",
+              "type": "ITEM_TITLE"
+            },
+            {
+              "prompt": "Normal approach 71",
+              "type": "ITEM_PLAINTEXT"
+            },
+            {
+              "prompt": "Max performance approach 65",
+              "type": "ITEM_PLAINTEXT"
+            },
+            {
+              "prompt": "Power-off landing 71",
+              "type": "ITEM_PLAINTEXT"
+            },
+            {
+              "prompt": "Full flaps (33) below VFE 115",
+              "type": "ITEM_PLAINTEXT"
+            }
+          ]
+        },
+        {
           "title": "Preflight Inspection",
           "items": [
             {
@@ -1186,6 +1295,10 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
+              "prompt": "Power changes: to increase, mixture rich, RPM up, then throttle. To reduce, throttle (MAP) first, then RPM.",
+              "type": "ITEM_NOTE"
+            },
+            {
               "prompt": "Airspeed",
               "expectation": "91-100 KIAS",
               "type": "ITEM_CHALLENGE_RESPONSE"
@@ -1224,6 +1337,10 @@
               "prompt": "Propeller",
               "expectation": "2400 RPM",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Setting cruise power: reduce MAP first, then RPM, then lean.",
+              "type": "ITEM_NOTE"
             },
             {
               "prompt": "See the visor for cruise performance combinations at various altitudes.",
@@ -1280,6 +1397,10 @@
             },
             {
               "prompt": "Begin slowing down and descending EARLY. The M20J is clean and slippery, and slips are largely ineffective.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "FPI practice descent: 18\" MAP, 2300 to 2400 RPM.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1375,6 +1496,26 @@
               "prompt": "Parking Brake",
               "expectation": "OFF (RECHECK)",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "FPI pattern practice (technique, not POH). Prop full forward and gear down throughout the pattern.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Downwind: flaps up, 21\" MAP, 90 KIAS.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Abeam the numbers: half flaps, 16 to 17\" MAP, 90 KIAS, 500 FPM.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Base: full flaps, 14\" MAP, 80 KIAS.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Final: 12 to 14\" MAP, 70 KIAS.",
+              "type": "ITEM_NOTE"
             }
           ]
         },

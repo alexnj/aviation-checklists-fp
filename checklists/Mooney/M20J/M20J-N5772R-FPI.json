@@ -17,6 +17,7 @@
             {"prompt": "VNE 198 (red line)", "type": "ITEM_PLAINTEXT"},
             {"prompt": "VNO 176 (top of green arc)", "type": "ITEM_PLAINTEXT"},
             {"prompt": "VA 116 (maneuvering)", "type": "ITEM_PLAINTEXT"},
+            {"prompt": "VA 110/105/97 at 2,470/2,250/1,941 lb", "type": "ITEM_PLAINTEXT"},
             {"prompt": "VFE 115 (flaps extended)", "type": "ITEM_PLAINTEXT"},
             {"prompt": "VLE 132 (gear extended)", "type": "ITEM_PLAINTEXT"},
             {"prompt": "VLO 132 down, 107 up (gear operating)", "type": "ITEM_PLAINTEXT"},
