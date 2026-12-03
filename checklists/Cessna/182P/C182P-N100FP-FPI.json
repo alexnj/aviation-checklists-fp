@@ -1714,12 +1714,17 @@
           "title": "Autopilot Malfunction",
           "items": [
             {
-              "prompt": "S-TEC System 40/50, no REV button. Panel AP toggle at far left. Yoke disconnect to be confirmed.",
+              "prompt": "S-TEC System 40/50, no REV button. Red AP disconnect on the left of the pilot's yoke. Panel AP toggle at far left.",
               "type": "ITEM_NOTE"
             },
             {
               "prompt": "Control Wheel",
               "expectation": "HOLD FIRMLY",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "AP Disconnect (Yoke)",
+              "expectation": "PRESS",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
