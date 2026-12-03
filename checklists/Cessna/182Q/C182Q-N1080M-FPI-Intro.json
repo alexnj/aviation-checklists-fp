@@ -34,14 +34,6 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "New 2 blade propeller fitted at this annual, expected to match the old one.",
-              "type": "ITEM_NOTE"
-            },
-            {
-              "prompt": "TBC: any RPM limits in its paperwork.",
-              "type": "ITEM_NOTE"
-            },
-            {
               "prompt": "Annunciators, volts and amps are on the GI 275 engine monitor (EIS).",
               "type": "ITEM_NOTE"
             },
