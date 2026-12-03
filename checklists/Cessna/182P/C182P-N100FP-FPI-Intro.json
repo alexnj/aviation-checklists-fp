@@ -1879,7 +1879,7 @@
           "title": "Autopilot Malfunction #",
           "items": [
             {
-              "prompt": "The autopilot is an S-TEC System 40/50 family unit (handbook on board). Its controller has ON/OFF, ALT, NAV and APR buttons and the HDG/STB knob, with no REV button. The panel also has an AP toggle (with a test position) at the far left. A yoke disconnect is to be confirmed.",
+              "prompt": "The autopilot is an S-TEC System 40/50 family unit (handbook on board). Its controller has ON/OFF, ALT, NAV and APR buttons and the HDG/STB knob, with no REV button. The panel also has an AP toggle (with a test position) at the far left. The red button on the left side of the pilot's yoke is the autopilot disconnect.",
               "type": "ITEM_NOTE"
             },
             {
