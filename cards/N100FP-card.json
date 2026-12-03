@@ -427,6 +427,7 @@
         "color": "blue",
         "lines": [
           "Autopilot Malfunction|Control Wheel => Hold Wheel",
+          "Autopilot Malfunction|AP Disconnect (Yoke) => AP Disc (Yoke) – Press",
           "Autopilot Malfunction|Controller => Controller – Off",
           "Autopilot Malfunction|Panel AP Switch => Panel AP – Off",
           "Autopilot Malfunction|If Still Engaged => A/P Breaker – Out"
