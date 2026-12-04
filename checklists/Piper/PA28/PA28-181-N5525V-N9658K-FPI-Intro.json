@@ -11,6 +11,35 @@
       "category": "normal",
       "checklists": [
         {
+          "title": "How To Use",
+          "items": [
+            {
+              "prompt": "This Intro is the training version: it explains the airplane and FPI practice. Fly from the Standard checklist or the card.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Standard checklist: read-do. Read each item, do it, touch the control, then say the response.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Card: do-verify. Do the flow from memory, then confirm with the card. Keep it at hand.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Start each checklist at its trigger, the \"When\" line at its top. Each normal checklist ends with a COMPLETE line: say it aloud.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Interrupted? Restart that checklist from its first item.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "*** around a title marks a memory checklist. Items marked FPI are club practice, and technique notes say so: neither is from the POH.",
+              "type": "ITEM_NOTE"
+            }
+          ]
+        },
+        {
           "title": "Read Me First (Checkout Marks)",
           "items": [
             {
@@ -133,7 +162,7 @@
             },
             {
               "prompt": "Wx, W&B, Performance",
-              "expectation": "REVIEW",
+              "expectation": "WITHIN LIMITS",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -186,7 +215,7 @@
             },
             {
               "prompt": "Fuel Quantity",
-              "expectation": "CHECK",
+              "expectation": "NOTE GAUGES",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -432,7 +461,7 @@
             },
             {
               "prompt": "Lights, Pitot Heat",
-              "expectation": "CHECK",
+              "expectation": "WORKING, THEN OFF",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -454,16 +483,19 @@
               "prompt": "Belts, Harness",
               "expectation": "FASTEN, TEST REEL",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "PREFLIGHT COMPLETE",
+              "type": "ITEM_TITLE"
             }
           ]
         },
         {
-          "title": "Before Starting",
+          "title": "Before Start",
           "items": [
             {
-              "prompt": "Preflight",
-              "expectation": "COMPLETE",
-              "type": "ITEM_CHALLENGE_RESPONSE"
+              "prompt": "When: preflight done, passengers aboard and briefed.",
+              "type": "ITEM_NOTE"
             },
             {
               "prompt": "Brakes",
@@ -493,11 +525,15 @@
               "prompt": "Autopilot (25V)",
               "expectation": "OFF",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "BEFORE START COMPLETE",
+              "type": "ITEM_TITLE"
             }
           ]
         },
         {
-          "title": "Cold Start",
+          "title": "Start (Cold)",
           "items": [
             {
               "prompt": "Throttle",
@@ -588,7 +624,7 @@
             },
             {
               "prompt": "Fuel Pressure",
-              "expectation": "CHECK",
+              "expectation": "IN GREEN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -604,11 +640,15 @@
             {
               "prompt": "Both Archers have a GDL 88. It self tests at power up and shows failures as annunciations (Garmin ICA 190-01310-01).",
               "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "START COMPLETE",
+              "type": "ITEM_TITLE"
             }
           ]
         },
         {
-          "title": "Hot Start",
+          "title": "Start (Hot)",
           "items": [
             {
               "prompt": "Throttle",
@@ -658,11 +698,15 @@
               "prompt": "Oil Pressure",
               "expectation": "CHECK IN 30 SEC",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "START COMPLETE",
+              "type": "ITEM_TITLE"
             }
           ]
         },
         {
-          "title": "Flooded Engine Clearing",
+          "title": "Start (Flooded)",
           "items": [
             {
               "prompt": "Throttle",
@@ -701,14 +745,22 @@
             },
             {
               "prompt": "Oil Pressure",
-              "expectation": "CHECK",
+              "expectation": "GREEN IN 30 SEC",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "START COMPLETE",
+              "type": "ITEM_TITLE"
             }
           ]
         },
         {
           "title": "Before Taxi",
           "items": [
+            {
+              "prompt": "When: engine running, before moving.",
+              "type": "ITEM_NOTE"
+            },
             {
               "prompt": "Warm-Up",
               "expectation": "1000 TO 1200 RPM",
@@ -729,7 +781,7 @@
             },
             {
               "prompt": "Radios, Transponder",
-              "expectation": "SET",
+              "expectation": "SET, XPDR ALT",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -754,24 +806,32 @@
             },
             {
               "prompt": "Brakes",
-              "expectation": "CHECK",
+              "expectation": "TESTED",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
               "prompt": "Steering",
-              "expectation": "CHECK",
+              "expectation": "TESTED",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
               "prompt": "Flight Instruments",
-              "expectation": "CHECK",
+              "expectation": "CORRECT IN TURNS",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "BEFORE TAXI COMPLETE",
+              "type": "ITEM_TITLE"
             }
           ]
         },
         {
           "title": "Runup",
           "items": [
+            {
+              "prompt": "When: in the run-up area, into wind, brakes held.",
+              "type": "ITEM_NOTE"
+            },
             {
               "prompt": "Parking Brake",
               "expectation": "SET",
@@ -812,7 +872,7 @@
             },
             {
               "prompt": "Carburetor Heat",
-              "expectation": "CHECK",
+              "expectation": "ON, RPM DROP, OFF",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -826,7 +886,7 @@
             },
             {
               "prompt": "Fuel Pressure",
-              "expectation": "CHECK",
+              "expectation": "IN GREEN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -847,6 +907,10 @@
             {
               "prompt": "Warm enough when the throttle opens without faltering. Pump OFF proves the engine pump.",
               "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "RUNUP COMPLETE",
+              "type": "ITEM_TITLE"
             }
           ]
         },
@@ -854,13 +918,21 @@
           "title": "Pre Takeoff",
           "items": [
             {
-              "prompt": "Master Switch",
-              "expectation": "ON",
+              "prompt": "When: holding short, stopped.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "CRITICAL ITEMS FIRST: trim, flaps, fuel and fuel pump, carb heat, mixture and primer come first because a miss there hurts most on the takeoff roll. Then gauges, instruments, seats, belts, controls and doors.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Trim",
+              "expectation": "TAKEOFF",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Flight Instruments",
-              "expectation": "SET",
+              "prompt": "Flaps",
+              "expectation": "UP (25° SHORT/SOFT)",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -878,18 +950,8 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Engine Gauges",
-              "expectation": "CHECK",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
               "prompt": "Carburetor Heat",
               "expectation": "OFF",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Seat Backs",
-              "expectation": "ERECT",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -907,18 +969,28 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
+              "prompt": "Master Switch",
+              "expectation": "ON",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Engine Gauges",
+              "expectation": "IN GREEN",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Flight Instruments",
+              "expectation": "SET, HDG TO COMPASS",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Seat Backs",
+              "expectation": "ERECT",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
               "prompt": "Belts (Empty Seats Too)",
               "expectation": "FASTENED",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Flaps",
-              "expectation": "UP (25° SHORT/SOFT)",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Trim",
-              "expectation": "SET",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -938,7 +1010,7 @@
             },
             {
               "prompt": "Departure Briefing",
-              "expectation": "DONE",
+              "expectation": "BRIEFED ALOUD",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -958,6 +1030,10 @@
             {
               "prompt": "Lineup: confirm the runway. The heading matches and the signs and markings agree.",
               "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "PRE TAKEOFF COMPLETE",
+              "type": "ITEM_TITLE"
             }
           ]
         },
@@ -981,7 +1057,7 @@
             },
             {
               "prompt": "Engine Instruments",
-              "expectation": "CHECK",
+              "expectation": "IN GREEN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -1114,7 +1190,7 @@
             },
             {
               "prompt": "Engine Instruments",
-              "expectation": "CHECK",
+              "expectation": "IN GREEN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             }
           ]
@@ -1150,7 +1226,7 @@
             },
             {
               "prompt": "Engine Instruments",
-              "expectation": "CHECK",
+              "expectation": "IN GREEN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             }
           ]
@@ -1158,6 +1234,10 @@
         {
           "title": "Descent",
           "items": [
+            {
+              "prompt": "When: leaving cruise altitude.",
+              "type": "ITEM_NOTE"
+            },
             {
               "prompt": "Throttle",
               "expectation": "2500 RPM",
@@ -1191,6 +1271,10 @@
             {
               "prompt": "In a long power off descent, clear the engine by opening and closing the throttle.",
               "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "DESCENT COMPLETE",
+              "type": "ITEM_TITLE"
             }
           ]
         },
@@ -1198,19 +1282,12 @@
           "title": "Before Landing",
           "items": [
             {
-              "prompt": "Fuel Selector",
-              "expectation": "FULLEST TANK",
-              "type": "ITEM_CHALLENGE_RESPONSE"
+              "prompt": "When: midfield downwind, or 5 nm out on a straight-in.",
+              "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Seat Backs",
-              "expectation": "ERECT",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Belts, Harness",
-              "expectation": "FASTEN, ADJUST",
-              "type": "ITEM_CHALLENGE_RESPONSE"
+              "prompt": "FLOW BY BCCGUMPFS: Boost (electric fuel pump ON), Cowl flaps (none), Carb heat if required, Gas (fullest tank), Undercarriage (fixed), Mixture, Prop (fixed pitch), Flaps (Normal Landing), Seat backs and belts, Switches (autopilot OFF on 25V).",
+              "type": "ITEM_NOTE"
             },
             {
               "prompt": "Electric Fuel Pump",
@@ -1218,8 +1295,17 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Autopilot (25V)",
-              "expectation": "OFF",
+              "prompt": "Carburetor Heat",
+              "expectation": "ONLY IF REQD",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Heat reduces power, which matters in a go around. Full throttle with heat on can cause detonation.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Fuel Selector",
+              "expectation": "FULLEST TANK",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -1232,13 +1318,23 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Carburetor Heat",
-              "expectation": "ONLY IF REQD",
+              "prompt": "Seat Backs",
+              "expectation": "ERECT",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Heat reduces power, which matters in a go around. Full throttle with heat on can cause detonation.",
-              "type": "ITEM_NOTE"
+              "prompt": "Belts, Harness",
+              "expectation": "FASTEN, ADJUST",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Autopilot (25V)",
+              "expectation": "OFF",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "BEFORE LANDING COMPLETE",
+              "type": "ITEM_TITLE"
             }
           ]
         },
@@ -1375,6 +1471,10 @@
           "title": "After Landing",
           "items": [
             {
+              "prompt": "When: clear of the runway, stopped.",
+              "type": "ITEM_NOTE"
+            },
+            {
               "prompt": "Flaps",
               "expectation": "UP",
               "type": "ITEM_CHALLENGE_RESPONSE"
@@ -1398,12 +1498,20 @@
               "prompt": "Mixture",
               "expectation": "LEAN FOR TAXI",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "AFTER LANDING COMPLETE",
+              "type": "ITEM_TITLE"
             }
           ]
         },
         {
           "title": "Securing Airplane",
           "items": [
+            {
+              "prompt": "When: parked, engine running.",
+              "type": "ITEM_NOTE"
+            },
             {
               "prompt": "Flaps",
               "expectation": "UP",
@@ -1492,7 +1600,7 @@
             },
             {
               "prompt": "Tach Logbook",
-              "expectation": "COMPLETE",
+              "expectation": "ENTRY MADE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -1519,6 +1627,10 @@
               "prompt": "Doors, Hangar",
               "expectation": "LOCK",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "SECURING COMPLETE",
+              "type": "ITEM_TITLE"
             }
           ]
         }
@@ -1577,7 +1689,7 @@
             },
             {
               "prompt": "Engine Gauges",
-              "expectation": "CHECK",
+              "expectation": "SCAN FOR CAUSE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -1646,7 +1758,7 @@
           "items": [
             {
               "prompt": "Oil Pressure",
-              "expectation": "CHECK",
+              "expectation": "WATCH FOR DROP",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -1744,70 +1856,70 @@
         {
           "title": "Lost Communications",
           "items": [
-          {
+            {
             "prompt": "Mic Button",
             "expectation": "NOT STUCK",
             "type": "ITEM_CHALLENGE_RESPONSE"
           },
-          {
+            {
             "prompt": "Audio Panel",
             "expectation": "CORRECT RADIO",
             "type": "ITEM_CHALLENGE_RESPONSE"
           },
-          {
+            {
             "prompt": "Volume, Squelch",
             "expectation": "UP, CHECK",
             "type": "ITEM_CHALLENGE_RESPONSE"
           },
-          {
+            {
             "prompt": "Frequency",
             "expectation": "CORRECT",
             "type": "ITEM_CHALLENGE_RESPONSE"
           },
-          {
+            {
             "prompt": "Headset, Mic Jacks",
             "expectation": "PLUGGED IN",
             "type": "ITEM_CHALLENGE_RESPONSE"
           },
-          {
+            {
             "prompt": "Circuit Breakers",
             "expectation": "IN",
             "type": "ITEM_CHALLENGE_RESPONSE"
           },
-          {
+            {
             "prompt": "Still No Contact: Transponder",
             "expectation": "7600",
             "type": "ITEM_CHALLENGE_RESPONSE"
           },
-          {
+            {
             "prompt": "Class D",
             "expectation": "STAY OUTSIDE",
             "type": "ITEM_CHALLENGE_RESPONSE"
           },
-          {
+            {
             "prompt": "Traffic Flow",
             "expectation": "DETERMINE",
             "type": "ITEM_CHALLENGE_RESPONSE"
           },
-          {
+            {
             "prompt": "Pattern",
             "expectation": "JOIN, WATCH TOWER",
             "type": "ITEM_CHALLENGE_RESPONSE"
           },
-          {
+            {
             "prompt": "Light Signals",
             "expectation": "ACKNOWLEDGE",
             "type": "ITEM_CHALLENGE_RESPONSE"
           },
-          {
+            {
             "prompt": "Acknowledge light signals: day, rock the wings; night, flash the landing or nav lights (AIM).",
             "type": "ITEM_NOTE"
           },
-          {
+            {
             "prompt": "Steady green: cleared to land. Flashing green: return for landing. Steady red: give way, keep circling.",
             "type": "ITEM_NOTE"
           },
-          {
+            {
             "prompt": "Flashing red: airport unsafe, do not land. Alternating red and green: exercise extreme caution (14 CFR 91.125).",
             "type": "ITEM_NOTE"
           }
@@ -1880,11 +1992,11 @@
         {
           "title": "*** Engine Fire During Start ***",
           "items": [
-                                                {
+            {
                           "prompt": "*** marks a memory checklist. Fly the MEMORY ITEMS from memory, then confirm them with the checklist and continue.",
                           "type": "ITEM_NOTE"
                         },
-                        {
+            {
               "prompt": "MEMORY ITEMS",
               "type": "ITEM_TITLE"
             },
@@ -1927,7 +2039,7 @@
         {
           "title": "*** Engine Power Loss During Takeoff ***",
           "items": [
-                        {
+            {
               "prompt": "MEMORY ITEMS",
               "type": "ITEM_TITLE"
             },
@@ -1986,7 +2098,7 @@
         {
           "title": "*** Engine Power Loss In Flight ***",
           "items": [
-                        {
+            {
               "prompt": "MEMORY ITEMS",
               "type": "ITEM_TITLE"
             },
@@ -2078,7 +2190,7 @@
               "expectation": "MAYDAY, 7700",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-                        {
+            {
               "prompt": "MEMORY ITEMS",
               "type": "ITEM_TITLE"
             },
@@ -2126,13 +2238,13 @@
         {
           "title": "*** Fire In Flight ***",
           "items": [
-                        {
+            {
               "prompt": "MEMORY ITEMS",
               "type": "ITEM_TITLE"
             },
             {
               "prompt": "Source Of Fire",
-              "expectation": "CHECK",
+              "expectation": "IDENTIFY",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -2207,7 +2319,7 @@
         {
           "title": "*** Electric Trim Runaway ***",
           "items": [
-                        {
+            {
               "prompt": "MEMORY ITEMS",
               "type": "ITEM_TITLE"
             },
@@ -2256,7 +2368,7 @@
               "prompt": "Intentional spins are prohibited.",
               "type": "ITEM_NOTE"
             },
-                        {
+            {
               "prompt": "MEMORY ITEMS",
               "type": "ITEM_TITLE"
             },

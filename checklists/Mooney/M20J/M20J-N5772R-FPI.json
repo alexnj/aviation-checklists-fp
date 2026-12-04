@@ -1073,7 +1073,7 @@
               "expectation": "CLOSED",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {"prompt": "Elevator Trim", "expectation": "TRIMMED, HANDS OFF", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Elevator Trim", "expectation": "NO PRESSURE", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Mixture",
               "expectation": "PEAK EGT OR 50-100° ROP",

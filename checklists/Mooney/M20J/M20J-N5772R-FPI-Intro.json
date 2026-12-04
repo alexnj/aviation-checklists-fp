@@ -1366,7 +1366,7 @@
             },
             {
               "prompt": "Elevator Trim",
-              "expectation": "TRIMMED, HANDS OFF",
+              "expectation": "TRIMMED, NO PRESSURE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {

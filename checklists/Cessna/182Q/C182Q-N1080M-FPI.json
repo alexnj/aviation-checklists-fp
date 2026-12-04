@@ -11,6 +11,13 @@
       "category": "normal",
       "checklists": [
         {
+          "title": "How To Use",
+          "items": [
+            {"prompt": "Read-do: read each item, do it, touch the control, say the response. Card: flow, then confirm.", "type": "ITEM_NOTE"},
+            {"prompt": "Start at the \"When\" line. Interrupted? Restart from the first item. *** = memory items.", "type": "ITEM_NOTE"}
+          ]
+        },
+        {
           "title": "V Speeds (KIAS) MGW 2,950 lb",
           "items": [
             {
@@ -98,11 +105,7 @@
               "prompt": "COCKPIT",
               "type": "ITEM_TITLE"
             },
-            {
-              "prompt": "Wx, W&B, Performance",
-              "expectation": "REVIEW",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Wx, W&B, Performance", "expectation": "WITHIN LIMITS", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Documents (ARROW)",
               "expectation": "ON BOARD",
@@ -133,11 +136,7 @@
               "expectation": "EXTEND",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Fuel Quantity",
-              "expectation": "CHECK",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Fuel Quantity", "expectation": "NOTE GAUGES", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Lights, Pitot Heat",
               "expectation": "ON, CHECK, OFF",
@@ -348,21 +347,14 @@
               "expectation": "REMOVE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Final Walkaround",
-              "expectation": "COMPLETE",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            }
+            {"prompt": "Final Walkaround", "expectation": "COVERS, CHOCKS OFF", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "PREFLIGHT COMPLETE", "type": "ITEM_TITLE"}
           ]
         },
         {
-          "title": "Start",
+          "title": "Before Start",
           "items": [
-            {
-              "prompt": "Preflight Inspection",
-              "expectation": "COMPLETE",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "When: preflight done, passengers aboard and briefed.", "type": "ITEM_NOTE"},
             {
               "prompt": "Seats, Belts, Harness",
               "expectation": "ADJUST, LOCK",
@@ -398,6 +390,12 @@
               "expectation": "CHECK IN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "BEFORE START COMPLETE", "type": "ITEM_TITLE"}
+          ]
+        },
+        {
+          "title": "Start",
+          "items": [
             {
               "prompt": "Mixture",
               "expectation": "RICH",
@@ -467,14 +465,12 @@
               "expectation": "GREEN IN 30 SEC",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Overprimed or flooded: see Flooded Engine Clearing.",
-              "type": "ITEM_WARNING"
-            }
+            {"prompt": "Overprimed or flooded: see Start (Flooded).", "type": "ITEM_WARNING"},
+            {"prompt": "START COMPLETE", "type": "ITEM_TITLE"}
           ]
         },
         {
-          "title": "Flooded Engine Clearing",
+          "title": "Start (Flooded)",
           "items": [
             {
               "prompt": "Mixture",
@@ -505,12 +501,14 @@
               "prompt": "Start",
               "expectation": "REPEAT, NO PRIMING",
               "type": "ITEM_CHALLENGE_RESPONSE"
-            }
+            },
+            {"prompt": "START COMPLETE", "type": "ITEM_TITLE"}
           ]
         },
         {
           "title": "Before Taxi",
           "items": [
+            {"prompt": "When: engine running, before moving.", "type": "ITEM_NOTE"},
             {
               "prompt": "Mixture",
               "expectation": "LEAN FOR TAXI",
@@ -521,11 +519,7 @@
               "expectation": "ON",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Autopilot PFT",
-              "expectation": "COMPLETE",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Autopilot PFT", "expectation": "PASSED", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "GI 275 ADI, HSI",
               "expectation": "NO FLAGS",
@@ -546,20 +540,12 @@
               "expectation": "NO FAIL ANNUNCIATION",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Altimeter (Analog)",
-              "expectation": "SET",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Altimeter (Analog)", "expectation": "SET, FIELD ELEV ±75 FT", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "The analog altimeter is the primary altimeter.",
               "type": "ITEM_NOTE"
             },
-            {
-              "prompt": "Altimeter (GI 275)",
-              "expectation": "SET",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Altimeter (GI 275)", "expectation": "MATCHES ANALOG", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "ATIS, Radios, NAV 2",
               "expectation": "SET",
@@ -593,12 +579,14 @@
               "prompt": "GI 275 ADI, HSI",
               "expectation": "CHECK ON TAXI",
               "type": "ITEM_CHALLENGE_RESPONSE"
-            }
+            },
+            {"prompt": "BEFORE TAXI COMPLETE", "type": "ITEM_TITLE"}
           ]
         },
         {
           "title": "Runup",
           "items": [
+            {"prompt": "When: in the run-up area, into wind, brakes held.", "type": "ITEM_NOTE"},
             {
               "prompt": "Brakes",
               "expectation": "HOLD, SET",
@@ -614,11 +602,7 @@
               "expectation": "FREE, CORRECT",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Flight Instruments",
-              "expectation": "SET",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Flight Instruments", "expectation": "SET, HDG TO COMPASS", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Fuel Selector",
               "expectation": "BOTH",
@@ -673,11 +657,7 @@
               "expectation": "CHECK, GREEN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Ammeter, Volts",
-              "expectation": "CHECK",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Ammeter, Volts", "expectation": "CHARGING, IN GREEN", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Throttle",
               "expectation": "IDLE CHECK, 1000 RPM",
@@ -706,52 +686,14 @@
               "prompt": "Throttle Friction",
               "expectation": "ADJUST",
               "type": "ITEM_CHALLENGE_RESPONSE"
-            }
+            },
+            {"prompt": "RUNUP COMPLETE", "type": "ITEM_TITLE"}
           ]
         },
         {
           "title": "Pre Takeoff",
           "items": [
-            {
-              "prompt": "Departure Briefing",
-              "expectation": "REVIEW",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Emergency Briefing",
-              "expectation": "REVIEW",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "CDI Source",
-              "expectation": "SET (GI 275 HSI)",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Altitude Preselect",
-              "expectation": "SET",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "GA Button",
-              "expectation": "PRESS (TO MODE)",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "FD Lateral Mode",
-              "expectation": "HDG OR NAV",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Pitot Heat",
-              "expectation": "AS REQUIRED",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Autopilot",
-              "expectation": "OFF",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "When: holding short, stopped.", "type": "ITEM_NOTE"},
             {
               "prompt": "Trim (Elevator, Rudder)",
               "expectation": "TAKEOFF",
@@ -783,15 +725,16 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Parking Brake",
-              "expectation": "RELEASE",
+              "prompt": "Propeller",
+              "expectation": "HIGH RPM (FULL IN)",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Abort Plan",
-              "expectation": "READY",
+              "prompt": "Autopilot",
+              "expectation": "OFF",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "Pitot Heat", "expectation": "ON IF VISIBLE MOISTURE", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Lights",
               "expectation": "ON",
@@ -801,7 +744,36 @@
               "prompt": "Transponder",
               "expectation": "ALT",
               "type": "ITEM_CHALLENGE_RESPONSE"
-            }
+            },
+            {
+              "prompt": "CDI Source",
+              "expectation": "SET (GI 275 HSI)",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {"prompt": "Altitude Preselect", "expectation": "INITIAL ALTITUDE", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {
+              "prompt": "GA Button",
+              "expectation": "PRESS (TO MODE)",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "FD Lateral Mode",
+              "expectation": "HDG OR NAV",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {"prompt": "Departure Briefing", "expectation": "BRIEFED ALOUD", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Emergency Briefing", "expectation": "BRIEFED ALOUD", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {
+              "prompt": "Parking Brake",
+              "expectation": "RELEASE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Abort Plan",
+              "expectation": "READY",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {"prompt": "PRE TAKEOFF COMPLETE", "type": "ITEM_TITLE"}
           ]
         },
         {
@@ -1010,11 +982,7 @@
               "prompt": "No more than 75% power. Normal cruise is 55% to 75% (POH).",
               "type": "ITEM_NOTE"
             },
-            {
-              "prompt": "Elevator, Rudder Trim",
-              "expectation": "SET",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Elevator, Rudder Trim", "expectation": "NO PRESSURE", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Cowl Flaps",
               "expectation": "AS REQD FOR CHT",
@@ -1053,6 +1021,7 @@
         {
           "title": "Descent",
           "items": [
+            {"prompt": "When: leaving cruise altitude.", "type": "ITEM_NOTE"},
             {
               "prompt": "Power",
               "expectation": "AS DESIRED, IN STEPS",
@@ -1082,30 +1051,22 @@
               "prompt": "Landing Light",
               "expectation": "ON",
               "type": "ITEM_CHALLENGE_RESPONSE"
-            }
+            },
+            {"prompt": "DESCENT COMPLETE", "type": "ITEM_TITLE"}
           ]
         },
         {
           "title": "Before Landing",
           "items": [
+            {"prompt": "When: midfield downwind, or 5 nm out on a straight-in.", "type": "ITEM_NOTE"},
             {
-              "prompt": "Landing Light",
-              "expectation": "ON",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Seats, Belts, Harness",
-              "expectation": "ADJUST, LOCK",
+              "prompt": "Cowl Flaps",
+              "expectation": "CLOSED",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
               "prompt": "Carb Heat",
               "expectation": "ON, THEN THROTTLE",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Cowl Flaps",
-              "expectation": "CLOSED",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -1122,9 +1083,15 @@
               "prompt": "Full rich at low airports (POH).",
               "type": "ITEM_NOTE"
             },
+            {"prompt": "Propeller", "expectation": "HIGH RPM (FULL IN)", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
-              "prompt": "Propeller",
-              "expectation": "HIGH RPM (FULL IN)",
+              "prompt": "Seats, Belts, Harness",
+              "expectation": "ADJUST, LOCK",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Landing Light",
+              "expectation": "ON",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -1135,7 +1102,8 @@
             {
               "prompt": "Disengage the autopilot below 800 ft AGL, or 200 ft AGL on an approach (GFC 500 AFMS).",
               "type": "ITEM_NOTE"
-            }
+            },
+            {"prompt": "BEFORE LANDING COMPLETE", "type": "ITEM_TITLE"}
           ]
         },
         {
@@ -1276,6 +1244,7 @@
         {
           "title": "After Landing",
           "items": [
+            {"prompt": "When: clear of the runway, stopped.", "type": "ITEM_NOTE"},
             {
               "prompt": "Flaps",
               "expectation": "UP",
@@ -1315,12 +1284,14 @@
               "prompt": "Transponder",
               "expectation": "VFR",
               "type": "ITEM_CHALLENGE_RESPONSE"
-            }
+            },
+            {"prompt": "AFTER LANDING COMPLETE", "type": "ITEM_TITLE"}
           ]
         },
         {
           "title": "Securing Airplane",
           "items": [
+            {"prompt": "When: parked, engine running.", "type": "ITEM_NOTE"},
             {
               "prompt": "Parking Brake",
               "expectation": "SET",
@@ -1380,11 +1351,7 @@
               "expectation": "INSTALL",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "FPI Tach Logbook",
-              "expectation": "COMPLETE",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "FPI Tach Logbook", "expectation": "ENTRY MADE", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Refuel",
               "expectation": "AFTER EVERY FLIGHT",
@@ -1419,7 +1386,8 @@
               "prompt": "Doors, Baggage Door",
               "expectation": "LOCK",
               "type": "ITEM_CHALLENGE_RESPONSE"
-            }
+            },
+            {"prompt": "SECURING COMPLETE", "type": "ITEM_TITLE"}
           ]
         }
       ]
@@ -1520,11 +1488,7 @@
         {
           "title": "Low Oil Pressure",
           "items": [
-            {
-              "prompt": "Oil Temperature",
-              "expectation": "CHECK",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Oil Temperature", "expectation": "WATCH FOR RISE", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Pressure Gone, Temp Up",
               "expectation": "FAILURE LIKELY",
@@ -1705,11 +1669,11 @@
         {
           "title": "*** Autopilot Malfunction / Trim Runaway ***",
           "items": [
-                                                {
+            {
                           "prompt": "*** around a title marks memory items: fly them from memory, then confirm with the checklist.",
                           "type": "ITEM_NOTE"
                         },
-                        {
+            {
               "prompt": "MEMORY ITEMS",
               "type": "ITEM_TITLE"
             },
@@ -1809,7 +1773,7 @@
         {
           "title": "*** Engine Failure During Takeoff Roll ***",
           "items": [
-                        {
+            {
               "prompt": "MEMORY ITEMS",
               "type": "ITEM_TITLE"
             },
@@ -1857,7 +1821,7 @@
         {
           "title": "*** Engine Failure After Takeoff ***",
           "items": [
-                        {
+            {
               "prompt": "MEMORY ITEMS",
               "type": "ITEM_TITLE"
             },
@@ -1901,7 +1865,7 @@
         {
           "title": "*** Engine Failure In Flight - Restart ***",
           "items": [
-                        {
+            {
               "prompt": "MEMORY ITEMS",
               "type": "ITEM_TITLE"
             },
@@ -1945,7 +1909,7 @@
               "expectation": "70 UP, 65 DOWN (KIAS)",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-                        {
+            {
               "prompt": "MEMORY ITEMS",
               "type": "ITEM_TITLE"
             },
@@ -2054,7 +2018,7 @@
         {
           "title": "*** Engine Fire In Flight ***",
           "items": [
-                        {
+            {
               "prompt": "MEMORY ITEMS",
               "type": "ITEM_TITLE"
             },
@@ -2098,7 +2062,7 @@
         {
           "title": "*** Engine Fire During Start ***",
           "items": [
-                        {
+            {
               "prompt": "MEMORY ITEMS",
               "type": "ITEM_TITLE"
             },
@@ -2147,7 +2111,7 @@
         {
           "title": "*** Electrical Fire In Flight ***",
           "items": [
-                        {
+            {
               "prompt": "MEMORY ITEMS",
               "type": "ITEM_TITLE"
             },
@@ -2176,7 +2140,7 @@
         {
           "title": "*** Cabin Fire ***",
           "items": [
-                        {
+            {
               "prompt": "MEMORY ITEMS",
               "type": "ITEM_TITLE"
             },
@@ -2213,7 +2177,7 @@
               "prompt": "Intentional spins are prohibited.",
               "type": "ITEM_NOTE"
             },
-                        {
+            {
               "prompt": "MEMORY ITEMS",
               "type": "ITEM_TITLE"
             },
