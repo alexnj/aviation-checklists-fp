@@ -426,8 +426,8 @@
     "lines": [
       "!Fuel: 40 gal usable (43 total), BOTH for takeoff and landing",
       "!Oil: add 1 qt at 5 (min 4), 2 qt in baggage",
-      "!Max gross 2,400 lb. Baggage 120 lb fwd, 50 aft, 120 total",
-      "!Limits: 2700 RPM, oil 25-100 psi, oil temp 245°F"
+      "!Limits: 2700 RPM, oil 25-100 psi, oil temp 245°F",
+      "Preflight Inspection|Main Wheel, Tire + Preflight Inspection|Nose tire 31 psi (5.00-5) or 26 psi (6.00-6), POH 8-12. => Tires: mains 29 psi; nose 31 psi (5.00-5 tire) or 26 psi (6.00-6 tire)"
     ]
   }
 }

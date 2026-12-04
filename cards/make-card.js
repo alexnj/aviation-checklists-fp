@@ -23,22 +23,27 @@ const problems=[],unlinked=[];let linked=0;
 function resolve(spec){
   if(spec.startsWith('!')){unlinked.push(spec.slice(1));return spec.slice(1);}
   const [ref,short]=spec.split(' => ');
-  const m=ref.match(/^(.*?)\|(.*?)(?:~(\d+))?$/);
-  if(!m){problems.push('bad spec '+spec);return spec;}
-  const [,cl,prompt,nStr]=m;const n=nStr?+nStr:1;
-  const items=lists[cl]||lists[Object.keys(lists).find(k=>k.startsWith(cl))];
-  if(!items){problems.push(`NO CHECKLIST "${cl}" for ${spec}`);return short||prompt;}
-  const hits=items.filter(i=>norm(i.prompt)===prompt);
-  if(hits.length<n){problems.push(`NO ITEM "${cl}|${prompt}" occurrence ${n}`);return short||prompt;}
-  const it=hits[n-1];linked++;
-  const src=(it.prompt+' '+(it.expectation||'')).replace(/,/g,'');
+  // Several items may back one line: "A|x + B|y => text". Numbers are checked against all of them.
+  const refs=ref.split(' + ');let src='',first=null;
+  for(const r of refs){
+    const m=r.match(/^(.*?)\|(.*?)(?:~(\d+))?$/);
+    if(!m){problems.push('bad spec '+spec);return short||spec;}
+    const [,cl,prompt,nStr]=m;const n=nStr?+nStr:1;
+    const items=lists[cl]||lists[Object.keys(lists).find(k=>k.startsWith(cl))];
+    if(!items){problems.push(`NO CHECKLIST "${cl}" for ${spec}`);return short||prompt;}
+    const hits=items.filter(i=>norm(i.prompt)===prompt);
+    if(hits.length<n){problems.push(`NO ITEM "${cl}|${prompt}" occurrence ${n}`);return short||prompt;}
+    const it=hits[n-1];if(!first)first=it;
+    src+=' '+(it.prompt+' '+(it.expectation||'')).replace(/,/g,'');
+  }
+  linked++;
   if(short){
     for(const num of (short.match(/\d+(?:\.\d+)?/g)||[])){
-      if(!src.includes(num))problems.push(`NUMBER ${num} in "${short}" not in source "${it.prompt} = ${it.expectation||''}"`);
+      if(!src.includes(num))problems.push(`NUMBER ${num} in "${short}" not in source "${src.trim()}"`);
     }
     return short;
   }
-  return norm(it.prompt)+(it.expectation?' – '+it.expectation:'');
+  return norm(first.prompt)+(first.expectation?' – '+first.expectation:'');
 }
 const COL={blue:'#1f4e9c',green:'#2e7d32',orange:'#c26a00',red:'#b3261e',purple:'#6a3d9a',yellow:'#c9a100'};
 const W=396,H=612,M=14,G=5,FS=6.5,LH=1.0;

@@ -457,7 +457,8 @@
       "!Fuel: 75 gal usable (80 total)",
       "!Oil: add 1 qt at 9, full 12",
       "!CHT: <380°F, redline 400°F",
-      "!Red lines on EDM too high: use club limit"
+      "!Red lines on EDM too high: use club limit",
+      "Preflight Inspection|Nose Wheel, Strut, Tire + Preflight Inspection|Main Wheel, Brake, Tire => Tires: nose 49 psi, mains 42 psi"
     ]
   },
   "backSubtitle": "FLY THE PLANE first. Boxed items are memory items (*** in the checklist). Then confirm with the full checklist.",

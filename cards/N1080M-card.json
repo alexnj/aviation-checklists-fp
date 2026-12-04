@@ -467,8 +467,8 @@
     "lines": [
       "!Fuel: 75 gal usable (80), 37 per side level flight",
       "!Oil: add 1 qt at 9, 12 full, 2 qt in baggage",
-      "!Max gross 2,950 lb. Baggage 200 lb combined",
-      "!Limits: 2400 RPM, oil 240°F, 10-100 psi. CHT club 380"
+      "!Limits: 2400 RPM, oil 240°F, 10-100 psi. CHT club 380",
+      "Preflight Inspection|Nose Wheel, Strut, Tire + Preflight Inspection|Main Wheel, Brake, Tire => Tires: nose 49 psi, mains 42 psi"
     ]
   }
 }

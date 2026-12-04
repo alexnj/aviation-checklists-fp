@@ -44,7 +44,7 @@
       "head": "EXTERIOR",
       "color": "blue",
       "lines": [
-        "Preflight Inspection|Main Gear, Tire, Brake~1 => L Main Gear – 30 PSI",
+        "Preflight Inspection|Main Gear, Tire, Brake~1 => L Main Gear · Tire · Brake",
         "Preflight Inspection|Wing Fuel Sump Drains~1 => L Sump – Drain",
         "Preflight Inspection|Fuel Qty & Cap~1 => L Fuel Qty, Cap – Check",
         "Preflight Inspection|Fuel Tank Vent~1 => L Vent – Clear",
@@ -57,13 +57,13 @@
         "Preflight Inspection|Flap, Aileron, Linkage => R Wing Controls – Check",
         "Preflight Inspection|Fuel Qty & Cap~2 => R Fuel Qty, Cap – Check",
         "Preflight Inspection|Wing Fuel Sump Drains~2 => R Sump – Drain",
-        "Preflight Inspection|Main Gear, Tire, Brake~2 => R Main Gear – 30 PSI",
+        "Preflight Inspection|Main Gear, Tire, Brake~2 => R Main Gear · Tire · Brake",
         "Preflight Inspection|Fuel Drain, Gascolator => Gascolator – Drain",
         "Preflight Inspection|Oil (Min 5, Max 8 qt) => Oil – 5 Min, 8 Max",
         "Preflight Inspection|Cowl Fasteners & Flaps => Cowl, Cowl Flaps – Secure",
         "Preflight Inspection|Prop & Spinner => Prop, Spinner – Check",
         "Preflight Inspection|Air Inlets & Filter => Air Inlets – Clear, Plugs Out",
-        "Preflight Inspection|Nose Gear, Tire, Linkage => Nose Gear – 49 PSI",
+        "Preflight Inspection|Nose Gear, Tire, Linkage => Nose Gear · Tire · Linkage",
         "Preflight Inspection|Baggage Door => Baggage Door – Secure",
         "Preflight Inspection|Final Walkaround => Final Walkaround – Done"
       ]
@@ -542,11 +542,9 @@
     "head": "N5772R DATA",
     "lines": [
       "Preflight Inspection|Oil (Min 5, Max 8 qt) => Oil: 5 qt min, 8 qt full",
-      "Preflight Inspection|Nose Gear, Tire, Linkage => Tires: nose 49 PSI",
-      "Preflight Inspection|Main Gear, Tire, Brake~1 => Tires: main 30 PSI",
       "!Fuel: 64 gal usable (2 tanks, AFM 2-9)",
       "!Refuel: 25 gal per side (club policy)",
-      "!Max gross weight 2,740 lb (V Speeds title)"
+      "Preflight Inspection|Nose Gear, Tire, Linkage + Preflight Inspection|Main Gear, Tire, Brake => Tires: nose 49 psi, mains 30 psi"
     ]
   },
   "backSubtitle": "FLY THE PLANE first. Boxed items are memory items (*** in the checklist). Then confirm with the full checklist.",

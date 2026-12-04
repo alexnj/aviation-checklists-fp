@@ -428,8 +428,8 @@
     "lines": [
       "!Fuel: 48 gal usable (50 total), alternate tanks",
       "!Oil: add 1 qt at 5, 2 qt in baggage",
-      "!Max gross 2,550 lb. Baggage 200 lb max",
-      "!Limits: 2700 RPM, oil 25-90 psi, oil temp 245°F"
+      "!Limits: 2700 RPM, oil 25-90 psi, oil temp 245°F",
+      "Preflight Inspection|Nose Gear Strut, Tire + Preflight Inspection|Tire, Brakes => Tires: nose 18 psi, mains 24 psi"
     ]
   }
 }
