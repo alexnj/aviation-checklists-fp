@@ -11,6 +11,35 @@
       "category": "normal",
       "checklists": [
         {
+          "title": "How To Use",
+          "items": [
+            {
+              "prompt": "This Intro is the training version: it explains the airplane and FPI practice. Fly from the Standard checklist or the card.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Standard checklist: read-do. Read each item, do it, touch the control, then say the response.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Card: do-verify. Do the flow from memory, then confirm with the card. Keep it at hand.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Start each checklist at its trigger, the \"When\" line at its top. Each normal checklist ends with a COMPLETE line: say it aloud.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Interrupted? Restart that checklist from its first item.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "*** around a title marks a memory checklist. Items marked FPI are club practice, and technique notes say so: neither is from the POH.",
+              "type": "ITEM_NOTE"
+            }
+          ]
+        },
+        {
           "title": "V Speeds (KIAS) Max Gr. Wt. 2,740 lb",
           "items": [
             {
@@ -145,7 +174,7 @@
             },
             {
               "prompt": "Documents (ARROW)",
-              "expectation": "CHECK",
+              "expectation": "ON BOARD",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -178,7 +207,7 @@
             },
             {
               "prompt": "Fuel Quantity Indicators",
-              "expectation": "CHECK",
+              "expectation": "MATCH VISUAL",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -255,7 +284,7 @@
               "prompt": "FPI at LVK: refuel to 25 gal per side using the visual fuel gauges on the wing. Do not top off.",
               "type": "ITEM_NOTE"
             },
-           {
+            {
               "prompt": "Pitot Tube & Stall Warning Vane",
               "expectation": "REMOVE COVER, CLEAR / CHECK",
               "type": "ITEM_CHALLENGE_RESPONSE"
@@ -469,26 +498,29 @@
             },
             {
               "prompt": "Final Walkaround",
-              "expectation": "COMPLETE",
+              "expectation": "COVERS, CHOCKS, TIE-DOWNS OFF",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "PREFLIGHT COMPLETE",
+              "type": "ITEM_TITLE"
             }
           ]
         },
         {
-          "title": "Cold Start",
+          "title": "Before Start",
           "items": [
             {
-              "prompt": "FLOW BY ZONE: the items are grouped by where your hand goes, so the checklist can become a flow you learn. Cabin and seats, then left panel switches (ignition, lights, avionics, breakers, ELT), then the floor (fuel selector), then the center console (flap switch, cowl flaps, ram air, gear, brakes), then the power quadrant (prop, boost pump, throttle, mixture). Do the flow, then use the checklist to confirm.",
+              "prompt": "When: preflight done, passengers aboard and briefed.",
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Preflight Inspection",
-              "expectation": "COMPLETE",
-              "type": "ITEM_CHALLENGE_RESPONSE"
+              "prompt": "FLOW BY ZONE: items are grouped by where your hand goes: cabin and seats, left panel switches (ignition, lights, avionics, breakers, ELT), the floor (fuel selector), the center console (flaps, cowl flaps, ram air, gear, brakes), then the power quadrant. Learn it as a flow; in the airplane, read and do from the Standard checklist, or do the flow and confirm with the card.",
+              "type": "ITEM_NOTE"
             },
             {
               "prompt": "Passenger Briefing (SAFETY)",
-              "expectation": "COMPLETE",
+              "expectation": "GIVEN (BELTS, DOOR, EXITS)",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -499,11 +531,6 @@
             {
               "prompt": "Cabin Heat & Defrost",
               "expectation": "PUSH OFF",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Cabin Vent",
-              "expectation": "AS DESIRED",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -571,18 +598,13 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Boost Pump",
-              "expectation": "OFF",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Throttle",
-              "expectation": "OPEN ¼ INCH",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
               "prompt": "Mixture",
               "expectation": "IDLE CUTOFF",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Boost Pump",
+              "expectation": "OFF",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -593,6 +615,20 @@
             {
               "prompt": "Annunciator Lights",
               "expectation": "TEST (GEAR DOWN & L/R FUEL LOW ON, VOLTS FLASHING; IGNORE VAC LIGHT)",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "BEFORE START COMPLETE",
+              "type": "ITEM_TITLE"
+            }
+          ]
+        },
+        {
+          "title": "Start (Cold)",
+          "items": [
+            {
+              "prompt": "Throttle",
+              "expectation": "OPEN ¼ INCH",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -666,73 +702,19 @@
               "prompt": "Mixture",
               "expectation": "LEAN FOR TAXI",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "START COMPLETE",
+              "type": "ITEM_TITLE"
             }
           ]
         },
         {
-          "title": "Warm Start",
+          "title": "Start (Warm)",
           "items": [
-            {"prompt": "FLOW BY ZONE: same zone order as the Cold Start: cabin and seats, left panel switches, the floor (fuel selector), the center console, then the power quadrant.", "type": "ITEM_NOTE"},
-            {"prompt": "Preflight Inspection", "expectation": "COMPLETE", "type": "ITEM_CHALLENGE_RESPONSE"},
-            {"prompt": "Passenger Briefing (SAFETY)", "expectation": "COMPLETE", "type": "ITEM_CHALLENGE_RESPONSE"},
-            {"prompt": "Seats & Seat Belts/Harnesses", "expectation": "ADJUST & LOCKED", "type": "ITEM_CHALLENGE_RESPONSE"},
-            {
-              "prompt": "Cabin Heat & Defrost",
-              "expectation": "PUSH OFF",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Cabin Vent",
-              "expectation": "AS DESIRED",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Ignition Switch",
-              "expectation": "OFF",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Lights & Pitot Heat",
-              "expectation": "OFF",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {"prompt": "Avionics Master Switch", "expectation": "OFF", "type": "ITEM_CHALLENGE_RESPONSE"},
-            {"prompt": "Circuit Breakers", "expectation": "CHECK IN", "type": "ITEM_CHALLENGE_RESPONSE"},
-            {
-              "prompt": "ELT",
-              "expectation": "ARM",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {"prompt": "Fuel Selector", "expectation": "L OR R (FULLER TANK)", "type": "ITEM_CHALLENGE_RESPONSE"},
-            {
-              "prompt": "Flap Switch",
-              "expectation": "CENTERED (FLAPS UP)",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {"prompt": "Cowl Flaps", "expectation": "OPEN", "type": "ITEM_CHALLENGE_RESPONSE"},
-            {"prompt": "Ram Air", "expectation": "OFF", "type": "ITEM_CHALLENGE_RESPONSE"},
-            {"prompt": "Landing Gear Switch", "expectation": "DOWN", "type": "ITEM_CHALLENGE_RESPONSE"},
-            {"prompt": "Brakes", "expectation": "HOLD / SET", "type": "ITEM_CHALLENGE_RESPONSE"},
-            {"prompt": "Propeller", "expectation": "FULL FORWARD (HIGH RPM)", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Shutdown should have left Throttle for 1100RPM (< ¼ inch), do not touch throttle",
               "type": "ITEM_NOTE"
-            },
-            {
-              "prompt": "Mixture",
-              "expectation": "IDLE CUTOFF (AFT)",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Boost Pump",
-              "expectation": "OFF",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {"prompt": "Master Switch", "expectation": "ON", "type": "ITEM_CHALLENGE_RESPONSE"},
-            {
-              "prompt": "Annunciator Lights",
-              "expectation": "TEST (GEAR DOWN & L/R FUEL LOW ON, VOLTS FLASHING; IGNORE VAC LIGHT)",
-              "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {"prompt": "Recog Lights", "expectation": "ON", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
@@ -774,28 +756,25 @@
               "expectation": "CHECK (LANDING LIGHT ON, NEEDLE MOVES NEGATIVE)",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {"prompt": "Mixture", "expectation": "LEAN FOR TAXI", "type": "ITEM_CHALLENGE_RESPONSE"}
+            {"prompt": "Mixture", "expectation": "LEAN FOR TAXI", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {
+              "prompt": "START COMPLETE",
+              "type": "ITEM_TITLE"
+            }
           ]
         },
         {
-          "title": "Flooded Engine Clearing",
+          "title": "Start (Flooded)",
           "items": [
+            {
+              "prompt": "Use after a failed start with too much fuel. The Before Start checklist is already done.",
+              "type": "ITEM_NOTE"
+            },
             {
               "prompt": "Throttle",
               "expectation": "FULL OPEN (FWD)",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Mixture",
-              "expectation": "IDLE CUTOFF (AFT)",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Boost Pump",
-              "expectation": "OFF",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {"prompt": "Master Switch", "expectation": "ON", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "Propeller Area", "expectation": "CLEAR", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "Keys", "expectation": "IN IGNITION", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
@@ -817,12 +796,20 @@
               "prompt": "Oil Pressure",
               "expectation": "CHECK (GREEN WITHIN 30 SEC, ELSE STOP ENGINE)",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "START COMPLETE",
+              "type": "ITEM_TITLE"
             }
           ]
         },
         {
           "title": "Before Taxi",
           "items": [
+            {
+              "prompt": "When: engine running, before moving.",
+              "type": "ITEM_NOTE"
+            },
             {
               "prompt": "Seat Belts / Harnesses",
               "expectation": "SECURE",
@@ -859,17 +846,17 @@
             },
             {
               "prompt": "Altimeter",
-              "expectation": "SET",
+              "expectation": "SET, FIELD ELEV ±75 FT",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
               "prompt": "Heading Indicator / Compass",
-              "expectation": "CHECK & SET",
+              "expectation": "SET TO COMPASS",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
               "prompt": "Transponder",
-              "expectation": "SET",
+              "expectation": "CODE SET, ALT",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -891,12 +878,20 @@
               "prompt": "Flight Instruments",
               "expectation": "CHECK IN TURNS",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "BEFORE TAXI COMPLETE",
+              "type": "ITEM_TITLE"
             }
           ]
         },
         {
           "title": "Runup",
           "items": [
+            {
+              "prompt": "When: in the run-up area, into wind, brakes held.",
+              "type": "ITEM_NOTE"
+            },
             {
               "prompt": "Brakes",
               "expectation": "HOLD",
@@ -924,11 +919,7 @@
               "expectation": "FREE AND CORRECT",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Cowl Flaps",
-              "expectation": "OPEN",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Cowl Flaps", "expectation": "OPEN", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Ram Air",
               "expectation": "CLOSED (IN)",
@@ -1006,11 +997,15 @@
               "prompt": "Throttle Friction",
               "expectation": "ADJUST",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "RUNUP COMPLETE",
+              "type": "ITEM_TITLE"
             }
           ]
         },
         {
-        "title": "KAP 150 Autopilot & Trim Preflight Test",
+          "title": "KAP 150 Autopilot & Trim Preflight Test",
           "items": [
             {
               "prompt": "KAP 150 Self-Test Sequence",
@@ -1094,6 +1089,10 @@
               "prompt": "AP Disconnect Switch (Yoke)",
               "expectation": "PRESS - VERIFY AP DISENGAGES & TONE SOUNDS",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "AUTOPILOT TEST COMPLETE",
+              "type": "ITEM_TITLE"
             }
           ]
         },
@@ -1101,42 +1100,26 @@
           "title": "Pre Takeoff",
           "items": [
             {
-              "prompt": "FLOW BY ZONE: briefings first, then panel switches (lights, pitot heat, autopilot), then fuel and console (boost pump, fuel selector, flaps), then doors and the red emergency gear handle.",
+              "prompt": "When: holding short, stopped.",
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Departure Briefing",
-              "expectation": "REVIEW",
+              "prompt": "CRITICAL ITEMS FIRST: trim, flaps, fuel and boost pump, prop, then doors and the red emergency gear handle. Then autopilot, pitot heat and lights, and the briefings last, at the hold short line.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Elevator Trim",
+              "expectation": "TAKEOFF",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Emergency Briefing",
-              "expectation": "REVIEW",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Landing Light / Strobe Light",
-              "expectation": "ON",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Pitot Heat",
-              "expectation": "AS REQUIRED",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Autopilot",
-              "expectation": "OFF",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Boost Pump",
-              "expectation": "ON",
+              "prompt": "Flaps (15° Takeoff)",
+              "expectation": "SET BY COUNTING 3 SECONDS",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
               "prompt": "Fuel Selector",
-              "expectation": "CONFIRM TANK, NO SWITCHING",
+              "expectation": "FULLER TANK, NO SWITCHING",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -1144,10 +1127,11 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Flaps (15° Takeoff)",
-              "expectation": "SET BY COUNTING 3 SECONDS",
+              "prompt": "Boost Pump",
+              "expectation": "ON",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "Propeller", "expectation": "FULL FORWARD (HIGH RPM)", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Doors & Windows",
               "expectation": "SECURED & LATCHED",
@@ -1163,9 +1147,38 @@
               "type": "ITEM_WARNING"
             },
             {
+              "prompt": "Autopilot",
+              "expectation": "OFF",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Pitot Heat",
+              "expectation": "ON IF VISIBLE MOISTURE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Landing Light / Strobe Light",
+              "expectation": "ON",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Departure Briefing",
+              "expectation": "BRIEFED ALOUD",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Emergency Briefing",
+              "expectation": "BRIEFED ALOUD",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
               "prompt": "Lineup",
               "expectation": "CONFIRM RUNWAY (HEADING & SIGNS)",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "PRE TAKEOFF COMPLETE",
+              "type": "ITEM_TITLE"
             }
           ]
         },
@@ -1353,7 +1366,7 @@
             },
             {
               "prompt": "Elevator Trim",
-              "expectation": "SET",
+              "expectation": "TRIMMED, NO PRESSURE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -1381,13 +1394,17 @@
           "title": "Before Approach / Descent",
           "items": [
             {
+              "prompt": "When: before top of descent, or about 20 nm out.",
+              "type": "ITEM_NOTE"
+            },
+            {
               "prompt": "ATIS / AWOS",
               "expectation": "RECORD",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
               "prompt": "Altimeter",
-              "expectation": "SET",
+              "expectation": "SET, DESTINATION",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -1429,6 +1446,10 @@
               "prompt": "Landing Light",
               "expectation": "ON",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "BEFORE APPROACH COMPLETE",
+              "type": "ITEM_TITLE"
             }
           ]
         },
@@ -1436,12 +1457,26 @@
           "title": "Before Landing",
           "items": [
             {
-              "prompt": "FLOW BY GUMPS: Gas (boost pump), Undercarriage (gear down, then check the indicators), Mixture, Prop, Seat belts and switches, then flaps. Gear is second on purpose, so a distraction cannot push it to the end of the list.",
+              "prompt": "When: midfield downwind, or 5 nm out on a straight-in.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "FLOW BY BCCGUMPFS: Boost pump ON, Cowl flaps CLOSED, Carb heat (none: fuel injected), Gas (fuller tank), Undercarriage (gear down, then check the light and floor indicator), Mixture rich, Prop forward, Flaps, Seat belts and switches. Gear comes early on purpose, so a distraction cannot push it to the end.",
               "type": "ITEM_NOTE"
             },
             {
               "prompt": "Boost Pump",
               "expectation": "ON",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Cowl Flaps",
+              "expectation": "CLOSED",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Fuel Selector",
+              "expectation": "FULLER TANK",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -1473,8 +1508,8 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Ram Air",
-              "expectation": "OFF (IN)",
+              "prompt": "Flaps",
+              "expectation": "FULL BY BASE (BELOW 115 KIAS)",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -1483,8 +1518,8 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Flaps",
-              "expectation": "FULL (BELOW 115 KIAS)",
+              "prompt": "Ram Air",
+              "expectation": "OFF (IN)",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -1516,6 +1551,10 @@
             {
               "prompt": "Final: 12 to 14\" MAP, 70 KIAS.",
               "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "BEFORE LANDING COMPLETE",
+              "type": "ITEM_TITLE"
             }
           ]
         },
@@ -1625,6 +1664,10 @@
           "title": "After Landing",
           "items": [
             {
+              "prompt": "When: clear of the runway, stopped.",
+              "type": "ITEM_NOTE"
+            },
+            {
               "prompt": "Cowl Flaps",
               "expectation": "OPEN",
               "type": "ITEM_CHALLENGE_RESPONSE"
@@ -1663,12 +1706,20 @@
               "prompt": "Transponder",
               "expectation": "SET VFR",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "AFTER LANDING COMPLETE",
+              "type": "ITEM_TITLE"
             }
           ]
         },
         {
           "title": "Securing Airplane",
           "items": [
+            {
+              "prompt": "When: parked, engine running.",
+              "type": "ITEM_NOTE"
+            },
             {
               "prompt": "Parking Brake",
               "expectation": "SET",
@@ -1777,79 +1828,87 @@
               "prompt": "Cabin Vents",
               "expectation": "CLOSED",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "FPI: leave the airplane better than you found it. Cabin clean, trash out, and any squawk written up.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "SECURING COMPLETE",
+              "type": "ITEM_TITLE"
             }
           ]
         },
         {
-      "title": "Autopilot - Basic Lateral and Vertical Modes",
-      "items": [
-        {
+          "title": "Autopilot - Basic Lateral and Vertical Modes",
+          "items": [
+            {
           "prompt": "APPROACH SETUP & CAPTURE",
           "type": "ITEM_TITLE"
         },
-        {
+            {
           "prompt": "GTN 650 Approach",
           "expectation": "LOAD & ACTIVATED",
           "type": "ITEM_CHALLENGE_RESPONSE"
         },
-        {
+            {
           "prompt": "LATERAL NAVIGATION (HDG / NAV)",
           "type": "ITEM_TITLE"
         },
-        {
+            {
           "prompt": "GTN 650 Flight Plan / Course",
           "expectation": "VERIFY ACTIVE WAYPOINT",
           "type": "ITEM_CHALLENGE_RESPONSE"
         },
-        {
+            {
           "prompt": "GI 275 CDI Source",
           "expectation": "SELECT GPS OR VLOC",
           "type": "ITEM_CHALLENGE_RESPONSE"
         },
-        {
+            {
           "prompt": "GI 275 HDG Bug",
           "expectation": "SET TO CURRENT HEADING",
           "type": "ITEM_CHALLENGE_RESPONSE"
         },
-        {
+            {
           "prompt": "KAP 150 Mode",
           "expectation": "ENGAGE HDG OR NAV",
           "type": "ITEM_CHALLENGE_RESPONSE"
         },
-        {
+            {
           "prompt": "VERTICAL NAVIGATION (ALT / VS)",
           "type": "ITEM_TITLE"
         },
-        {
+            {
           "prompt": "Pitch / Vertical Speed",
           "expectation": "ADJUST VIA CWS OR VS ENGAGEMENT",
           "type": "ITEM_CHALLENGE_RESPONSE"
         },
-        {
+            {
           "prompt": "Target Altitude (Level-Off)",
           "expectation": "PRESS ALT ON KAP 150 AT DESIRED ALTITUDE",
           "type": "ITEM_CHALLENGE_RESPONSE"
         },
-        {
+            {
           "prompt": "Trim Indicator",
           "expectation": "VERIFY AIRCRAFT IN TRIM (NO UP/DN TRIM WARNINGS)",
           "type": "ITEM_CHALLENGE_RESPONSE"
         }
-      ]
+          ]
         },
-    {
-      "title": "Autopilot - Approach Coupling & Go-Around",
-      "items": [
         {
+          "title": "Autopilot - Approach Coupling & Go-Around",
+          "items": [
+            {
           "prompt": "APPROACH SETUP & CAPTURE",
           "type": "ITEM_TITLE"
         },
-        {
+            {
           "prompt": "GTN 650 Approach",
           "expectation": "LOAD & ACTIVATED",
           "type": "ITEM_CHALLENGE_RESPONSE"
         },
-        {
+            {
           "prompt": "GI 275 CDI Source",
           "expectation": "VERIFY GPS (LPV/LNAV) OR NAV1 (ILS)",
           "type": "ITEM_CHALLENGE_RESPONSE"
@@ -1858,47 +1917,47 @@
               "prompt": "NAV 2 GS INOP (placard): fly an ILS on the GTN (NAV 1).",
               "type": "ITEM_NOTE"
             },
-        {
+            {
           "prompt": "Inbound Course (ILS / VLOC)",
           "expectation": "VERIFY SET ON GI 275 HSI",
           "type": "ITEM_CHALLENGE_RESPONSE"
         },
-        {
+            {
           "prompt": "KAP 150 Mode",
           "expectation": "SELECT APR (VERIFY ARM/CAPTURE)",
           "type": "ITEM_CHALLENGE_RESPONSE"
         },
-        {
+            {
           "prompt": "Glideslope / Glidepath",
           "expectation": "VERIFY GS/GP CAPTURE AT INTERCEPT",
           "type": "ITEM_CHALLENGE_RESPONSE"
         },
-        {
+            {
           "prompt": "MISSED APPROACH / GO-AROUND",
           "type": "ITEM_TITLE"
         },
-        {
+            {
           "prompt": "AP Disconnect Switch (Yoke)",
           "expectation": "PRESS TO DISENGAGE AP",
           "type": "ITEM_CHALLENGE_RESPONSE"
         },
-        {
+            {
           "prompt": "Power",
           "expectation": "FULL FORWARD (2700 RPM)",
           "type": "ITEM_CHALLENGE_RESPONSE"
         },
-        {
+            {
           "prompt": "Pitch Attitude",
           "expectation": "ESTABLISH POSITIVE CLIMB",
           "type": "ITEM_CHALLENGE_RESPONSE"
         },
-        {
+            {
           "prompt": "GTN 650 Flight Plan",
           "expectation": "PRESS UNSUSPEND / ACTIVATE MISSED APPROACH",
           "type": "ITEM_CHALLENGE_RESPONSE"
         }
-      ]
-    }
+          ]
+        }
       ]
     },
     {
@@ -1922,11 +1981,7 @@
               "expectation": "PULL",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Landing Gear Switch",
-              "expectation": "DOWN",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Landing Gear Switch", "expectation": "DOWN", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Manual Gear Extension Mechanism",
               "expectation": "LATCH FORWARD/LEVER BACK",
@@ -2027,7 +2082,7 @@
             },
             {
               "prompt": "Engine Instruments",
-              "expectation": "CHECK",
+              "expectation": "SCAN FOR CAUSE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -2168,7 +2223,7 @@
         {
           "title": "*** Propeller Overspeed ***",
           "items": [
-                        {
+            {
               "prompt": "MEMORY ITEMS",
               "type": "ITEM_TITLE"
             },
@@ -2179,7 +2234,7 @@
             },
             {
               "prompt": "Oil Pressure",
-              "expectation": "CHECK",
+              "expectation": "IN GREEN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -2229,7 +2284,7 @@
           ]
         },
         {
-          "title": "Alternate Static Source",
+          "title": "Static Source Blocked",
           "items": [
             {
               "prompt": "Use whenever the normal static sources are suspected to be blocked. The airspeed indicator, altimeter and rate-of-climb then sense cabin interior pressure.",
@@ -2326,11 +2381,11 @@
         {
           "title": "*** Engine Failure During T/O Roll ***",
           "items": [
-                                                {
+            {
                           "prompt": "*** marks a memory checklist. Fly the MEMORY ITEMS from memory, then confirm them with the checklist and continue.",
                           "type": "ITEM_NOTE"
                         },
-                        {
+            {
               "prompt": "MEMORY ITEMS",
               "type": "ITEM_TITLE"
             },
@@ -2378,7 +2433,7 @@
         {
           "title": "*** Engine Failure After Takeoff ***",
           "items": [
-                        {
+            {
               "prompt": "MEMORY ITEMS",
               "type": "ITEM_TITLE"
             },
@@ -2479,7 +2534,7 @@
         {
           "title": "*** Engine Failure In Flight - Restart ***",
           "items": [
-                        {
+            {
               "prompt": "MEMORY ITEMS",
               "type": "ITEM_TITLE"
             },
@@ -2500,7 +2555,7 @@
             },
             {
               "prompt": "Fuel Pressure",
-              "expectation": "CHECK",
+              "expectation": "IN GREEN (ELSE BOOST ON)",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -2561,7 +2616,7 @@
         {
           "title": "*** Forced Landing Without Power ***",
           "items": [
-                        {
+            {
               "prompt": "Airspeed",
               "expectation": "91 KIAS (BEST GLIDE, MAX GROSS)",
               "type": "ITEM_CHALLENGE_RESPONSE"
@@ -2639,7 +2694,7 @@
         {
           "title": "*** Engine Fire In Flight ***",
           "items": [
-                        {
+            {
               "prompt": "MEMORY ITEMS",
               "type": "ITEM_TITLE"
             },
@@ -2692,7 +2747,7 @@
         {
           "title": "*** Electrical / Cabin Fire ***",
           "items": [
-                        {
+            {
               "prompt": "MEMORY ITEMS",
               "type": "ITEM_TITLE"
             },
@@ -2748,11 +2803,7 @@
               "prompt": "If Electrical Power Is Essential:",
               "type": "ITEM_TITLE"
             },
-            {
-              "prompt": "Master Switch",
-              "expectation": "ON",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Master Switch", "expectation": "ON", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Avionics Master",
               "expectation": "ON",
@@ -2849,7 +2900,7 @@
         {
           "title": "*** Engine Fire On Ground ***",
           "items": [
-                        {
+            {
               "prompt": "MEMORY ITEMS",
               "type": "ITEM_TITLE"
             },
@@ -2887,7 +2938,7 @@
               "prompt": "Autopilot Malfunction (Do Steps 1 & 2 Simultaneously):",
               "type": "ITEM_TITLE"
             },
-                        {
+            {
               "prompt": "MEMORY ITEMS",
               "type": "ITEM_TITLE"
             },
@@ -3050,7 +3101,7 @@
         {
           "title": "*** Spin Recovery ***",
           "items": [
-                        {
+            {
               "prompt": "Intentional spins are prohibited. Up to 2,000 feet of altitude may be lost in a one-turn spin and recovery.",
               "type": "ITEM_WARNING"
             },

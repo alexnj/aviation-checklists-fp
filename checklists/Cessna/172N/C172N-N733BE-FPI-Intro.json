@@ -11,6 +11,35 @@
       "category": "normal",
       "checklists": [
         {
+          "title": "How To Use",
+          "items": [
+            {
+              "prompt": "This Intro is the training version: it explains the airplane and FPI practice. Fly from the Standard checklist or the card.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Standard checklist: read-do. Read each item, do it, touch the control, then say the response.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Card: do-verify. Do the flow from memory, then confirm with the card. Keep it at hand.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Start each checklist at its trigger, the \"When\" line at its top. Each normal checklist ends with a COMPLETE line: say it aloud.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Interrupted? Restart that checklist from its first item.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "*** around a title marks a memory checklist. Items marked FPI are club practice, and technique notes say so: neither is from the POH.",
+              "type": "ITEM_NOTE"
+            }
+          ]
+        },
+        {
           "title": "Read Me First (Checkout Marks)",
           "items": [
             {
@@ -113,7 +142,7 @@
             },
             {
               "prompt": "Wx, W&B, Performance",
-              "expectation": "REVIEW",
+              "expectation": "WITHIN LIMITS",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -138,7 +167,7 @@
             },
             {
               "prompt": "Fuel Quantity",
-              "expectation": "CHECK",
+              "expectation": "NOTE GAUGES",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -220,8 +249,12 @@
             },
             {
               "prompt": "Main Wheel, Tire",
-              "expectation": "CHECK",
+              "expectation": "CHECK, 29 PSI",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "No tire gauge on board. POH pressures (Section 8): mains 29 psi; nose 31 psi on a 5.00-5 tire, 26 psi on a 6.00-6. Ask line service to top off.",
+              "type": "ITEM_NOTE"
             },
             {
               "prompt": "Fuel Sump",
@@ -291,7 +324,7 @@
             },
             {
               "prompt": "Main Wheel, Tire",
-              "expectation": "CHECK",
+              "expectation": "CHECK, 29 PSI",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -351,16 +384,19 @@
               "prompt": "Chocks, Covers, Tie-Downs",
               "expectation": "CLEAR",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "PREFLIGHT COMPLETE",
+              "type": "ITEM_TITLE"
             }
           ]
         },
         {
-          "title": "Before Starting",
+          "title": "Before Start",
           "items": [
             {
-              "prompt": "Preflight",
-              "expectation": "COMPLETE",
-              "type": "ITEM_CHALLENGE_RESPONSE"
+              "prompt": "When: preflight done, passengers aboard and briefed.",
+              "type": "ITEM_NOTE"
             },
             {
               "prompt": "Seats, Belts, Harnesses",
@@ -386,11 +422,15 @@
               "prompt": "Circuit Breakers",
               "expectation": "IN",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "BEFORE START COMPLETE",
+              "type": "ITEM_TITLE"
             }
           ]
         },
         {
-          "title": "Starting Engine",
+          "title": "Start",
           "items": [
             {
               "prompt": "Mixture",
@@ -456,7 +496,7 @@
             },
             {
               "prompt": "Ammeter",
-              "expectation": "CHECK",
+              "expectation": "CHARGING",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -481,11 +521,15 @@
             {
               "prompt": "Avoid carburetor heat after starting unless icing conditions exist.",
               "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "START COMPLETE",
+              "type": "ITEM_TITLE"
             }
           ]
         },
         {
-          "title": "Flooded Engine Clearing",
+          "title": "Start (Flooded)",
           "items": [
             {
               "prompt": "Weak firing and black smoke from the exhaust mean overprimed or flooded.",
@@ -524,12 +568,20 @@
             {
               "prompt": "As soon as the cylinders fire, open the throttle slightly to keep it running.",
               "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "START COMPLETE",
+              "type": "ITEM_TITLE"
             }
           ]
         },
         {
           "title": "Before Taxi",
           "items": [
+            {
+              "prompt": "When: engine running, before moving.",
+              "type": "ITEM_NOTE"
+            },
             {
               "prompt": "Mixture",
               "expectation": "LEAN FOR TAXI",
@@ -541,12 +593,12 @@
             },
             {
               "prompt": "Brakes",
-              "expectation": "CHECK",
+              "expectation": "TESTED",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
               "prompt": "Flight Instruments",
-              "expectation": "CHECK",
+              "expectation": "CORRECT IN TURNS",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -560,14 +612,22 @@
             },
             {
               "prompt": "Taxi Briefing",
-              "expectation": "DONE",
+              "expectation": "BRIEFED ALOUD",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "BEFORE TAXI COMPLETE",
+              "type": "ITEM_TITLE"
             }
           ]
         },
         {
           "title": "Runup",
           "items": [
+            {
+              "prompt": "When: in the run-up area, into wind, brakes held.",
+              "type": "ITEM_NOTE"
+            },
             {
               "prompt": "Parking Brake",
               "expectation": "SET",
@@ -617,7 +677,7 @@
             },
             {
               "prompt": "Ammeter, Suction Gauge",
-              "expectation": "CHECK",
+              "expectation": "CHARGING, IN GREEN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -629,6 +689,10 @@
               "prompt": "Flight Controls",
               "expectation": "FREE, CORRECT",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "RUNUP COMPLETE",
+              "type": "ITEM_TITLE"
             }
           ]
         },
@@ -636,12 +700,20 @@
           "title": "Pre Takeoff",
           "items": [
             {
-              "prompt": "Doors, Windows",
-              "expectation": "CLOSED, LOCKED",
+              "prompt": "When: holding short, stopped.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "CRITICAL ITEMS FIRST: trim, flaps, fuel, mixture and carb heat come first because a miss there hurts most on the takeoff roll. Then doors, instruments, lights and the briefing.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Elevator, Rudder Trim",
+              "expectation": "TAKEOFF",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Flight Instruments",
+              "prompt": "Flaps",
               "expectation": "SET",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -656,23 +728,23 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Elevator, Rudder Trim",
-              "expectation": "TAKEOFF",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Flaps",
-              "expectation": "SET",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
               "prompt": "Carburetor Heat",
               "expectation": "COLD",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
+              "prompt": "Doors, Windows",
+              "expectation": "CLOSED, LOCKED",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Flight Instruments",
+              "expectation": "SET, HDG TO COMPASS",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
               "prompt": "Lights, Transponder",
-              "expectation": "AS REQUIRED",
+              "expectation": "ON, XPDR ALT",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -682,13 +754,17 @@
             },
             {
               "prompt": "Departure Briefing",
-              "expectation": "DONE",
+              "expectation": "BRIEFED ALOUD",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
               "prompt": "Brakes",
               "expectation": "RELEASE",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "PRE TAKEOFF COMPLETE",
+              "type": "ITEM_TITLE"
             }
           ]
         },
@@ -720,7 +796,7 @@
             },
             {
               "prompt": "Engine Instruments",
-              "expectation": "CHECK",
+              "expectation": "IN GREEN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -814,7 +890,7 @@
             },
             {
               "prompt": "Engine Instruments",
-              "expectation": "CHECK",
+              "expectation": "IN GREEN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -853,7 +929,7 @@
             },
             {
               "prompt": "Engine Instruments",
-              "expectation": "CHECK",
+              "expectation": "IN GREEN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             }
           ]
@@ -872,7 +948,7 @@
             },
             {
               "prompt": "Elevator Trim",
-              "expectation": "ADJUST",
+              "expectation": "TRIMMED, NO PRESSURE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -896,7 +972,7 @@
             },
             {
               "prompt": "Engine Instruments",
-              "expectation": "CHECK",
+              "expectation": "IN GREEN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -908,6 +984,10 @@
         {
           "title": "Descent",
           "items": [
+            {
+              "prompt": "When: leaving cruise altitude.",
+              "type": "ITEM_NOTE"
+            },
             {
               "prompt": "Mixture",
               "expectation": "ADJUST, SMOOTH",
@@ -925,8 +1005,12 @@
             },
             {
               "prompt": "ATIS, Altimeter",
-              "expectation": "SET",
+              "expectation": "SET, DESTINATION",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "DESCENT COMPLETE",
+              "type": "ITEM_TITLE"
             }
           ]
         },
@@ -934,9 +1018,21 @@
           "title": "Before Landing",
           "items": [
             {
-              "prompt": "Seat Belts, Harnesses",
-              "expectation": "SECURE",
+              "prompt": "When: midfield downwind, or 5 nm out on a straight-in.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "FLOW BY BCCGUMPFS: Boost pump (none), Cowl flaps (none), Carb heat ON, Gas (BOTH), Undercarriage (fixed), Mixture RICH, Prop (fixed pitch), Flaps as needed, Seat belts and Switches (lights).",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Carburetor Heat",
+              "expectation": "ON",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Apply carburetor heat before closing the throttle.",
+              "type": "ITEM_NOTE"
             },
             {
               "prompt": "Fuel Selector",
@@ -949,18 +1045,18 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Carburetor Heat",
-              "expectation": "ON",
+              "prompt": "Seat Belts, Harnesses",
+              "expectation": "SECURE",
               "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Apply carburetor heat before closing the throttle.",
-              "type": "ITEM_NOTE"
             },
             {
               "prompt": "Lights",
               "expectation": "AS REQUIRED",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "BEFORE LANDING COMPLETE",
+              "type": "ITEM_TITLE"
             }
           ]
         },
@@ -1094,6 +1190,10 @@
           "title": "After Landing",
           "items": [
             {
+              "prompt": "When: clear of the runway, stopped.",
+              "type": "ITEM_NOTE"
+            },
+            {
               "prompt": "Flaps",
               "expectation": "UP",
               "type": "ITEM_CHALLENGE_RESPONSE"
@@ -1112,12 +1212,20 @@
               "prompt": "Mixture",
               "expectation": "LEAN FOR TAXI",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "AFTER LANDING COMPLETE",
+              "type": "ITEM_TITLE"
             }
           ]
         },
         {
           "title": "Securing Airplane",
           "items": [
+            {
+              "prompt": "When: parked, engine running.",
+              "type": "ITEM_NOTE"
+            },
             {
               "prompt": "Parking Brake",
               "expectation": "SET",
@@ -1178,7 +1286,7 @@
             },
             {
               "prompt": "Tach Logbook",
-              "expectation": "COMPLETE",
+              "expectation": "ENTRY MADE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -1205,6 +1313,14 @@
               "prompt": "Airplane",
               "expectation": "TIED DOWN",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "FPI: leave the airplane better than you found it. Cabin clean, trash out, and any squawk written up.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "SECURING COMPLETE",
+              "type": "ITEM_TITLE"
             }
           ]
         }
@@ -1283,7 +1399,7 @@
           "items": [
             {
               "prompt": "Oil Temperature",
-              "expectation": "CHECK",
+              "expectation": "WATCH FOR RISE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -1362,7 +1478,7 @@
           ]
         },
         {
-          "title": "Static Source Blockage",
+          "title": "Static Source Blocked",
           "items": [
             {
               "prompt": "Alternate Static",
@@ -1389,11 +1505,11 @@
         {
           "title": "*** Engine Failure During Takeoff Roll ***",
           "items": [
-                                                {
+            {
                           "prompt": "*** marks a memory checklist. Fly the MEMORY ITEMS from memory, then confirm them with the checklist and continue.",
                           "type": "ITEM_NOTE"
                         },
-                        {
+            {
               "prompt": "MEMORY ITEMS",
               "type": "ITEM_TITLE"
             },
@@ -1436,7 +1552,7 @@
         {
           "title": "*** Engine Failure After Takeoff ***",
           "items": [
-                        {
+            {
               "prompt": "MEMORY ITEMS",
               "type": "ITEM_TITLE"
             },
@@ -1479,7 +1595,7 @@
         {
           "title": "*** Engine Failure In Flight - Restart ***",
           "items": [
-                        {
+            {
               "prompt": "MEMORY ITEMS",
               "type": "ITEM_TITLE"
             },
@@ -1547,7 +1663,7 @@
               "expectation": "7700",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-                        {
+            {
               "prompt": "MEMORY ITEMS",
               "type": "ITEM_TITLE"
             },
@@ -1650,7 +1766,7 @@
         {
           "title": "*** Engine Fire During Start ***",
           "items": [
-                        {
+            {
               "prompt": "MEMORY ITEMS",
               "type": "ITEM_TITLE"
             },
@@ -1703,7 +1819,7 @@
         {
           "title": "*** Engine Fire In Flight ***",
           "items": [
-                        {
+            {
               "prompt": "MEMORY ITEMS",
               "type": "ITEM_TITLE"
             },
@@ -1746,7 +1862,7 @@
         {
           "title": "*** Electrical Fire In Flight ***",
           "items": [
-                        {
+            {
               "prompt": "MEMORY ITEMS",
               "type": "ITEM_TITLE"
             },
@@ -1827,7 +1943,7 @@
               "prompt": "Intentional spins are not approved.",
               "type": "ITEM_NOTE"
             },
-                        {
+            {
               "prompt": "MEMORY ITEMS",
               "type": "ITEM_TITLE"
             },

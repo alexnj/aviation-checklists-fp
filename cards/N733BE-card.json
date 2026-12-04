@@ -3,261 +3,148 @@
   "subtitle": "Memory aid for proficient pilots. Not a substitute for the POH or the full checklist. KIAS. STC SA1945CE: 2,400 lb, flaps 30° max.",
   "source": "../checklists/Cessna/172N/C172N-N733BE-FPI.json",
   "speedsChecklist": "V Speeds",
-  "bandHeight": 150,
   "front": [
-    [
-      {
-        "head": "COCKPIT",
-        "color": "blue",
-        "lines": [
-          "Preflight Inspection|Wx, W&B, Performance => Wx · W&B · Performance",
-          "Preflight Inspection|Control Wheel Lock => Control Lock – Remove",
-          "Preflight Inspection|Ignition Switch => Ignition Switch – Off",
-          "Preflight Inspection|Master Switch~1 => Master Switch – On",
-          "Preflight Inspection|Fuel Quantity~1 => Fuel Qty · Caps – Secure",
-          "Preflight Inspection|Flaps => Flaps – Extend, Check",
-          "Preflight Inspection|Lights, Pitot Heat => Lights · Pitot – Test",
-          "Preflight Inspection|Master Switch~2 => Master Switch – Off",
-          "Preflight Inspection|Fuel Selector => Fuel Selector – Both",
-          "Preflight Inspection|Alternate Static => Alternate Static – In",
-          "Preflight Inspection|Spare Oil (2 qt) => Spare Oil – 2 Qt",
-          "Preflight Inspection|FPI Tach Logbook => FPI Tach Log – Check",
-          "Preflight Inspection|Baggage Door => Baggage Door – Secure"
-        ]
-      },
-      {
-        "head": "TAIL / RIGHT WING",
-        "color": "blue",
-        "lines": [
-          "Preflight Inspection|Elevator, Rudder, Trim => Elevator · Rudder · Trim",
-          "Preflight Inspection|Aileron, Flap~1 => Ailerons · Flaps",
-          "Preflight Inspection|Main Wheel, Tire~1 => Tires · Brakes",
-          "Preflight Inspection|Fuel Sump~1 => Fuel Sumps – Drain",
-          "Preflight Inspection|Fuel Quantity~1 => Fuel Qty · Caps – Secure"
-        ]
-      },
-      {
-        "head": "NOSE",
-        "color": "blue",
-        "lines": [
-          "Preflight Inspection|Oil Level => Oil – Add 1 Qt at 5",
-          "Preflight Inspection|Fuel Strainer => Strainer – Drain 4 sec",
-          "Preflight Inspection|Propeller, Spinner => Propeller, Spinner – Check",
-          "Preflight Inspection|Landing Light => Landing Light – Check",
-          "Preflight Inspection|Carburetor Air Filter => Carburetor Air Filter – Check",
-          "Preflight Inspection|Nose Strut, Tire => Nose Strut, Tire – Check",
-          "Preflight Inspection|Static Source (Left Side) => Static Port – Clear"
-        ]
-      },
-      {
-        "head": "LEFT WING",
-        "color": "blue",
-        "lines": [
-          "Preflight Inspection|Main Wheel, Tire~1 => Tires · Brakes",
-          "Preflight Inspection|Fuel Sump~1 => Fuel Sumps – Drain",
-          "Preflight Inspection|Fuel Quantity~1 => Fuel Qty · Caps – Secure",
-          "Preflight Inspection|Pitot Cover => Pitot Cover – Remove",
-          "Preflight Inspection|Pitot Opening => Pitot Opening – Clear",
-          "Preflight Inspection|Fuel Tank Vent => Fuel Tank Vent – Clear",
-          "Preflight Inspection|Stall Warning Opening => Stall Warning – Check",
-          "Preflight Inspection|Aileron, Flap~1 => Ailerons · Flaps"
-        ]
-      }
-    ],
-    [
-      {
-        "head": "START",
-        "color": "green",
-        "lines": [
-          "Before Starting|Preflight => Preflight – Complete",
-          "Before Starting|Seats, Belts, Harnesses => Seats · Belts – Adjust, Lock",
-          "Before Starting|Fuel Selector => Fuel Selector – Both",
-          "Before Starting|Avionics Master, Electrical => Avionics, Elec. – Off",
-          "Before Starting|Brakes => Brakes – Test, Set",
-          "Before Starting|Circuit Breakers => Circuit Breakers – In",
-          "Starting Engine|Mixture => Mixture – Rich",
-          "Starting Engine|Carburetor Heat => Carburetor Heat – Cold",
-          "Starting Engine|Master Switch => Master Switch – On",
-          "Starting Engine|Primer => Primer – 2 to 6 Strokes, Lock",
-          "Starting Engine|Throttle~1 => Throttle – Open 1/8 Inch",
-          "Starting Engine|Beacon => Beacon – On",
-          "Starting Engine|Propeller Area => Propeller Area – Clear",
-          "Starting Engine|Ignition => Ignition – Start",
-          "!Crank 10s Max, Cool 20s",
-          "Starting Engine|Oil Pressure => Oil Press. – Check in 30s",
-          "Starting Engine|Throttle~2 => Throttle – 1000 RPM",
-          "Starting Engine|Ammeter => Ammeter – Check",
-          "Starting Engine|Avionics Master => Avionics Master – On",
-          "Starting Engine|Radios, CDI => Radios, CDI – Set",
-          "Starting Engine|ADS-B (GDL 88) => ADS-B – No Fail"
-        ]
-      },
-      {
-        "head": "BEFORE TAXI",
-        "color": "green",
-        "lines": [
-          "Before Taxi|Mixture => Mixture – Lean for Taxi",
-          "Before Taxi|Brakes => Brakes – Check",
-          "Before Taxi|Flight Instruments => Flight Instruments – Check",
-          "Before Taxi|ATIS, Clearance => ATIS, Clearance – Obtain",
-          "Before Taxi|Taxi Briefing => Taxi Briefing – Done"
-        ]
-      },
-      {
-        "head": "RUN-UP",
-        "color": "green",
-        "lines": [
-          "Runup|Parking Brake => Parking Brake – Set",
-          "Runup|Fuel Selector => Fuel Selector – Both",
-          "Runup|Mixture => Mixture – Rich",
-          "Runup|Throttle~1 => Throttle – 1700 RPM",
-          "Runup|Magnetos => Mags – 125 Max Drop",
-          "Runup|Carburetor Heat => Carb Heat – On, Drop, Cold",
-          "Runup|Engine Instruments => Engine Instruments – Green",
-          "Runup|Ammeter, Suction Gauge => Ammeter, Suction – Check",
-          "Runup|Throttle~2 => Throttle – Idle, 1000 RPM",
-          "Runup|Flight Controls => Controls – Free, Correct"
-        ]
-      }
-    ],
-    [
-      {
-        "head": "PRE-TAKEOFF",
-        "color": "orange",
-        "lines": [
-          "Pre Takeoff|Doors, Windows => Doors, Windows – Locked",
-          "Pre Takeoff|Flight Instruments => Flight Instruments – Set",
-          "Pre Takeoff|Fuel Selector => Fuel Selector – Both",
-          "Pre Takeoff|Mixture => Mixture – Rich (Lean >3000)",
-          "Pre Takeoff|Elevator, Rudder Trim => Trim – Takeoff",
-          "Pre Takeoff|Flaps => Flaps – Set",
-          "Pre Takeoff|Carburetor Heat => Carburetor Heat – Cold",
-          "Pre Takeoff|Lights, Transponder => Lights, XPDR – As Req'd",
-          "Pre Takeoff|Throttle Friction => Throttle Friction – Adjust",
-          "Pre Takeoff|Departure Briefing => Departure Briefing – Done",
-          "Pre Takeoff|Brakes => Brakes – Release"
-        ]
-      },
-      {
-        "head": "TAKEOFF",
-        "color": "orange",
-        "lines": [
-          "Normal Takeoff|Flaps => Flaps – Up",
-          "Normal Takeoff|Carburetor Heat => Carburetor Heat – Cold",
-          "Normal Takeoff|Throttle => Throttle – Full Open",
-          "Normal Takeoff|Engine Instruments => Engine Instruments – Check",
-          "Normal Takeoff|Rotate => Rotate – 55 KIAS",
-          "Normal Takeoff|Climb => Climb – 70 to 80 KIAS"
-        ]
-      },
-      {
-        "head": "CLIMB",
-        "color": "orange",
-        "lines": [
-          "Climb|Flaps => Flaps – Up",
-          "Climb|Throttle => Throttle – Full Open",
-          "Climb|Mixture => Mixture – Rich (Lean >3000)",
-          "Climb|Airspeed => Airspeed – 70 to 85 KIAS",
-          "Climb|Engine Instruments => Engine Instruments – Check"
-        ]
-      },
-      {
-        "head": "CRUISE",
-        "color": "purple",
-        "lines": [
-          "Cruise|Power => Power – 2200 to 2700 RPM",
-          "Cruise|Elevator Trim => Elevator Trim – Adjust",
-          "Cruise|Mixture => Mixture – Lean",
-          "Cruise|Carburetor Heat => Carb Heat – As Required",
-          "Cruise|Fuel Selector => Fuel Selector – Both",
-          "Cruise|Engine Instruments => Engine Instruments – Check"
-        ]
-      },
-      {
-        "head": "DESCENT",
-        "color": "purple",
-        "lines": [
-          "Descent|Mixture => Mixture – Adjust, Smooth",
-          "Descent|Power => Power – As Desired",
-          "Descent|Carburetor Heat => Carb Heat – As Required",
-          "Descent|ATIS, Altimeter => ATIS, Altimeter – Set"
-        ]
-      }
-    ],
-    [
-      {
-        "head": "BEFORE LANDING",
-        "color": "red",
-        "lines": [
-          "Before Landing|Seat Belts, Harnesses => Belts, Harnesses – Secure",
-          "Before Landing|Fuel Selector => Fuel Selector – Both",
-          "Before Landing|Mixture => Mixture – Rich",
-          "Before Landing|Carburetor Heat => Carburetor Heat – On",
-          "Before Landing|Lights => Lights – As Required"
-        ]
-      },
-      {
-        "head": "LANDING",
-        "color": "red",
-        "lines": [
-          "Normal Landing|Airspeed~1 => Airspeed – 60 to 70 KIAS",
-          "Normal Landing|Flaps => Flaps – As Desired (30° Max)",
-          "Normal Landing|Airspeed~2 => Airspeed – 55 to 65 KIAS",
-          "Normal Landing|Touchdown => Touchdown – Mains First",
-          "Normal Landing|Nose Wheel => Nose Wheel – Lower Gently",
-          "Normal Landing|Brakes => Brakes – Minimum",
-          "!Avoid Slips With Flaps"
-        ]
-      },
-      {
-        "head": "GO AROUND",
-        "color": "red",
-        "lines": [
-          "Go Around|Throttle => Throttle – Full Open",
-          "Go Around|Carburetor Heat => Carburetor Heat – Cold",
-          "Go Around|Flaps~1 => Flaps – 20° Immediately",
-          "Go Around|Airspeed => Airspeed – 55 KIAS",
-          "Go Around|Obstacles => Obstacles – Flaps 10°",
-          "Go Around|Flaps~2 => Flaps – Retract, 60 KIAS"
-        ]
-      },
-      {
-        "head": "AFTER LANDING",
-        "color": "green",
-        "lines": [
-          "After Landing|Flaps => Flaps – Up",
-          "After Landing|Carburetor Heat => Carburetor Heat – Cold",
-          "After Landing|Lights, Transponder => Lights, XPDR – Off, STBY",
-          "After Landing|Mixture => Mixture – Lean for Taxi"
-        ]
-      },
-      {
-        "head": "SECURING",
-        "color": "green",
-        "lines": [
-          "Securing Airplane|Parking Brake => Parking Brake – Set",
-          "Securing Airplane|Avionics Master, Lights => Avionics Master, Lights – Off",
-          "Securing Airplane|Mixture => Mixture – Idle Cutoff",
-          "Securing Airplane|Ignition => Ignition – Off, Key Out",
-          "Securing Airplane|FPI: Keys => FPI: Keys – On Dash",
-          "Securing Airplane|FPI: Tach => FPI: Tach – Record",
-          "Securing Airplane|Master Switch => Master – Off",
-          "Securing Airplane|Control Lock => Control Lock – Install",
-          "Securing Airplane|Refuel If Required => Refuel – Selector L or R",
-          "Securing Airplane|Oil Level => Oil Level – Check, 2 Qt Spare",
-          "Securing Airplane|Tach Logbook => Tach Logbook – Complete",
-          "Securing Airplane|Squawks => Squawks – ScheduleMaster",
-          "Securing Airplane|Cabin => Cabin – Clean, No Trash",
-          "Securing Airplane|Throttle Lock => Throttle Lock – Install",
-          "Securing Airplane|Doors, Hangar => Doors, Hangar – Lock",
-          "Securing Airplane|Airplane => Airplane – Tied Down"
-        ]
-      }
-    ]
-  ],
-  "boxes": [
     {
-      "head": "SHORT / SOFT FIELD",
+      "head": "COCKPIT",
+      "color": "blue",
+      "lines": [
+        "Preflight Inspection|Wx, W&B, Performance => Wx · W&B · Performance",
+        "Preflight Inspection|Control Wheel Lock => Control Lock – Remove",
+        "Preflight Inspection|Ignition Switch => Ignition Switch – Off",
+        "Preflight Inspection|Master Switch~1 => Master Switch – On",
+        "Preflight Inspection|Fuel Quantity~1 => Fuel Qty · Caps – Secure",
+        "Preflight Inspection|Flaps => Flaps – Extend, Check",
+        "Preflight Inspection|Lights, Pitot Heat => Lights · Pitot – Test",
+        "Preflight Inspection|Master Switch~2 => Master Switch – Off",
+        "Preflight Inspection|Fuel Selector => Fuel Selector – Both",
+        "Preflight Inspection|Alternate Static => Alternate Static – In",
+        "Preflight Inspection|Spare Oil (2 qt) => Spare Oil – 2 Qt",
+        "Preflight Inspection|FPI Tach Logbook => FPI Tach Log – Check",
+        "Preflight Inspection|Baggage Door => Baggage Door – Secure"
+      ]
+    },
+    {
+      "head": "TAIL / RIGHT WING",
+      "color": "blue",
+      "lines": [
+        "Preflight Inspection|Elevator, Rudder, Trim => Elevator · Rudder · Trim",
+        "Preflight Inspection|Aileron, Flap~1 => Ailerons · Flaps",
+        "Preflight Inspection|Main Wheel, Tire~1 => Tires · Brakes",
+        "Preflight Inspection|Fuel Sump~1 => Fuel Sumps – Drain",
+        "Preflight Inspection|Fuel Quantity~1 => Fuel Qty · Caps – Secure"
+      ]
+    },
+    {
+      "head": "NOSE",
+      "color": "blue",
+      "lines": [
+        "Preflight Inspection|Oil Level => Oil – Add 1 Qt at 5",
+        "Preflight Inspection|Fuel Strainer => Strainer – Drain 4 sec",
+        "Preflight Inspection|Propeller, Spinner => Propeller, Spinner – Check",
+        "Preflight Inspection|Landing Light => Landing Light – Check",
+        "Preflight Inspection|Carburetor Air Filter => Carburetor Air Filter – Check",
+        "Preflight Inspection|Nose Strut, Tire => Nose Strut, Tire – Check",
+        "Preflight Inspection|Static Source (Left Side) => Static Port – Clear"
+      ]
+    },
+    {
+      "head": "LEFT WING",
+      "color": "blue",
+      "lines": [
+        "Preflight Inspection|Main Wheel, Tire~1 => Tires · Brakes",
+        "Preflight Inspection|Fuel Sump~1 => Fuel Sumps – Drain",
+        "Preflight Inspection|Fuel Quantity~1 => Fuel Qty · Caps – Secure",
+        "Preflight Inspection|Pitot Cover => Pitot Cover – Remove",
+        "Preflight Inspection|Pitot Opening => Pitot Opening – Clear",
+        "Preflight Inspection|Fuel Tank Vent => Fuel Tank Vent – Clear",
+        "Preflight Inspection|Stall Warning Opening => Stall Warning – Check",
+        "Preflight Inspection|Aileron, Flap~1 => Ailerons · Flaps"
+      ]
+    },
+    {
+      "head": "START",
+      "color": "green",
+      "lines": [
+        "Before Start|Seats, Belts, Harnesses => Seats · Belts – Adjust, Lock",
+        "Before Start|Fuel Selector => Fuel Selector – Both",
+        "Before Start|Avionics Master, Electrical => Avionics, Elec. – Off",
+        "Before Start|Brakes => Brakes – Test, Set",
+        "Before Start|Circuit Breakers => Circuit Breakers – In",
+        "Start|Mixture => Mixture – Rich",
+        "Start|Carburetor Heat => Carburetor Heat – Cold",
+        "Start|Master Switch => Master Switch – On",
+        "Start|Primer => Primer – 2 to 6 Strokes, Lock",
+        "Start|Throttle => Throttle – Open 1/8 Inch",
+        "Start|Beacon => Beacon – On",
+        "Start|Propeller Area => Propeller Area – Clear",
+        "Start|Ignition => Ignition – Start",
+        "!Crank 10s Max, Cool 20s",
+        "Start|Oil Pressure => Oil Press. – Check in 30s",
+        "Start|Throttle~2 => Throttle – 1000 RPM",
+        "Start|Ammeter => Ammeter – Check",
+        "Start|Avionics Master => Avionics Master – On",
+        "Start|Radios, CDI => Radios, CDI – Set",
+        "Start|ADS-B (GDL 88) => ADS-B – No Fail"
+      ]
+    },
+    {
+      "head": "BEFORE TAXI",
+      "color": "green",
+      "lines": [
+        "Before Taxi|Mixture => Mixture – Lean for Taxi",
+        "Before Taxi|Brakes => Brakes – Check",
+        "Before Taxi|Flight Instruments => Flight Instruments – Check",
+        "Before Taxi|ATIS, Clearance => ATIS, Clearance – Obtain",
+        "Before Taxi|Taxi Briefing => Taxi Briefing – Done"
+      ]
+    },
+    {
+      "head": "RUN-UP",
+      "color": "green",
+      "lines": [
+        "Runup|Parking Brake => Parking Brake – Set",
+        "Runup|Fuel Selector => Fuel Selector – Both",
+        "Runup|Mixture => Mixture – Rich",
+        "Runup|Throttle~1 => Throttle – 1700 RPM",
+        "Runup|Magnetos => Mags – 125 Max Drop",
+        "Runup|Carburetor Heat => Carb Heat – On, Drop, Cold",
+        "Runup|Engine Instruments => Engine Instruments – Green",
+        "Runup|Ammeter, Suction Gauge => Ammeter, Suction – Check",
+        "Runup|Throttle~2 => Throttle – Idle, 1000 RPM",
+        "Runup|Flight Controls => Controls – Free, Correct"
+      ]
+    },
+    {
+      "head": "PRE-TAKEOFF",
+      "color": "orange",
+      "lines": [
+        "Pre Takeoff|Elevator, Rudder Trim => Trim – Takeoff",
+        "Pre Takeoff|Flaps => Flaps – Set",
+        "Pre Takeoff|Fuel Selector => Fuel Selector – Both",
+        "Pre Takeoff|Mixture => Mixture – Rich (Lean >3000)",
+        "Pre Takeoff|Carburetor Heat => Carburetor Heat – Cold",
+        "Pre Takeoff|Doors, Windows => Doors, Windows – Locked",
+        "Pre Takeoff|Flight Instruments => Flight Instruments – Set",
+        "Pre Takeoff|Lights, Transponder => Lights, XPDR – As Req'd",
+        "Pre Takeoff|Throttle Friction => Throttle Friction – Adjust",
+        "Pre Takeoff|Departure Briefing => Departure Briefing – Done",
+        "Pre Takeoff|Brakes => Brakes – Release"
+      ]
+    },
+    {
+      "head": "TAKEOFF",
+      "color": "orange",
+      "lines": [
+        "Normal Takeoff|Flaps => Flaps – Up",
+        "Normal Takeoff|Carburetor Heat => Carburetor Heat – Cold",
+        "Normal Takeoff|Throttle => Throttle – Full Open",
+        "Normal Takeoff|Engine Instruments => Engine Instruments – Check",
+        "Normal Takeoff|Rotate => Rotate – 55 KIAS",
+        "Normal Takeoff|Climb => Climb – 70 to 80 KIAS"
+      ]
+    },
+    {
+      "head": "SHORT / SOFT TAKEOFF",
       "color": "yellow",
       "lines": [
         "Short / Soft Field Takeoff|Flaps~1 => Flaps – 10°",
@@ -265,20 +152,116 @@
         "Short / Soft Field Takeoff|Mixture => Mixture – Rich (Lean >3000)",
         "Short / Soft Field Takeoff|Brakes~2 => Brakes – Release",
         "Short / Soft Field Takeoff|Elevator => Elevator – Slightly Tail Low",
-        "Short / Soft Field Takeoff|Obstacle Speed => Climb – 57 to Clear",
-        "Short Field Landing|Flaps => Land: Flaps – 30°",
+        "Short / Soft Field Takeoff|Obstacle Speed => Climb – 57 to Clear"
+      ]
+    },
+    {
+      "head": "CLIMB",
+      "color": "orange",
+      "lines": [
+        "Climb|Flaps => Flaps – Up",
+        "Climb|Throttle => Throttle – Full Open",
+        "Climb|Mixture => Mixture – Rich (Lean >3000)",
+        "Climb|Airspeed => Airspeed – 70 to 85 KIAS",
+        "Climb|Engine Instruments => Engine Instruments – Check"
+      ]
+    },
+    {
+      "head": "CRUISE",
+      "color": "purple",
+      "lines": [
+        "Cruise|Power => Power – 2200 to 2700 RPM",
+        "Cruise|Elevator Trim => Elevator Trim – Adjust",
+        "Cruise|Mixture => Mixture – Lean",
+        "Cruise|Carburetor Heat => Carb Heat – As Required",
+        "Cruise|Fuel Selector => Fuel Selector – Both",
+        "Cruise|Engine Instruments => Engine Instruments – Check"
+      ]
+    },
+    {
+      "head": "DESCENT",
+      "color": "purple",
+      "lines": [
+        "Descent|Mixture => Mixture – Adjust, Smooth",
+        "Descent|Power => Power – As Desired",
+        "Descent|Carburetor Heat => Carb Heat – As Required",
+        "Descent|ATIS, Altimeter => ATIS, Altimeter – Set"
+      ]
+    },
+    {
+      "head": "BEFORE LANDING",
+      "color": "red",
+      "lines": [
+        "Before Landing|Carburetor Heat => Carburetor Heat – On",
+        "Before Landing|Fuel Selector => Fuel Selector – Both",
+        "Before Landing|Mixture => Mixture – Rich",
+        "Before Landing|Seat Belts, Harnesses => Belts, Harnesses – Secure",
+        "Before Landing|Lights => Lights – As Required"
+      ]
+    },
+    {
+      "head": "LANDING",
+      "color": "red",
+      "lines": [
+        "Normal Landing|Airspeed~1 => Airspeed – 60 to 70 KIAS",
+        "Normal Landing|Flaps => Flaps – As Desired (30° Max)",
+        "Normal Landing|Airspeed~2 => Airspeed – 55 to 65 KIAS",
+        "Normal Landing|Touchdown => Touchdown – Mains First",
+        "Normal Landing|Nose Wheel => Nose Wheel – Lower Gently",
+        "Normal Landing|Brakes => Brakes – Minimum",
+        "!Avoid Slips With Flaps"
+      ]
+    },
+    {
+      "head": "SHORT FIELD LANDING",
+      "color": "yellow",
+      "lines": [
+        "Short Field Landing|Flaps => Flaps – 30°",
         "Short Field Landing|Approach => Final – 61 KIAS, Idle"
       ]
     },
     {
-      "head": "POWER SETTINGS",
-      "color": "blue",
+      "head": "GO AROUND",
+      "color": "red",
       "lines": [
-        "Normal Takeoff|Throttle => Takeoff: Full Open",
-        "Climb|Throttle => Climb: Full Open",
-        "Cruise|Power => Cruise: 2200-2700 RPM",
-        "Go Around|Throttle => Go-Around: Full Open",
-        "!Static RPM 2280-2400"
+        "Go Around|Throttle => Throttle – Full Open",
+        "Go Around|Carburetor Heat => Carburetor Heat – Cold",
+        "Go Around|Flaps~1 => Flaps – 20° Immediately",
+        "Go Around|Airspeed => Airspeed – 55 KIAS",
+        "Go Around|Obstacles => Obstacles – Flaps 10°",
+        "Go Around|Flaps~2 => Flaps – Retract, 60 KIAS"
+      ]
+    },
+    {
+      "head": "AFTER LANDING",
+      "color": "green",
+      "lines": [
+        "After Landing|Flaps => Flaps – Up",
+        "After Landing|Carburetor Heat => Carburetor Heat – Cold",
+        "After Landing|Lights, Transponder => Lights, XPDR – Off, STBY",
+        "After Landing|Mixture => Mixture – Lean for Taxi"
+      ]
+    },
+    {
+      "head": "SECURING",
+      "color": "green",
+      "lines": [
+        "Securing Airplane|Parking Brake => Parking Brake – Set",
+        "Securing Airplane|Avionics Master, Lights => Avionics Master, Lights – Off",
+        "Securing Airplane|Mixture => Mixture – Idle Cutoff",
+        "Securing Airplane|Ignition => Ignition – Off, Key Out",
+        "Securing Airplane|FPI: Keys => FPI: Keys – On Dash",
+        "Securing Airplane|FPI: Tach => FPI: Tach – Record",
+        "Securing Airplane|Master Switch => Master – Off",
+        "Securing Airplane|Control Lock => Control Lock – Install",
+        "Securing Airplane|Refuel If Required => Refuel – Selector L or R",
+        "Securing Airplane|Oil Level => Oil Level – Check, 2 Qt Spare",
+        "Securing Airplane|Tach Logbook => Tach Logbook – Complete",
+        "Securing Airplane|Squawks => Squawks – ScheduleMaster",
+        "Securing Airplane|Cabin => Cabin – Clean, No Trash",
+        "Securing Airplane|Throttle Lock => Throttle Lock – Install",
+        "Securing Airplane|Doors, Hangar => Doors, Hangar – Lock",
+        "Securing Airplane|Airplane => Airplane – Tied Down"
       ]
     }
   ],
@@ -404,12 +387,12 @@
         "head": "FLOODED START",
         "color": "orange",
         "lines": [
-          "Flooded Engine Clearing|Mixture~1 => Mixture – Idle Cutoff",
-          "Flooded Engine Clearing|Throttle~1 => Throttle – Full Open",
-          "Flooded Engine Clearing|Starter => Starter – Crank Several Revs",
-          "Flooded Engine Clearing|Mixture~2 => Mixture – Rich",
-          "Flooded Engine Clearing|Throttle~2 => Throttle – Open 1/8 Inch",
-          "Flooded Engine Clearing|Restart => Restart – No Added Priming"
+          "Start (Flooded)|Mixture => Mixture – Idle Cutoff",
+          "Start (Flooded)|Throttle => Throttle – Full Open",
+          "Start (Flooded)|Starter => Starter – Crank Several Revs",
+          "Start (Flooded)|Mixture~2 => Mixture – Rich",
+          "Start (Flooded)|Throttle~2 => Throttle – Open 1/8 Inch",
+          "Start (Flooded)|Restart => Restart – No Added Priming"
         ]
       },
       {
@@ -443,8 +426,8 @@
     "lines": [
       "!Fuel: 40 gal usable (43 total), BOTH for takeoff and landing",
       "!Oil: add 1 qt at 5 (min 4), 2 qt in baggage",
-      "!Max gross 2,400 lb. Baggage 120 lb fwd, 50 aft, 120 total",
-      "!Limits: 2700 RPM, oil 25-100 psi, oil temp 245°F"
+      "!Limits: 2700 RPM, oil 25-100 psi, oil temp 245°F",
+      "Preflight Inspection|Main Wheel, Tire + Preflight Inspection|Nose tire 31 psi (5.00-5) or 26 psi (6.00-6), POH 8-12. => Tires: mains 29 psi; nose 31 psi (5.00-5 tire) or 26 psi (6.00-6 tire)"
     ]
   }
 }
