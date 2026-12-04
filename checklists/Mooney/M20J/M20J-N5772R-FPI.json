@@ -1433,6 +1433,7 @@
               "expectation": "CLOSED",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "FPI: cabin clean, trash out, and any squawk written up.", "type": "ITEM_NOTE"},
             {"prompt": "SECURING COMPLETE", "type": "ITEM_TITLE"}
           ]
         },

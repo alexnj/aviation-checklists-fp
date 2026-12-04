@@ -249,8 +249,12 @@
             },
             {
               "prompt": "Main Wheel, Tire",
-              "expectation": "CHECK",
+              "expectation": "CHECK, 29 PSI",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "No tire gauge on board. POH pressures (Section 8): mains 29 psi; nose 31 psi on a 5.00-5 tire, 26 psi on a 6.00-6. Ask line service to top off.",
+              "type": "ITEM_NOTE"
             },
             {
               "prompt": "Fuel Sump",
@@ -320,7 +324,7 @@
             },
             {
               "prompt": "Main Wheel, Tire",
-              "expectation": "CHECK",
+              "expectation": "CHECK, 29 PSI",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -1309,6 +1313,10 @@
               "prompt": "Airplane",
               "expectation": "TIED DOWN",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "FPI: leave the airplane better than you found it. Cabin clean, trash out, and any squawk written up.",
+              "type": "ITEM_NOTE"
             },
             {
               "prompt": "SECURING COMPLETE",

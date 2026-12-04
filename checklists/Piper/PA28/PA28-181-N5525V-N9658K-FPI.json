@@ -232,11 +232,7 @@
               "expectation": "4.5 IN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Tire, Brakes",
-              "expectation": "CHECK",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Tire, Brakes", "expectation": "CHECK, 24 PSI", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "NOSE",
               "type": "ITEM_TITLE"
@@ -271,11 +267,7 @@
               "expectation": "CHECK",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Nose Gear Strut, Tire",
-              "expectation": "3.25 IN, CHECK",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Nose Gear Strut, Tire", "expectation": "3.25 IN, 18 PSI", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Oil Level",
               "expectation": "CHECK, ADD 1 QT AT 5",
@@ -300,11 +292,7 @@
               "expectation": "4.5 IN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Tire, Brakes",
-              "expectation": "CHECK",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Tire, Brakes", "expectation": "CHECK, 24 PSI", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Fuel Tank",
               "expectation": "CHECK, CAP SECURE",
@@ -1272,6 +1260,7 @@
               "expectation": "LOCK",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "FPI: cabin clean, trash out, and any squawk written up.", "type": "ITEM_NOTE"},
             {"prompt": "SECURING COMPLETE", "type": "ITEM_TITLE"}
           ]
         }

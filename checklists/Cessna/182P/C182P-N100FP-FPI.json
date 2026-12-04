@@ -198,11 +198,7 @@
               "prompt": "LEFT WING",
               "type": "ITEM_TITLE"
             },
-            {
-              "prompt": "Main Wheel, Brake, Tire",
-              "expectation": "CHECK",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Main Wheel, Brake, Tire", "expectation": "CHECK, 42 PSI", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Fuel Sump Drain",
               "expectation": "SAMPLE, CHECK",
@@ -296,11 +292,7 @@
               "expectation": "SAMPLE, CHECK",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Main Wheel, Brake, Tire",
-              "expectation": "CHECK",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Main Wheel, Brake, Tire", "expectation": "CHECK, 42 PSI", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "NOSE",
               "type": "ITEM_TITLE"
@@ -330,11 +322,7 @@
               "expectation": "CLEAR, SECURE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Nose Wheel, Strut, Tire",
-              "expectation": "CHECK",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Nose Wheel, Strut, Tire", "expectation": "CHECK, 49 PSI", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Oil Level",
               "expectation": "9 QT MIN, 12 FULL",
@@ -1486,6 +1474,7 @@
               "expectation": "CLOSE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "FPI: cabin clean, trash out, and any squawk written up.", "type": "ITEM_NOTE"},
             {"prompt": "SECURING COMPLETE", "type": "ITEM_TITLE"}
           ]
         }

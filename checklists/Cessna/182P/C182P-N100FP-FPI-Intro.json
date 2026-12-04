@@ -255,8 +255,12 @@
             },
             {
               "prompt": "Main Wheel, Brake, Tire",
-              "expectation": "CHECK",
+              "expectation": "CHECK, 42 PSI",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "No tire gauge on board. Owner's Manual servicing page: nose 49 psi (5.00-5), mains 42 psi (6.00-6). Ask line service to top off.",
+              "type": "ITEM_NOTE"
             },
             {
               "prompt": "Fuel Sump Drain",
@@ -357,7 +361,7 @@
             },
             {
               "prompt": "Main Wheel, Brake, Tire",
-              "expectation": "CHECK",
+              "expectation": "CHECK, 42 PSI",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -391,7 +395,7 @@
             },
             {
               "prompt": "Nose Wheel, Strut, Tire",
-              "expectation": "CHECK",
+              "expectation": "CHECK, 49 PSI",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -1787,6 +1791,10 @@
               "prompt": "Flight Plan",
               "expectation": "CLOSE",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "FPI: leave the airplane better than you found it. Cabin clean, trash out, and any squawk written up.",
+              "type": "ITEM_NOTE"
             },
             {
               "prompt": "SECURING COMPLETE",

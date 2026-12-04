@@ -301,8 +301,12 @@
             },
             {
               "prompt": "Tire, Brakes",
-              "expectation": "CHECK",
+              "expectation": "CHECK, 24 PSI",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "No tire gauge on board. POH pressures (8.23): nose 30 psi, mains 24 psi. Ask line service to top off.",
+              "type": "ITEM_NOTE"
             },
             {
               "prompt": "NOSE",
@@ -340,7 +344,7 @@
             },
             {
               "prompt": "Nose Gear Strut, Tire",
-              "expectation": "3.25 IN, CHECK",
+              "expectation": "3.25 IN, 30 PSI",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -373,7 +377,7 @@
             },
             {
               "prompt": "Tire, Brakes",
-              "expectation": "CHECK",
+              "expectation": "CHECK, 24 PSI",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -1552,6 +1556,10 @@
               "prompt": "Doors, Hangar",
               "expectation": "LOCK",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "FPI: leave the airplane better than you found it. Cabin clean, trash out, and any squawk written up.",
+              "type": "ITEM_NOTE"
             },
             {
               "prompt": "SECURING COMPLETE",

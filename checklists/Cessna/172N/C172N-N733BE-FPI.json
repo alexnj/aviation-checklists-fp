@@ -188,11 +188,7 @@
               "expectation": "REMOVE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Main Wheel, Tire",
-              "expectation": "CHECK",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Main Wheel, Tire", "expectation": "CHECK, 29 PSI", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Fuel Sump",
               "expectation": "DRAIN, CHECK",
@@ -237,6 +233,7 @@
               "expectation": "CHECK",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "Nose tire 31 psi (5.00-5) or 26 psi (6.00-6), POH 8-12.", "type": "ITEM_NOTE"},
             {
               "prompt": "Nose Tie-Down",
               "expectation": "REMOVE",
@@ -251,11 +248,7 @@
               "prompt": "LEFT WING",
               "type": "ITEM_TITLE"
             },
-            {
-              "prompt": "Main Wheel, Tire",
-              "expectation": "CHECK",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Main Wheel, Tire", "expectation": "CHECK, 29 PSI", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Fuel Sump",
               "expectation": "DRAIN, CHECK",
@@ -1073,6 +1066,7 @@
               "expectation": "TIED DOWN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "FPI: cabin clean, trash out, and any squawk written up.", "type": "ITEM_NOTE"},
             {"prompt": "SECURING COMPLETE", "type": "ITEM_TITLE"}
           ]
         }
