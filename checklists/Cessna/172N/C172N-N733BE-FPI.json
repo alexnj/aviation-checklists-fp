@@ -411,11 +411,6 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "ADS-B (GDL 88)",
-              "expectation": "NO FAIL ANNUNCIATION",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
               "prompt": "Avoid carburetor heat after starting unless icing conditions exist.",
               "type": "ITEM_NOTE"
             },
@@ -579,6 +574,11 @@
             },
             {"prompt": "Flight Instruments", "expectation": "SET, HDG TO COMPASS", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "Lights, Transponder", "expectation": "ON, XPDR ALT", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {
+              "prompt": "ADS-B (GDL 88)",
+              "expectation": "NO DATALINK MSG",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
             {
               "prompt": "Throttle Friction",
               "expectation": "ADJUST",

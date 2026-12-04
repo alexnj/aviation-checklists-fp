@@ -480,11 +480,6 @@
               "expectation": "ON, SET",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "ADS-B (GDL 88)",
-              "expectation": "NO FAIL ANNUNCIATION",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
             {"prompt": "START COMPLETE", "type": "ITEM_TITLE"}
           ]
         },
@@ -739,7 +734,7 @@
             },
             {
               "prompt": "Controls",
-              "expectation": "FREE",
+              "expectation": "FREE, CORRECT",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -761,6 +756,11 @@
             {
               "prompt": "Transponder",
               "expectation": "ALT",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "ADS-B (GDL 88)",
+              "expectation": "NO DATALINK MSG",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {"prompt": "PRE TAKEOFF COMPLETE", "type": "ITEM_TITLE"}

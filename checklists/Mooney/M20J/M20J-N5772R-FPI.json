@@ -585,6 +585,16 @@
           "items": [
             {"prompt": "After a failed start with too much fuel.", "type": "ITEM_NOTE"},
             {
+              "prompt": "Boost Pump",
+              "expectation": "OFF",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Mixture",
+              "expectation": "IDLE CUTOFF",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
               "prompt": "Throttle",
               "expectation": "FULL OPEN (FWD)",
               "type": "ITEM_CHALLENGE_RESPONSE"
@@ -908,6 +918,11 @@
             {
               "prompt": "Landing Light / Strobe Light",
               "expectation": "ON",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "ADS-B (GDL 88)",
+              "expectation": "NO DATALINK MSG",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {"prompt": "Departure Briefing", "expectation": "BRIEFED ALOUD", "type": "ITEM_CHALLENGE_RESPONSE"},

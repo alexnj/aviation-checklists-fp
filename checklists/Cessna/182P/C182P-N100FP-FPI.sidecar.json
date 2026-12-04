@@ -18,6 +18,7 @@
             "START"
           ],
           [
+            "FLOODED START",
             "BEFORE TAXI",
             "RUN-UP",
             "PRE-TAKEOFF"
@@ -116,7 +117,7 @@
         },
         "START": {
           "from": "Start",
-          "color": "green",
+          "color": "blue",
           "lines": [
             "Before Start|Seats, Belts, Harness => Seats · Belts – Set",
             "Before Start|Radio Master => Radio Master – Off",
@@ -140,7 +141,7 @@
         },
         "BEFORE TAXI": {
           "from": "Before Taxi",
-          "color": "green",
+          "color": "blue",
           "lines": [
             "Mixture => Mixture – Lean for Taxi",
             "Radio Master => Radio Master – On",
@@ -153,7 +154,7 @@
         },
         "RUN-UP": {
           "from": "Runup",
-          "color": "orange",
+          "color": "green",
           "lines": [
             "Brakes => Brakes – Hold",
             "Flight Controls => Flight Controls",
@@ -175,7 +176,7 @@
         },
         "PRE-TAKEOFF": {
           "from": "Pre Takeoff",
-          "color": "orange",
+          "color": "green",
           "lines": [
             "Trim (Elevator, Rudder) => Trim – Takeoff",
             "Flaps => Flaps – 10° (20° Short)",
@@ -196,7 +197,7 @@
         },
         "TAKEOFF": {
           "from": "Normal Takeoff",
-          "color": "red",
+          "color": "green",
           "lines": [
             "Power~1 => Full Throttle · 2600 RPM",
             "Engine Instruments => Engine Instruments",
@@ -207,7 +208,7 @@
         },
         "SHORT / SOFT TAKEOFF": {
           "from": "Short / Soft Field Takeoff",
-          "color": "yellow",
+          "color": "green",
           "lines": [
             "Flaps~1 => Flaps – 20°",
             "Brakes~1 => Brakes – Hold (Short)",
@@ -219,7 +220,7 @@
         },
         "CLIMB": {
           "from": "Climb",
-          "color": "red",
+          "color": "green",
           "lines": [
             "Airspeed => Airspeed – 100-110",
             "Power => Power – 23 In · 2450",
@@ -230,7 +231,7 @@
         },
         "CRUISE": {
           "from": "Cruise",
-          "color": "red",
+          "color": "yellow",
           "lines": [
             "Power => Power – 15-23 In · 2200-2450",
             "Elevator, Rudder Trim => Trim – Set",
@@ -242,7 +243,7 @@
         },
         "DESCENT": {
           "from": "Descent",
-          "color": "purple",
+          "color": "yellow",
           "lines": [
             "Cowl Flaps => Cowl Flaps – Close",
             "Mixture => Mixture – Richen",
@@ -253,7 +254,7 @@
         },
         "BEFORE LANDING": {
           "from": "Before Landing",
-          "color": "purple",
+          "color": "yellow",
           "lines": [
             "Cowl Flaps => Cowl Flaps – Closed",
             "Carb Heat => Carb Heat – On",
@@ -442,7 +443,7 @@
         },
         "OVER VOLTAGE": {
           "from": "Excessive Charge (High Voltage)",
-          "color": "blue",
+          "color": "orange",
           "lines": [
             "Master Switch (BAT, ALT) => Over V: Master Off, On",
             "Light Again => Light Again – Land ASAP"
@@ -450,7 +451,7 @@
         },
         "ALTERNATOR / MAIN BATT FAILURE": {
           "from": "Alternator and Main Battery Failure",
-          "color": "blue",
+          "color": "orange",
           "lines": [
             "Alternator (ALT) => Discharge: ALT – Off",
             "Nonessential Equipment => Nonessential – Off",
@@ -462,7 +463,7 @@
         },
         "VACUUM FAILURE": {
           "from": "Vacuum Failure",
-          "color": "blue",
+          "color": "yellow",
           "lines": [
             "Suction Gauge => Suction Gauge – Low",
             "AUX INST AIR Switch => AUX INST AIR – On",
@@ -471,7 +472,7 @@
         },
         "AUTOPILOT": {
           "from": "Autopilot Malfunction",
-          "color": "blue",
+          "color": "yellow",
           "lines": [
             "Control Wheel => Hold Wheel",
             "AP Disconnect (Yoke) => AP Disc (Yoke) – Press",
@@ -493,7 +494,7 @@
         },
         "LOW OIL PRESSURE": {
           "from": "Low Oil Pressure",
-          "color": "blue",
+          "color": "yellow",
           "lines": [
             "Oil Temperature => Oil Temp – Check",
             "Power => Power – Reduce",
@@ -502,7 +503,7 @@
         },
         "ENGINE ROUGH": {
           "from": "Engine Roughness / Plug Fouling",
-          "color": "blue",
+          "color": "yellow",
           "lines": [
             "Mixture => Mixture – Normal Lean",
             "Ignition => Mags – L, R, Both",
@@ -520,6 +521,18 @@
             "!CHT: <380°F, redline 400°F",
             "!Red lines on EDM too high: use club limit",
             "!Tires: nose 49 psi, mains 42 psi"
+          ]
+        },
+        "FLOODED START": {
+          "from": "Start (Flooded)",
+          "color": "blue",
+          "lines": [
+            "Mixture => Mixture – Idle Cutoff",
+            "Throttle => Throttle – Full Open",
+            "Starter => Starter – Crank Several Turns",
+            "Mixture~2 => Mixture – Rich",
+            "Throttle~2 => Throttle – Open ¼ In",
+            "Start => Restart – No Priming"
           ]
         }
       }

@@ -771,6 +771,16 @@
               "type": "ITEM_NOTE"
             },
             {
+              "prompt": "Boost Pump",
+              "expectation": "OFF",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Mixture",
+              "expectation": "IDLE CUTOFF",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
               "prompt": "Throttle",
               "expectation": "FULL OPEN (FWD)",
               "type": "ITEM_CHALLENGE_RESPONSE"
@@ -1160,6 +1170,15 @@
               "prompt": "Landing Light / Strobe Light",
               "expectation": "ON",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "ADS-B (GDL 88)",
+              "expectation": "NO DATALINK MSG",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "The GDL 88 reports through the GTN. An internal failure, antenna fault or missing input (GPS, pressure altitude or transponder squawk) makes MSG flash on the GTN touchscreen; touch it to read the DATALINK message. Messages can be normal at power-up until GPS position is acquired, so check here (GDL 88 AFMS 4.1, 4.2).",
+              "type": "ITEM_NOTE"
             },
             {
               "prompt": "Departure Briefing",

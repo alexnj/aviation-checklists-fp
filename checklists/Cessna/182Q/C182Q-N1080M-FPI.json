@@ -523,11 +523,6 @@
               "expectation": "AUTO",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "ADS-B",
-              "expectation": "NO FAIL ANNUNCIATION",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
             {"prompt": "Altimeter (Analog)", "expectation": "SET, FIELD ELEV ±75 FT", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "The analog altimeter is the primary altimeter.",
@@ -731,6 +726,11 @@
             {
               "prompt": "Transponder",
               "expectation": "ALT",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "ADS-B (GDL 88)",
+              "expectation": "NO DATALINK MSG",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {

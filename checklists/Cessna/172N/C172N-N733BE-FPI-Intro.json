@@ -510,15 +510,6 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "ADS-B (GDL 88)",
-              "expectation": "NO FAIL ANNUNCIATION",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "The GDL 88 self tests at power up and shows failures as annunciations (Garmin ICA 190-01310-01).",
-              "type": "ITEM_NOTE"
-            },
-            {
               "prompt": "Avoid carburetor heat after starting unless icing conditions exist.",
               "type": "ITEM_NOTE"
             },
@@ -746,6 +737,15 @@
               "prompt": "Lights, Transponder",
               "expectation": "ON, XPDR ALT",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "ADS-B (GDL 88)",
+              "expectation": "NO DATALINK MSG",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "The GDL 88 reports through the GTN. An internal failure, antenna fault or missing input (GPS, pressure altitude or transponder squawk) makes MSG flash on the GTN touchscreen; touch it to read the DATALINK message. Messages can be normal at power-up until GPS position is acquired, so check here (GDL 88 AFMS 4.1, 4.2).",
+              "type": "ITEM_NOTE"
             },
             {
               "prompt": "Throttle Friction",
