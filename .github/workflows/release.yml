@@ -35,7 +35,7 @@ jobs:
 
       - name: Stamp copyright, revision and build into each checklist
         run: |
-          for f in $(find checklists -name '*.json'); do
+          for f in $(find checklists -name '*.json' ! -name '*.sidecar.json'); do
             d=$(git log -1 --format=%cs -- "$f")
             n=$(git rev-list --count HEAD -- "$f")
             jq --arg d "$d" --arg n "$n" --arg s "$BUILD_STAMP" --arg dr "$DRAFT_LABEL" '
@@ -53,18 +53,10 @@ jobs:
         with:
           create_release: false
           comment_on_pr: false
-          formats: 4col,csv,ace,gplt,fmd
-
-      - name: Build half-letter checklist cards (PDF)
-        run: |
-          npm install --no-save pdfkit@0.20.2
-          mkdir -p output-release
-          for s in cards/*-card.json; do
-            node cards/make-card.js "$s" "output-release/$(basename "$s" .json).pdf"
-          done
+          formats: 4col,csv,ace,gplt,fmd,card
 
       - name: Add the card table to the release notes
-        run: node cards/release-table.js latest > output.md
+        run: node tools/release-table.js latest > output.md
 
       - name: Write release notes
         env:
