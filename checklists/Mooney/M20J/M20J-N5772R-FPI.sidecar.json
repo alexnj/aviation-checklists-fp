@@ -1,0 +1,580 @@
+{
+  "4col": {
+    "blocks": {
+      "V Speeds": { "style": "table" }
+    }
+  },
+  "cards": {
+    "N5772R": {
+      "front": {
+        "title": "Flying Particles  Mooney M20J  N5772R",
+        "subtitle": "Memory aid for proficient pilots. Not a substitute for the POH or the full checklist. KIAS.",
+        "columns": [
+          ["INITIAL", "EXTERIOR", "BEFORE START"],
+          ["COLD START: PRIME", "WARM START: NO PRIME", "START", "BEFORE TAXI", "RUN-UP"],
+          ["PRE-TAKEOFF", "TAKEOFF", "CLIMB", "CRUISE", "DESCENT"],
+          ["BEFORE LANDING", "GO AROUND", "AFTER LANDING", "SECURING"]
+        ],
+        "speeds": "V Speeds (KIAS) Max Gr. Wt. 2,740 lb",
+        "bandHeight": 132,
+        "boxes": ["SHORT / SOFT FIELD", "POWER SETTINGS"]
+      },
+      "back": {
+        "title": "Flying Particles  N5772R  EMERGENCY AND ABNORMAL",
+        "subtitle": "FLY THE PLANE first. Boxed items are memory items (*** in the checklist). Then confirm with the full checklist.",
+        "columns": [
+          [
+            "ENGINE FAILURE: TAKEOFF ROLL",
+            "ENGINE FAILURE: AFTER TAKEOFF",
+            "ENGINE FAILURE: RESTART",
+            "PROPELLER OVERSPEED"
+          ],
+          [
+            "FORCED LANDING (NO POWER)",
+            "ENGINE FIRE IN FLIGHT",
+            "ENGINE FIRE ON GROUND",
+            "ELECTRICAL / CABIN FIRE",
+            "SPIN RECOVERY"
+          ],
+          [
+            "GEAR WON'T EXTEND",
+            "GEAR WON'T RETRACT",
+            "ENGINE ROUGHNESS",
+            "HIGH CHT / OIL TEMP",
+            "LOW OIL PRESSURE",
+            "FUEL PUMP FAILURE",
+            "ALTERNATOR FAILURE",
+            "AUTOPILOT / TRIM RUNAWAY",
+            "EMERGENCY DESCENT"
+          ]
+        ],
+        "data": "N5772R DATA"
+      },
+      "sections": {
+        "INITIAL": {
+          "from": "Preflight Inspection",
+          "color": "blue",
+          "lines": [
+            "Control Wheel Lock => Control Lock – Remove",
+            "Documents (ARROW) => Papers – ARROW",
+            "Tach Hours => Tach – Hold L, Read",
+            "Ignition Switch => Ignition – Off",
+            "Landing Gear Switch => Gear Sw – Down (Pull Out)",
+            "Master Switch~1 => Master – On",
+            "Fuel Quantity Indicators => Fuel Quantity – Check",
+            "Annunciator / Gear Lights => Annunc / Gear Lights – Test",
+            "Lights & Pitot Heat => Lights, Pitot Heat – Test",
+            "Master Switch~2 => Master – Off",
+            "Fuel Selector R, L => Fuel Sel R, L – 5 Sec Ea",
+            "Circuit Breakers => Circuit Breakers – In",
+            "Alternate Static => Alt Static – Off (In)"
+          ]
+        },
+        "EXTERIOR": {
+          "from": "Preflight Inspection",
+          "color": "blue",
+          "lines": [
+            "Main Gear, Tire, Brake~1 => L Main Gear – 30 PSI",
+            "Wing Fuel Sump Drains~1 => L Sump – Drain",
+            "Fuel Qty & Cap~1 => L Fuel Qty, Cap – Check",
+            "Fuel Tank Vent~1 => L Vent – Clear",
+            "Pitot & Stall Vane => Pitot, Stall Vane – Clear",
+            "Pitot System Drain Valve => Pitot / Static Drains – Press",
+            "Static Ports => Static Ports – Clear",
+            "Elevator, Rudder => Elevator, Rudder – Free",
+            "Dorsal Fin Fresh Air Vent => Dorsal Vent – Clear",
+            "Tailcone Access Door => Tailcone Door – Secure",
+            "Flap, Aileron, Linkage => R Wing Controls – Check",
+            "Fuel Qty & Cap~2 => R Fuel Qty, Cap – Check",
+            "Wing Fuel Sump Drains~2 => R Sump – Drain",
+            "Main Gear, Tire, Brake~2 => R Main Gear – 30 PSI",
+            "Fuel Drain, Gascolator => Gascolator – Drain",
+            "Oil (Min 5, Max 8 qt) => Oil – 5 Min, 8 Max",
+            "Cowl Fasteners & Flaps => Cowl, Cowl Flaps – Secure",
+            "Prop & Spinner => Prop, Spinner – Check",
+            "Air Inlets & Filter => Air Inlets – Clear, Plugs Out",
+            "Nose Gear, Tire, Linkage => Nose Gear – 49 PSI",
+            "Baggage Door => Baggage Door – Secure",
+            "Final Walkaround => Final Walkaround – Done"
+          ]
+        },
+        "BEFORE START": {
+          "from": "Cold Start",
+          "color": "green",
+          "lines": [
+            "Avionics Master Switch => Avionics Master – Off",
+            "ELT",
+            "Fuel Selector => Fuel Selector – Fuller Tank",
+            "Cowl Flaps",
+            "Landing Gear Switch => Gear Switch – Down",
+            "Brakes => Brakes – Hold",
+            "Propeller => Prop – Full Forward",
+            "Boost Pump~1",
+            "Throttle~1 => Throttle – ¼ In (Warm: Leave)",
+            "Mixture~1",
+            "Master Switch => Master – On"
+          ]
+        },
+        "COLD START: PRIME": {
+          "from": "Cold Start",
+          "color": "green",
+          "lines": [
+            "Mixture~2 => Mixture – Rich",
+            "Boost Pump~2 => Boost Pump – 3-5 Sec, Off",
+            "Mixture~3"
+          ]
+        },
+        "WARM START: NO PRIME": {
+          "from": "Warm Start",
+          "color": "orange",
+          "lines": ["Boost Pump"]
+        },
+        "START": {
+          "from": "Cold Start",
+          "color": "green",
+          "lines": [
+            "Recog Lights",
+            "Propeller Area => Prop Area – Clear",
+            "Ignition Switch~2 => Ignition – Start",
+            "Mixture~4 => Mixture – Advance Slowly",
+            "Throttle~2",
+            "Oil Pressure => Oil Press – Green, 30 Sec",
+            "Mixture~5"
+          ]
+        },
+        "BEFORE TAXI": {
+          "from": "Before Taxi",
+          "color": "green",
+          "lines": [
+            "Flaps",
+            "Avionics Master",
+            "Rev Switch => Rev Switch – Off",
+            "Attitude & HDG Displays => ATT, HDG – Aligned",
+            "ATIS / AWOS",
+            "Altimeter",
+            "Transponder",
+            "Parking Brake",
+            "Brakes",
+            "Flight Instruments => Flight Instruments – Turns"
+          ]
+        },
+        "RUN-UP": {
+          "from": "Runup",
+          "color": "orange",
+          "lines": [
+            "Brakes",
+            "Flight Controls => Flight Controls – Free",
+            "Cowl Flaps",
+            "Ram Air => Ram Air – In",
+            "Mixture",
+            "Oil Temp => Oil Temp – Off Dot (75°F)",
+            "Throttle",
+            "Engine Gauges, Annunc => Gauges, Annunc – Green",
+            "Engine Monitor~1 => JPI – Hold LF 3s",
+            "Magnetos R, L => Mags R, L – Max 175, Diff 50",
+            "Propeller => Prop – Cycle 3X",
+            "Alternator / Volts => Alt / Volts – Load, Voltage",
+            "Oil Temp & Pressure => Oil Temp, Pressure – Green",
+            "Throttle~2 => Throttle – Idle, then 1000",
+            "Engine Monitor~2 => JPI – Exit Normalize",
+            "KAP 150 Autopilot & Trim Preflight Test|KAP 150 Self-Test => KAP 150 Self-Test – 5 Beeps"
+          ]
+        },
+        "PRE-TAKEOFF": {
+          "from": "Pre Takeoff",
+          "color": "orange",
+          "lines": [
+            "Departure Briefing",
+            "Emergency Briefing",
+            "Landing Light / Strobe Light => Landing Light, Strobe – On",
+            "Pitot Heat => Pitot Heat – As Reqd",
+            "Autopilot",
+            "Boost Pump",
+            "Fuel Selector",
+            "Flaps (15°) => Flaps – 15° (Count 3 Sec)",
+            "Doors & Windows => Doors, Windows – Latched",
+            "Emerg Gear Handle => Emerg Gear Handle – Down"
+          ]
+        },
+        "TAKEOFF": {
+          "from": "Normal Takeoff",
+          "color": "red",
+          "lines": [
+            "Mixture",
+            "Throttle => Throttle – Full (2700 RPM)",
+            "MAP / RPM / Oil => MAP / RPM / Oil – Green",
+            "Airspeed Indicator => Airspeed – Alive",
+            "Rotate (VR) => Rotate – 60-65 KIAS",
+            "Gear, Positive Rate => Gear – Up (<107)",
+            "Wing Flaps => Flaps – Up (<115)",
+            "Climb Airspeed => Climb – 100 (VY 88)"
+          ]
+        },
+        "CLIMB": {
+          "from": "Climb",
+          "color": "red",
+          "lines": [
+            "Power => Power – 26\" · 2600",
+            "Airspeed",
+            "Boost Pump",
+            "Mixture => Mixture – Rich (Lean >5000)",
+            "Engine Instruments / CHT => Engine, CHT – Green",
+            "Cowl Flaps => Cowl Flaps – As Reqd"
+          ]
+        },
+        "CRUISE": {
+          "from": "Cruise",
+          "color": "red",
+          "lines": [
+            "Throttle => Throttle – 24\" MAP",
+            "Propeller => Prop – 2400 RPM",
+            "Cowl Flaps",
+            "Elevator Trim => Trim – Set",
+            "Mixture => Mixture – Peak / 50-100° ROP",
+            "Engine Gauges => CHT – 380°F Max",
+            "Landing / Rec Lights"
+          ]
+        },
+        "DESCENT": {
+          "from": "Before Approach / Descent",
+          "color": "purple",
+          "lines": [
+            "ATIS / AWOS",
+            "Altimeter",
+            "Avionics & Briefing => Avionics, Briefing – Set",
+            "Fuel Selector",
+            "Cowl Flaps",
+            "Landing Light",
+            "Retarding throttle below 12\" MP causes gear warning horn if gear retracted. => Gear Horn if MP <12\""
+          ]
+        },
+        "BEFORE LANDING": {
+          "from": "Before Landing",
+          "color": "purple",
+          "lines": [
+            "Boost Pump",
+            "Landing Gear => Gear – Down (<132)",
+            "Gear Indicators => Gear Lights + Floor Ind",
+            "Mixture",
+            "Propeller => Prop – Full Forward",
+            "Ram Air => Ram Air – Off",
+            "Seat Backs / Belts => Seat Backs, Belts – Secure",
+            "Flaps => Flaps – Full (<115)",
+            "Autopilot",
+            "Parking Brake => Park Brake – Off (Recheck)",
+            "Normal Landing|Airspeed => Final – 71 KIAS"
+          ]
+        },
+        "GO AROUND": {
+          "from": "Go Around / Balked Landing",
+          "color": "yellow",
+          "lines": [
+            "Power => Power – Full (2700 RPM)",
+            "Mixture",
+            "Pitch Attitude => Pitch – Positive Climb",
+            "Airspeed~1 => Airspeed – 65 to Climb",
+            "Flaps => Flaps – 15° in Climb",
+            "Trim => Trim – Nose Down",
+            "Airspeed~2 => Accelerate – 73",
+            "Landing Gear (Positive Rate) => Gear – Up",
+            "Flaps (Clear of Obstacles) => Flaps – Up",
+            "Cowl Flaps",
+            "Airspeed~3 => Accelerate – 91"
+          ]
+        },
+        "AFTER LANDING": {
+          "from": "After Landing",
+          "color": "blue",
+          "lines": [
+            "Cowl Flaps",
+            "Boost Pump",
+            "Flaps",
+            "Mixture",
+            "Strobes & Ldg Light => Strobes, Ldg Light – Off",
+            "Elevator Trim => Trim – Takeoff",
+            "Pitot Heat",
+            "Transponder => XPDR – VFR"
+          ]
+        },
+        "SECURING": {
+          "from": "Securing Airplane",
+          "color": "blue",
+          "lines": [
+            "Parking Brake",
+            "Avionics Master",
+            "Electrical Switches",
+            "Throttle => Throttle – 1100 to Cool",
+            "Ignition Switch~1 => Mag Grounding Check",
+            "Mixture",
+            "Ignition Switch~2 => Ignition – Off, Key Out",
+            "FPI: Keys",
+            "FPI: Tach (Hold L Button) => FPI: Tach – Hold L, Record",
+            "Master Switch => Master – Off",
+            "Control Lock",
+            "Cabin Door"
+          ]
+        },
+        "V Speeds (KIAS) Max Gr. Wt. 2,740 lb": {
+          "from": "V Speeds (KIAS) Max Gr. Wt. 2,740 lb",
+          "lines": [
+            "VNE 198 (red line)",
+            "VNO 176 (top of green arc) => VNO 176 (top green arc)",
+            "VA 116 (maneuvering)",
+            "VA 110/105/97 at 2,470/2,250/1,941 lb => VA 110/105/97 (2,470/2,250/1,941)",
+            "VFE 115 (flaps extended) => VFE 115 (flaps)",
+            "VLE 132 (gear extended) => VLE 132 (gear ext)",
+            "VLO 132 down, 107 up (gear operating) => VLO 132 down, 107 up",
+            "VS Gear up, flaps 0: 61 => VS 61 (gear, flaps up)",
+            "VS0 Gear down, flaps full: 54 => VS0 54 (gear, flaps down)",
+            "VR 63 (62 max performance) => VR 63 (62 max perf)",
+            "VX 69 (+1 per 5,000 ft)",
+            "VY 88 (82 at 10,000 ft)",
+            "VG 91 (gear, flaps up)",
+            "Normal approach 71 => Approach 71",
+            "Max performance approach 65 => Max perf approach 65"
+          ]
+        },
+        "SHORT / SOFT FIELD": {
+          "from": "Short Field Takeoff",
+          "color": "yellow",
+          "lines": [
+            "Wing Flaps => Flaps – 15°",
+            "Brakes",
+            "Throttle => Throttle – Full (2700 RPM)",
+            "Rotate (VR) => Rotate – 62 KIAS",
+            "Climb Speed (Obstacle) => Obstacle Climb – 66 (VX)",
+            "Flaps (Past Obstacle) => Flaps – Retract Slowly",
+            "Normal Landing|Max performance: 65 KIAS final, full flaps, brake max without locking. => Max Perf Final – 65, Full Flaps"
+          ]
+        },
+        "POWER SETTINGS": {
+          "from": "Cruise",
+          "color": "blue",
+          "lines": [
+            "Normal Takeoff|Throttle => Takeoff: Full · 2700",
+            "Climb|Power => Climb: 26\" · 2600",
+            "Throttle => Cruise: 24\" MAP",
+            "Propeller => Cruise Prop: 2400",
+            "Go Around / Balked Landing|Power => Go-Around: Full · 2700",
+            "Engine Gauges => CHT 380°F Max"
+          ]
+        },
+        "ENGINE FAILURE: TAKEOFF ROLL": {
+          "from": "Engine Failure During T/O Roll",
+          "color": "red",
+          "lines": ["*Throttle", "*Brakes", "Fuel Selector", "Flaps", "Mixture", "Ignition Switch", "Master Switch"]
+        },
+        "ENGINE FAILURE: AFTER TAKEOFF": {
+          "from": "Engine Failure After Takeoff",
+          "color": "red",
+          "lines": [
+            "*Airspeed => Nose Down – 91 KIAS",
+            "*Fuel Selector => Fuel Selector – Other Tank",
+            "*Throttle => Throttle – Full",
+            "*Mixture",
+            "*Ignition Switch => Ignition – Both",
+            "*Propeller => Prop – High RPM",
+            "*Boost Pump => Boost Pump – On",
+            "Landing Gear => No Restart: Gear – Per Terrain",
+            "Mixture~2",
+            "Fuel Selector~2",
+            "Ignition Switch~2 => Ignition – Off",
+            "Flaps => Flaps – As Reqd",
+            "Master Switch => Master – Off",
+            "Cabin Door"
+          ]
+        },
+        "ENGINE FAILURE: RESTART": {
+          "from": "Engine Failure In Flight - Restart",
+          "color": "red",
+          "lines": [
+            "*Airspeed => Best Glide – 91 KIAS",
+            "*Throttle => Throttle – ¼ Open",
+            "*Propeller => Prop – 2700 RPM",
+            "*Fuel Pressure",
+            "*Boost Pump => Boost Pump – On (No Pressure)",
+            "*Fuel Selector => Fuel Selector – Other Tank",
+            "*Ignition => Ignition – Both",
+            "Mixture~1 => Mixture – Idle Cutoff",
+            "Mixture~2 => Mixture – Advance Slowly to Rich",
+            "Boost Pump~2"
+          ]
+        },
+        "PROPELLER OVERSPEED": {
+          "from": "Propeller Overspeed",
+          "color": "blue",
+          "lines": [
+            "*Throttle",
+            "*Oil Pressure",
+            "*Propeller => Prop – Decrease if Able",
+            "Airspeed",
+            "Throttle~2"
+          ]
+        },
+        "FORCED LANDING (NO POWER)": {
+          "from": "Forced Landing Without Power",
+          "color": "red",
+          "lines": [
+            "Airspeed => Best Glide – 91 KIAS",
+            "Radio / ATC => Radio – MAYDAY 121.5",
+            "Transponder",
+            "ELT",
+            "Seat Belts & Shoulder Harnesses => Belts, Harness – Secure",
+            "*Fuel Selector",
+            "*Mixture",
+            "*Ignition Switch => Ignition – Off",
+            "*Landing Gear => Gear – Per Terrain",
+            "*Flaps (Landing Assured) => Flaps – Full (33°)",
+            "*Approach Speed => Approach – 71 KIAS",
+            "*Master Switch => Master – Off (Before Landing)",
+            "*Cabin Door => Cabin Door – Unlatch"
+          ]
+        },
+        "ENGINE FIRE IN FLIGHT": {
+          "from": "Engine Fire In Flight",
+          "color": "red",
+          "lines": [
+            "*Fuel Selector",
+            "*Throttle",
+            "*Mixture",
+            "*Ignition Switch",
+            "*Cabin Vents & Heat",
+            "*Landing Gear => Gear – Per Terrain",
+            "*Wing Flaps => Flaps – As Necessary",
+            "*Forced Landing"
+          ]
+        },
+        "ENGINE FIRE ON GROUND": {
+          "from": "Engine Fire On Ground",
+          "color": "red",
+          "lines": ["*Mixture", "*Fuel Selector", "*Ignition Switch", "*Master Switch", "*Fire"]
+        },
+        "ELECTRICAL / CABIN FIRE": {
+          "from": "Electrical / Cabin Fire",
+          "color": "red",
+          "lines": [
+            "*Master Switch",
+            "*Avionics Master",
+            "*All Electrical Switches",
+            "*Cabin Ventilation",
+            "Fire Extinguisher => Fire Extinguisher – Activate (if Reqd)",
+            "Circuit Breakers"
+          ]
+        },
+        "SPIN RECOVERY": {
+          "from": "Spin Recovery",
+          "color": "red",
+          "lines": [
+            "*Rudder",
+            "*Control Wheel",
+            "*Ailerons",
+            "*Throttle",
+            "*Flaps => Flaps – Retract if Extended",
+            "*Rudder~2",
+            "*Control Wheel~2"
+          ]
+        },
+        "GEAR WON'T EXTEND": {
+          "from": "Failure of Landing Gear to Extend Electrically",
+          "color": "blue",
+          "lines": [
+            "Airspeed",
+            "Gear Actuator Circuit Breaker => Gear Actuator CB – Pull",
+            "Landing Gear Switch => Gear Switch – Down",
+            "Manual Ext",
+            "T-Handle",
+            "Gear Down Light"
+          ]
+        },
+        "GEAR WON'T RETRACT": {
+          "from": "Failure to Retract Landing Gear Electrically",
+          "color": "blue",
+          "lines": [
+            "GR SAFETY BYPASS => GR Safety Bypass – Hold Until Up",
+            "GR RELAYS CCTBKR => GR Relays CB – Pull, Horn Off",
+            "Gear Extension => Gear Ext – Reset Relays CB",
+            "Landing Gear Switch => Gear Switch – Down"
+          ]
+        },
+        "ENGINE ROUGHNESS": {
+          "from": "Engine Roughness",
+          "color": "blue",
+          "lines": [
+            "Engine Instruments",
+            "Fuel Selector",
+            "Mixture => Mixture – Readjust",
+            "Throttle",
+            "Ignition Switch => Ignition – R, L, Both",
+            "Severe, Not Cured => Severe: Land ASAP"
+          ]
+        },
+        "HIGH CHT / OIL TEMP": {
+          "from": "High Cylinder Head Temperature",
+          "color": "blue",
+          "lines": [
+            "Mixture => Mixture – Readjust",
+            "Cowl Flaps => Cowl Flaps – Open",
+            "Airspeed",
+            "Power => Power – Reduce"
+          ]
+        },
+        "LOW OIL PRESSURE": {
+          "from": "Low Oil Pressure",
+          "color": "blue",
+          "lines": [
+            "Oil Temperature & Pressure",
+            "Oil Press < 25 PSI => Oil Press <25 PSI – Expect Failure"
+          ]
+        },
+        "FUEL PUMP FAILURE": {
+          "from": "Engine Driven Fuel Pump Failure",
+          "color": "blue",
+          "lines": ["Mixture", "Throttle", "Boost Pump", "Mixture~2"]
+        },
+        "ALTERNATOR FAILURE": {
+          "from": "Alternator Failure / High Voltage",
+          "color": "blue",
+          "lines": [
+            "Volts Warning Light => Volts Light – Steady",
+            "Radio / Avionics Master => Avionics Master – Off",
+            "Master Switch (ALT & BAT) => Master – Off, then On",
+            "Alternator Field Circuit Breaker => Light On: Alt Field CB – Pull",
+            "Nonessential Electrical => Nonessential – Off"
+          ]
+        },
+        "AUTOPILOT / TRIM RUNAWAY": {
+          "from": "Autopilot / Electric Trim Malfunction",
+          "color": "blue",
+          "lines": [
+            "*Control Wheel => Control Wheel – Grasp",
+            "*A/P DISC/TRIM INTER",
+            "ELEV TRIM Switch",
+            "Aircraft"
+          ]
+        },
+        "EMERGENCY DESCENT": {
+          "from": "Emergency Descent",
+          "color": "blue",
+          "lines": [
+            "Power => Power – Retard",
+            "Airspeed",
+            "Landing Gear => Gear – Extend",
+            "Wing Flaps => Flaps – Up"
+          ]
+        },
+        "N5772R DATA": {
+          "from": "Preflight Inspection",
+          "color": "blue",
+          "lines": [
+            "Oil (Min 5, Max 8 qt) => Oil: 5 qt min, 8 qt full",
+            "Nose Gear, Tire, Linkage => Tires: nose 49 PSI",
+            "Main Gear, Tire, Brake~1 => Tires: main 30 PSI",
+            "!Fuel: 64 gal usable (2 tanks, AFM 2-9)",
+            "!Refuel: 25 gal per side (club policy)",
+            "!Max gross weight 2,740 lb (V Speeds title)"
+          ]
+        }
+      }
+    }
+  }
+}

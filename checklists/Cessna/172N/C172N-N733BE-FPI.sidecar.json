@@ -1,0 +1,397 @@
+{
+  "4col": {
+    "blocks": {
+      "V Speeds": { "style": "table" }
+    }
+  },
+  "cards": {
+    "N733BE": {
+      "front": {
+        "title": "Flying Particles  Cessna 172N  N733BE",
+        "subtitle": "Memory aid for proficient pilots. Not a substitute for the POH or the full checklist. KIAS. STC SA1945CE: 2,400 lb, flaps 30° max.",
+        "columns": [
+          ["COCKPIT", "TAIL / RIGHT WING", "NOSE", "LEFT WING"],
+          ["START", "BEFORE TAXI", "RUN-UP"],
+          ["PRE-TAKEOFF", "TAKEOFF", "CLIMB", "CRUISE", "DESCENT"],
+          ["BEFORE LANDING", "LANDING", "GO AROUND", "AFTER LANDING", "SECURING"]
+        ],
+        "speeds": "V Speeds (KIAS) MGW 2,400 lb",
+        "bandHeight": 150,
+        "boxes": ["SHORT / SOFT FIELD", "POWER SETTINGS"]
+      },
+      "back": {
+        "title": "Flying Particles  N733BE  EMERGENCY AND ABNORMAL",
+        "subtitle": "FLY THE PLANE first. Boxed items are memory items (*** in the checklist). Then confirm with the full checklist.",
+        "columns": [
+          ["ENGINE FAILURE: TAKEOFF ROLL", "ENGINE FAILURE: AFTER TAKEOFF", "ENGINE FAILURE: RESTART"],
+          ["FORCED LANDING", "PRECAUTIONARY LANDING", "ENGINE FIRE: START"],
+          [
+            "ENGINE FIRE: FLIGHT",
+            "ELECTRICAL FIRE",
+            "CARB ICE",
+            "FLOODED START",
+            "HIGH VOLTAGE LIGHT",
+            "SPIN"
+          ]
+        ],
+        "data": "N733BE DATA"
+      },
+      "sections": {
+        "COCKPIT": {
+          "from": "Preflight Inspection",
+          "color": "blue",
+          "lines": [
+            "Wx, W&B, Performance => Wx · W&B · Performance",
+            "Control Wheel Lock => Control Lock – Remove",
+            "Ignition Switch",
+            "Master Switch~1",
+            "Fuel Quantity~1 => Fuel Qty · Caps – Secure",
+            "Flaps",
+            "Lights, Pitot Heat => Lights · Pitot – Test",
+            "Master Switch~2",
+            "Fuel Selector",
+            "Alternate Static",
+            "Spare Oil (2 qt) => Spare Oil – 2 Qt",
+            "FPI Tach Logbook => FPI Tach Log – Check",
+            "Baggage Door"
+          ]
+        },
+        "TAIL / RIGHT WING": {
+          "from": "Preflight Inspection",
+          "color": "blue",
+          "lines": [
+            "Elevator, Rudder, Trim => Elevator · Rudder · Trim",
+            "Aileron, Flap~1 => Ailerons · Flaps",
+            "Main Wheel, Tire~1 => Tires · Brakes",
+            "Fuel Sump~1 => Fuel Sumps – Drain",
+            "Fuel Quantity~1 => Fuel Qty · Caps – Secure"
+          ]
+        },
+        "NOSE": {
+          "from": "Preflight Inspection",
+          "color": "blue",
+          "lines": [
+            "Oil Level => Oil – Add 1 Qt at 5",
+            "Fuel Strainer => Strainer – Drain 4 sec",
+            "Propeller, Spinner",
+            "Landing Light",
+            "Carburetor Air Filter",
+            "Nose Strut, Tire",
+            "Static Source (Left Side) => Static Port – Clear"
+          ]
+        },
+        "LEFT WING": {
+          "from": "Preflight Inspection",
+          "color": "blue",
+          "lines": [
+            "Main Wheel, Tire~1 => Tires · Brakes",
+            "Fuel Sump~1 => Fuel Sumps – Drain",
+            "Fuel Quantity~1 => Fuel Qty · Caps – Secure",
+            "Pitot Cover",
+            "Pitot Opening",
+            "Fuel Tank Vent",
+            "Stall Warning Opening => Stall Warning – Check",
+            "Aileron, Flap~1 => Ailerons · Flaps"
+          ]
+        },
+        "START": {
+          "from": "Starting Engine",
+          "color": "green",
+          "lines": [
+            "Before Starting|Preflight",
+            "Before Starting|Seats, Belts, Harnesses => Seats · Belts – Adjust, Lock",
+            "Before Starting|Fuel Selector",
+            "Before Starting|Avionics Master, Electrical => Avionics, Elec. – Off",
+            "Before Starting|Brakes",
+            "Before Starting|Circuit Breakers",
+            "Mixture",
+            "Carburetor Heat",
+            "Master Switch",
+            "Primer",
+            "Throttle~1",
+            "Beacon",
+            "Propeller Area",
+            "Ignition",
+            "!Crank 10s Max, Cool 20s",
+            "Oil Pressure => Oil Press. – Check in 30s",
+            "Throttle~2",
+            "Ammeter",
+            "Avionics Master",
+            "Radios, CDI",
+            "ADS-B (GDL 88) => ADS-B – No Fail"
+          ]
+        },
+        "BEFORE TAXI": {
+          "from": "Before Taxi",
+          "color": "green",
+          "lines": ["Mixture", "Brakes", "Flight Instruments", "ATIS, Clearance", "Taxi Briefing"]
+        },
+        "RUN-UP": {
+          "from": "Runup",
+          "color": "green",
+          "lines": [
+            "Parking Brake",
+            "Fuel Selector",
+            "Mixture",
+            "Throttle~1",
+            "Magnetos => Mags – 125 Max Drop",
+            "Carburetor Heat => Carb Heat – On, Drop, Cold",
+            "Engine Instruments",
+            "Ammeter, Suction Gauge => Ammeter, Suction – Check",
+            "Throttle~2 => Throttle – Idle, 1000 RPM",
+            "Flight Controls => Controls – Free, Correct"
+          ]
+        },
+        "PRE-TAKEOFF": {
+          "from": "Pre Takeoff",
+          "color": "orange",
+          "lines": [
+            "Doors, Windows => Doors, Windows – Locked",
+            "Flight Instruments",
+            "Fuel Selector",
+            "Mixture => Mixture – Rich (Lean >3000)",
+            "Elevator, Rudder Trim => Trim – Takeoff",
+            "Flaps",
+            "Carburetor Heat",
+            "Lights, Transponder => Lights, XPDR – As Req'd",
+            "Throttle Friction",
+            "Departure Briefing",
+            "Brakes"
+          ]
+        },
+        "TAKEOFF": {
+          "from": "Normal Takeoff",
+          "color": "orange",
+          "lines": ["Flaps", "Carburetor Heat", "Throttle", "Engine Instruments", "Rotate", "Climb"]
+        },
+        "CLIMB": {
+          "from": "Climb",
+          "color": "orange",
+          "lines": [
+            "Flaps",
+            "Throttle",
+            "Mixture => Mixture – Rich (Lean >3000)",
+            "Airspeed",
+            "Engine Instruments"
+          ]
+        },
+        "CRUISE": {
+          "from": "Cruise",
+          "color": "purple",
+          "lines": [
+            "Power",
+            "Elevator Trim",
+            "Mixture",
+            "Carburetor Heat => Carb Heat – As Required",
+            "Fuel Selector",
+            "Engine Instruments"
+          ]
+        },
+        "DESCENT": {
+          "from": "Descent",
+          "color": "purple",
+          "lines": [
+            "Mixture",
+            "Power",
+            "Carburetor Heat => Carb Heat – As Required",
+            "ATIS, Altimeter"
+          ]
+        },
+        "BEFORE LANDING": {
+          "from": "Before Landing",
+          "color": "red",
+          "lines": [
+            "Seat Belts, Harnesses => Belts, Harnesses – Secure",
+            "Fuel Selector",
+            "Mixture",
+            "Carburetor Heat",
+            "Lights"
+          ]
+        },
+        "LANDING": {
+          "from": "Normal Landing",
+          "color": "red",
+          "lines": [
+            "Airspeed~1",
+            "Flaps",
+            "Airspeed~2",
+            "Touchdown",
+            "Nose Wheel",
+            "Brakes",
+            "!Avoid Slips With Flaps"
+          ]
+        },
+        "GO AROUND": {
+          "from": "Go Around",
+          "color": "red",
+          "lines": ["Throttle", "Carburetor Heat", "Flaps~1", "Airspeed", "Obstacles", "Flaps~2"]
+        },
+        "AFTER LANDING": {
+          "from": "After Landing",
+          "color": "green",
+          "lines": [
+            "Flaps",
+            "Carburetor Heat",
+            "Lights, Transponder => Lights, XPDR – Off, STBY",
+            "Mixture"
+          ]
+        },
+        "SECURING": {
+          "from": "Securing Airplane",
+          "color": "green",
+          "lines": [
+            "Parking Brake",
+            "Avionics Master, Lights",
+            "Mixture",
+            "Ignition",
+            "FPI: Keys",
+            "FPI: Tach",
+            "Master Switch => Master – Off",
+            "Control Lock",
+            "Refuel If Required => Refuel – Selector L or R",
+            "Oil Level => Oil Level – Check, 2 Qt Spare",
+            "Tach Logbook",
+            "Squawks => Squawks – ScheduleMaster",
+            "Cabin",
+            "Throttle Lock",
+            "Doors, Hangar",
+            "Airplane"
+          ]
+        },
+        "V Speeds (KIAS) MGW 2,400 lb": {
+          "from": "V Speeds (KIAS) MGW 2,400 lb"
+        },
+        "SHORT / SOFT FIELD": {
+          "from": "Short / Soft Field Takeoff",
+          "color": "yellow",
+          "lines": [
+            "Flaps~1",
+            "Brakes~1",
+            "Mixture => Mixture – Rich (Lean >3000)",
+            "Brakes~2",
+            "Elevator",
+            "Obstacle Speed => Climb – 57 to Clear",
+            "Short Field Landing|Flaps => Land: Flaps – 30°",
+            "Short Field Landing|Approach => Final – 61 KIAS, Idle"
+          ]
+        },
+        "POWER SETTINGS": {
+          "from": "Normal Takeoff",
+          "color": "blue",
+          "lines": [
+            "Throttle => Takeoff: Full Open",
+            "Climb|Throttle => Climb: Full Open",
+            "Cruise|Power => Cruise: 2200-2700 RPM",
+            "Go Around|Throttle => Go-Around: Full Open",
+            "!Static RPM 2280-2400"
+          ]
+        },
+        "ENGINE FAILURE: TAKEOFF ROLL": {
+          "from": "Engine Failure During Takeoff Roll",
+          "color": "red",
+          "lines": ["*Throttle", "*Brakes", "Flaps", "Mixture", "Ignition", "Master Switch"]
+        },
+        "ENGINE FAILURE: AFTER TAKEOFF": {
+          "from": "Engine Failure After Takeoff",
+          "color": "red",
+          "lines": ["*Airspeed", "*Mixture", "*Fuel Selector", "*Ignition", "*Flaps", "*Master Switch"]
+        },
+        "ENGINE FAILURE: RESTART": {
+          "from": "Engine Failure In Flight - Restart",
+          "color": "red",
+          "lines": [
+            "*Airspeed",
+            "*Carburetor Heat",
+            "*Fuel Selector",
+            "*Mixture",
+            "*Ignition => Ignition – Both (Or Start)",
+            "*Primer"
+          ]
+        },
+        "FORCED LANDING": {
+          "from": "Forced Landing Without Power",
+          "color": "red",
+          "lines": [
+            "Airspeed",
+            "*Mixture",
+            "*Fuel Selector",
+            "*Flaps",
+            "*Ignition, Master",
+            "*Doors",
+            "*Touchdown",
+            "*Brakes"
+          ]
+        },
+        "PRECAUTIONARY LANDING": {
+          "from": "Precautionary Landing With Power",
+          "color": "red",
+          "lines": [
+            "Flaps~1",
+            "Airspeed",
+            "Selected Field",
+            "Radios, Electrical",
+            "Flaps~2",
+            "Master Switch",
+            "Doors",
+            "Touchdown",
+            "Ignition",
+            "Brakes"
+          ]
+        },
+        "ENGINE FIRE: START": {
+          "from": "Engine Fire During Start",
+          "color": "red",
+          "lines": [
+            "*Cranking~1",
+            "*If It Starts",
+            "*If Not Started",
+            "*Mixture",
+            "*Cranking~2",
+            "*Fire Extinguisher",
+            "*Master, Ignition, Fuel",
+            "*Airplane"
+          ]
+        },
+        "ENGINE FIRE: FLIGHT": {
+          "from": "Engine Fire In Flight",
+          "color": "red",
+          "lines": ["*Mixture", "*Fuel Selector", "*Master Switch", "*Cabin Heat, Air", "*Airspeed", "*Forced Landing"]
+        },
+        "ELECTRICAL FIRE": {
+          "from": "Electrical Fire In Flight",
+          "color": "red",
+          "lines": ["*Master Switch", "*All Other Switches", "*Vents, Cabin Air, Heat", "*Fire Extinguisher"]
+        },
+        "CARB ICE": {
+          "from": "Carburetor Icing",
+          "color": "orange",
+          "lines": ["Carburetor Heat", "Throttle", "Mixture", "When Smooth"]
+        },
+        "FLOODED START": {
+          "from": "Flooded Engine Clearing",
+          "color": "orange",
+          "lines": ["Mixture~1", "Throttle~1", "Starter", "Mixture~2", "Throttle~2", "Restart"]
+        },
+        "HIGH VOLTAGE LIGHT": {
+          "from": "Excessive Rate of Charge",
+          "color": "orange",
+          "lines": ["Master Switch~1", "Master Switch~2", "HIGH VOLTAGE Light", "If Light On Again"]
+        },
+        "SPIN": {
+          "from": "Spin Recovery",
+          "color": "orange",
+          "lines": ["*Throttle", "*Ailerons", "*Rudder~1", "*Control Wheel", "*Rudder~2", "*Dive"]
+        },
+        "N733BE DATA": {
+          "color": "blue",
+          "lines": [
+            "!Fuel: 40 gal usable (43 total), BOTH for takeoff and landing",
+            "!Oil: add 1 qt at 5 (min 4), 2 qt in baggage",
+            "!Max gross 2,400 lb. Baggage 120 lb fwd, 50 aft, 120 total",
+            "!Limits: 2700 RPM, oil 25-100 psi, oil temp 245°F"
+          ]
+        }
+      }
+    }
+  }
+}
