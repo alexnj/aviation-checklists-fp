@@ -113,6 +113,8 @@
         "Pre Takeoff|Trim (Elevator, Rudder) => Trim – Takeoff",
         "Pre Takeoff|Flaps => Flaps – 10° (20° Short)",
         "Pre Takeoff|Fuel Selector => Fuel – Both",
+        "Pre Takeoff|Cowl Flaps => Cowl Flaps – Open",
+        "Pre Takeoff|Carb Heat => Carb Heat – Cold",
         "Pre Takeoff|Mixture => Mixture – Best Power",
         "Pre Takeoff|Propeller => Prop – High RPM (Full In)",
         "Pre Takeoff|Doors, Windows => Doors · Windows – Latched",
