@@ -8,7 +8,7 @@
   "groups": [
     {
       "title": "Normal Procedures",
-      "category": "normal",
+      "category": "normal", 
       "checklists": [
         {
           "title": "How To Use",
