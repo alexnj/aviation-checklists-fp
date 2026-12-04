@@ -695,7 +695,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "CRITICAL ITEMS FIRST: trim, flaps, fuel, mixture and carb heat come first because a miss there hurts most on the takeoff roll. Then doors, instruments, lights and the briefing.",
+              "prompt": "CRITICAL ITEMS FIRST: trim, flaps, fuel, mixture and carb heat come first because a miss there hurts most on the takeoff roll. Then doors, instruments, briefings; lights last.",
               "type": "ITEM_NOTE"
             },
             {
@@ -734,8 +734,8 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Lights, Transponder",
-              "expectation": "ON, XPDR ALT",
+              "prompt": "Transponder",
+              "expectation": "ALT",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -753,14 +753,36 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
+              "prompt": "Brakes",
+              "expectation": "RELEASE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
               "prompt": "Departure Briefing",
               "expectation": "BRIEFED ALOUD",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Brakes",
-              "expectation": "RELEASE",
+              "prompt": "Departure: the runway and its heading, initial heading and altitude, first frequency, and any terrain or traffic.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Emergency Briefing",
+              "expectation": "BRIEFED ALOUD",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Emergency: abort point. Failure on the roll: IDLE, brakes. After liftoff: 65 KIAS (60 flaps down), land ahead.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Lights",
+              "expectation": "ON",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Club practice: strobes on when crossing the hold short line, not before.",
+              "type": "ITEM_NOTE"
             },
             {
               "prompt": "PRE TAKEOFF COMPLETE",

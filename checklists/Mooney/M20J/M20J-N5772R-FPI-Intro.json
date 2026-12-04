@@ -1114,7 +1114,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "CRITICAL ITEMS FIRST: trim, flaps, fuel and boost pump, prop, then doors and the red emergency gear handle. Then autopilot, pitot heat and lights, and the briefings last, at the hold short line.",
+              "prompt": "CRITICAL ITEMS FIRST: trim, flaps, fuel and boost pump, prop, then doors and the red emergency gear handle. Then autopilot, pitot heat, briefings; lights last.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1167,11 +1167,6 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Landing Light / Strobe Light",
-              "expectation": "ON",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
               "prompt": "ADS-B (GDL 88)",
               "expectation": "NO DATALINK MSG",
               "type": "ITEM_CHALLENGE_RESPONSE"
@@ -1186,9 +1181,26 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
+              "prompt": "Departure: the runway and its heading, initial heading and altitude, first frequency, and any terrain or traffic.",
+              "type": "ITEM_NOTE"
+            },
+            {
               "prompt": "Emergency Briefing",
               "expectation": "BRIEFED ALOUD",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Emergency: abort point. Failure on the roll: IDLE, brakes. After liftoff: nose down, 91 KIAS, land ahead.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Landing Light / Strobe Light",
+              "expectation": "ON",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Club practice: strobes on when crossing the hold short line, not before.",
+              "type": "ITEM_NOTE"
             },
             {
               "prompt": "Lineup",

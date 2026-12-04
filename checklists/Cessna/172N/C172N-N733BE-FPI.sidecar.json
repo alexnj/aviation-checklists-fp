@@ -189,11 +189,13 @@
             "Carburetor Heat => Carburetor Heat – Cold",
             "Doors, Windows => Doors, Windows – Locked",
             "Flight Instruments => Flight Instruments – Set",
-            "Lights, Transponder => Lights, XPDR – As Req'd",
+            "Transponder => Transponder – Alt",
             "ADS-B (GDL 88) => ADS-B – No Datalink Msg",
             "Throttle Friction => Throttle Friction – Adjust",
-            "Departure Briefing => Departure Briefing – Done",
-            "Brakes => Brakes – Release"
+            "Brakes => Brakes – Release",
+            "Departure Briefing => Departure Briefing – Aloud",
+            "Emergency Briefing => Emergency Briefing – Aloud",
+            "Lights => Lights – On"
           ]
         },
         "TAKEOFF": {

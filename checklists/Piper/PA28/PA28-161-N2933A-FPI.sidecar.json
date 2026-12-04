@@ -196,9 +196,10 @@
             "Belts (Empty Seats Too) => Belts – Fastened (All Seats)",
             "Controls => Controls – Free, Correct",
             "Doors => Doors – Latched",
-            "Departure Briefing => Departure Briefing – Done",
-            "Lights => Lights – On",
-            "Transponder => Transponder – Alt"
+            "Transponder => Transponder – Alt",
+            "Departure Briefing => Departure Briefing – Aloud",
+            "Emergency Briefing => Emergency Briefing – Aloud",
+            "Lights => Lights – On"
           ]
         },
         "TAKEOFF": {

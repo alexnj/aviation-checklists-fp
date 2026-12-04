@@ -201,7 +201,6 @@
             "Mixture => Mixt. – Rich (Best Pwr - Mtn)",
             "Propeller => Prop – High RPM (Full In)",
             "Autopilot => Autopilot – Off",
-            "Lights => Lights – On",
             "Transponder => Transponder – ALT",
             "ADS-B (GDL 88) => ADS-B – No Datalink Msg",
             "CDI Source => CDI Source – Set (HSI)",
@@ -209,7 +208,9 @@
             "GA Button => GA – Press (TO)",
             "FD Lateral Mode => FD – HDG or NAV",
             "Parking Brake => Parking Brake – Release",
-            "Abort Plan => Abort Plan – Ready"
+            "Departure Briefing => Departure Briefing – Aloud",
+            "Emergency Briefing => Emergency Briefing – Aloud",
+            "Lights => Lights – On"
           ]
         },
         "TAKEOFF": {
@@ -342,8 +343,7 @@
             "Flaps => Flaps – Retract",
             "Mixture => Mixture – Idle Cutoff",
             "Ignition => Ignition – Off",
-            "Master Switch => Master Switch – Off",
-            "Tower / CTAF => Tower / CTAF – Advise"
+            "Master Switch => Master Switch – Off"
           ]
         },
         "ENGINE FAILURE: AFTER TAKEOFF": {

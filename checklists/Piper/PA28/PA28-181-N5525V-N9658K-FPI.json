@@ -747,12 +747,6 @@
               "expectation": "OFF",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {"prompt": "Departure Briefing", "expectation": "BRIEFED ALOUD", "type": "ITEM_CHALLENGE_RESPONSE"},
-            {
-              "prompt": "Lights",
-              "expectation": "ON",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
             {
               "prompt": "Transponder",
               "expectation": "ALT",
@@ -761,6 +755,17 @@
             {
               "prompt": "ADS-B (GDL 88)",
               "expectation": "NO DATALINK MSG",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {"prompt": "Departure Briefing", "expectation": "BRIEFED ALOUD", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {
+              "prompt": "Emergency Briefing",
+              "expectation": "BRIEFED ALOUD",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Lights",
+              "expectation": "ON",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {"prompt": "PRE TAKEOFF COMPLETE", "type": "ITEM_TITLE"}

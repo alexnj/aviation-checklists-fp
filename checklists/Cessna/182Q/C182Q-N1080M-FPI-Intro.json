@@ -1024,11 +1024,6 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Lights",
-              "expectation": "ON",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
               "prompt": "Transponder",
               "expectation": "ALT",
               "type": "ITEM_CHALLENGE_RESPONSE"
@@ -1075,9 +1070,18 @@
               "type": "ITEM_NOTE"
             },
             {
+              "prompt": "Parking Brake",
+              "expectation": "RELEASE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
               "prompt": "Departure Briefing",
               "expectation": "BRIEFED ALOUD",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Departure: the runway and its heading, initial heading and altitude, first frequency, and any terrain or traffic.",
+              "type": "ITEM_NOTE"
             },
             {
               "prompt": "Emergency Briefing",
@@ -1085,14 +1089,17 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Parking Brake",
-              "expectation": "RELEASE",
+              "prompt": "Emergency: abort point. Failure on the roll: IDLE, brakes. After liftoff: 70 KIAS (65 flaps down), land ahead.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Lights",
+              "expectation": "ON",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Abort Plan",
-              "expectation": "READY",
-              "type": "ITEM_CHALLENGE_RESPONSE"
+              "prompt": "Club practice: strobes on when crossing the hold short line, not before.",
+              "type": "ITEM_NOTE"
             },
             {
               "prompt": "PRE TAKEOFF COMPLETE",
@@ -2417,11 +2424,6 @@
             {
               "prompt": "Master Switch",
               "expectation": "OFF",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Tower / CTAF",
-              "expectation": "ADVISE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             }
           ]

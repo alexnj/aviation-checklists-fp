@@ -950,9 +950,27 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
+              "prompt": "Transponder",
+              "expectation": "ALT",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
               "prompt": "Departure Briefing",
               "expectation": "BRIEFED ALOUD",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Departure: the runway and its heading, initial heading and altitude, first frequency, and any terrain or traffic.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Emergency Briefing",
+              "expectation": "BRIEFED ALOUD",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Emergency: abort point. Failure on the roll: IDLE, brakes. After liftoff: 73 KIAS, land ahead, shallow turns.",
+              "type": "ITEM_NOTE"
             },
             {
               "prompt": "Lights",
@@ -962,11 +980,6 @@
             {
               "prompt": "Club practice: strobes on when crossing the hold short line, not before.",
               "type": "ITEM_NOTE"
-            },
-            {
-              "prompt": "Transponder",
-              "expectation": "ALT",
-              "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
               "prompt": "Lineup: confirm the runway. The heading matches and the signs and markings agree.",

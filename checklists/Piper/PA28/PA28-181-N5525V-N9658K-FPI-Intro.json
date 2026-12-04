@@ -921,6 +921,10 @@
               "type": "ITEM_NOTE"
             },
             {
+              "prompt": "25V's old takeoff placard ends with AIR CONDITIONER OFF. 25V has no air conditioning.",
+              "type": "ITEM_NOTE"
+            },
+            {
               "prompt": "Trim",
               "expectation": "TAKEOFF",
               "type": "ITEM_CHALLENGE_RESPONSE"
@@ -1004,20 +1008,6 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Departure Briefing",
-              "expectation": "BRIEFED ALOUD",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Lights",
-              "expectation": "ON",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Club practice: strobes on when crossing the hold short line, not before. Placard: off near other aircraft.",
-              "type": "ITEM_NOTE"
-            },
-            {
               "prompt": "Transponder",
               "expectation": "ALT",
               "type": "ITEM_CHALLENGE_RESPONSE"
@@ -1029,6 +1019,33 @@
             },
             {
               "prompt": "The GDL 88 reports through the GTN. An internal failure, antenna fault or missing input (GPS, pressure altitude or transponder squawk) makes MSG flash on the GTN touchscreen; touch it to read the DATALINK message. Messages can be normal at power-up until GPS position is acquired, so check here (GDL 88 AFMS 4.1, 4.2).",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Departure Briefing",
+              "expectation": "BRIEFED ALOUD",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Departure: the runway and its heading, initial heading and altitude, first frequency, and any terrain or traffic.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Emergency Briefing",
+              "expectation": "BRIEFED ALOUD",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Emergency: abort point. Failure on the roll: IDLE, brakes. After liftoff: 76 KIAS (87 MPH), land ahead, shallow turns.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Lights",
+              "expectation": "ON",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Club practice: strobes on when crossing the hold short line, not before. Placard: off near other aircraft.",
               "type": "ITEM_NOTE"
             },
             {

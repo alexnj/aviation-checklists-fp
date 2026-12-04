@@ -220,10 +220,10 @@
             "Emerg Gear Handle => Emerg Gear Handle – Down",
             "Autopilot => Autopilot – Off",
             "Pitot Heat => Pitot Heat – As Reqd",
-            "Landing Light / Strobe Light => Landing Light, Strobe – On",
             "ADS-B (GDL 88) => ADS-B – No Datalink Msg",
-            "Departure Briefing => Departure Briefing – Review",
-            "Emergency Briefing => Emergency Briefing – Review"
+            "Departure Briefing => Departure Briefing – Aloud",
+            "Emergency Briefing => Emergency Briefing – Aloud",
+            "Landing Light / Strobe Light => Landing Light, Strobe – On"
           ]
         },
         "TAKEOFF": {

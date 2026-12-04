@@ -188,11 +188,10 @@
             "Doors, Windows => Doors · Windows – Latched",
             "Autopilot => Autopilot – Off",
             "Pitot Heat => Pitot Heat – As Req",
-            "Landing Light, Strobes => Landing Light · Strobes – On",
             "Transponder => XPDR – Set",
-            "Departure Briefing => Departure Brief",
-            "Emergency Briefing => Emergency Brief",
-            "Abort Plan => Abort Plan – READY!"
+            "Departure Briefing => Departure Briefing – Aloud",
+            "Emergency Briefing => Emergency Briefing – Aloud",
+            "Landing Light, Strobes => Landing Light · Strobes – On"
           ]
         },
         "TAKEOFF": {
