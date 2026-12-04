@@ -1,0 +1,536 @@
+{
+  "4col": {
+    "blocks": {
+      "V Speeds": {
+        "style": "table"
+      }
+    }
+  },
+  "cards": {
+    "N1080M": {
+      "front": {
+        "title": "Flying Particles  Cessna 182Q  N1080M",
+        "subtitle": "Memory aid for proficient pilots. Not a substitute for the POH, AFMS or the full checklist. KIAS. Club: CHT <380°F, redline 400°F.",
+        "columns": [
+          [
+            "COCKPIT",
+            "LEFT WING",
+            "TAIL",
+            "RIGHT WING",
+            "NOSE",
+            "START"
+          ],
+          [
+            "BEFORE TAXI",
+            "RUN-UP"
+          ],
+          [
+            "PRE-TAKEOFF",
+            "TAKEOFF",
+            "SHORT / SOFT TAKEOFF",
+            "CLIMB"
+          ],
+          [
+            "CRUISE",
+            "DESCENT",
+            "BEFORE LANDING",
+            "LANDING",
+            "SHORT FIELD LANDING",
+            "AFTER LANDING",
+            "SECURING"
+          ]
+        ],
+        "speeds": "V Speeds (KIAS) MGW 2,950 lb",
+        "bandHeight": 72
+      },
+      "back": {
+        "title": "Flying Particles  N1080M  EMERGENCY AND ABNORMAL",
+        "subtitle": "FLY THE PLANE first. Boxed items are memory items (*** in the checklist). Then confirm with the full checklist.",
+        "columns": [
+          [
+            "ENGINE FAILURE: TAKEOFF ROLL",
+            "ENGINE FAILURE: AFTER TAKEOFF",
+            "ENGINE FAILURE: RESTART",
+            "FORCED LANDING"
+          ],
+          [
+            "ENGINE FIRE IN FLIGHT",
+            "ENGINE FIRE: START",
+            "ELECTRICAL FIRE",
+            "AP MALFUNCTION / TRIM RUNAWAY",
+            "SPIN"
+          ],
+          [
+            "GO AROUND",
+            "CARB ICE",
+            "HIGH VOLTAGE LIGHT",
+            "AMMETER DISCHARGE",
+            "STATIC BLOCKED"
+          ]
+        ],
+        "data": "N1080M DATA"
+      },
+      "sections": {
+        "COCKPIT": {
+          "from": "Preflight Inspection",
+          "color": "blue",
+          "lines": [
+            "Control Lock => Control Lock – Remove",
+            "Fuel Quantity~1 => Fuel Qty – Check, Cap",
+            "AP, Trim Breakers => AP, Trim Breakers – Identify",
+            "ELT => ELT – Armed",
+            "Alternate Static => Alt Static – Off (In)",
+            "FPI Tach Logbook => FPI Tach Log – Check vs EIS",
+            "Baggage Door => Baggage Door – Secure"
+          ]
+        },
+        "LEFT WING": {
+          "from": "Preflight Inspection",
+          "color": "blue",
+          "lines": [
+            "Main Wheel, Brake, Tire~1 => Wheel · Brake · Tire",
+            "Fuel Sump Drain~1 => Fuel Sump – Sample",
+            "Leading Edge, Wing Tip~1 => Leading Edge · Tip"
+          ]
+        },
+        "TAIL": {
+          "from": "Preflight Inspection",
+          "color": "blue",
+          "lines": [
+            "Rudder Gust Lock => Rudder Gust Lock – Remove",
+            "Elevator, Rudder, Trim => Elevator · Rudder · Trim"
+          ]
+        },
+        "RIGHT WING": {
+          "from": "Preflight Inspection",
+          "color": "blue",
+          "lines": [
+            "Leading Edge, Wing Tip~1 => Leading Edge · Tip",
+            "Fuel Sump Drain~1 => Fuel Sump – Sample",
+            "Main Wheel, Brake, Tire~1 => Wheel · Brake · Tire"
+          ]
+        },
+        "NOSE": {
+          "from": "Preflight Inspection",
+          "color": "blue",
+          "lines": [
+            "Propeller, Spinner => Prop · Spinner – Check",
+            "Cowling, Cooling Inlets => Cowl · Inlets – Clear",
+            "Nose Wheel, Strut, Tire => Nose Wheel · Strut · Tire",
+            "Oil Level => Oil – 9 Min, 12 Full",
+            "Fuel Strainer => Strainer – Drain 4 Sec"
+          ]
+        },
+        "START": {
+          "from": "Start",
+          "color": "green",
+          "lines": [
+            "Before Start|Seats, Belts, Harness => Seats · Belts – Adjust",
+            "Before Start|Avionics Master => Avionics Master – Off",
+            "Before Start|Radios, Autopilot, Elect. => Radios, AP, Elect. – Off",
+            "Before Start|Brakes => Brakes – Test, Set",
+            "Before Start|Cowl Flaps => Cowl Flaps – Open",
+            "Mixture => Mixture – Rich",
+            "Propeller => Prop – High RPM (In)",
+            "Carb Heat => Carb Heat – Cold (In)",
+            "Throttle~1 => Throttle – Open 1/2 In",
+            "Primer~1 => Primer – Cold: As Req'd",
+            "Primer~2 => Primer – Warm: None",
+            "Master Switch => Master Switch – On",
+            "EIS Fuel => EIS Fuel – Set to Preflight",
+            "Beacon => Beacon – On",
+            "Propeller Area => Propeller Area – Clear",
+            "Ignition => Ignition – Start",
+            "Throttle~2 => Throttle – 1000 RPM",
+            "Oil Pressure => Oil Press. – Green in 30s"
+          ]
+        },
+        "BEFORE TAXI": {
+          "from": "Before Taxi",
+          "color": "green",
+          "lines": [
+            "Mixture => Mixture – Lean for Taxi",
+            "Avionics Master => Avionics Master – On",
+            "Autopilot PFT => Autopilot PFT – Complete",
+            "GI 275 ADI, HSI~1 => ADI, HSI – No Flags",
+            "GI 275 Battery Icon => GI 275 Battery – No Icon",
+            "Display Backup Switch => Display Backup – Auto",
+            "ADS-B => ADS-B – No Fail",
+            "Altimeter (Analog) => Altimeter (Analog) – Set",
+            "Altimeter (GI 275) => Altimeter (GI 275) – Set",
+            "ATIS, Radios, NAV 2 => ATIS, Radios, NAV 2 – Set",
+            "Transponder => Transponder – ALT, VFR",
+            "Brakes => Brakes – Release, Test",
+            "!Stay Off Brakes (Placard)",
+            "Turn Coordinator => Turn Coord., ADI – Check"
+          ]
+        },
+        "RUN-UP": {
+          "from": "Runup",
+          "color": "green",
+          "lines": [
+            "Brakes => Brakes – Hold, Set",
+            "Cabin Doors, Windows => Doors, Windows – Locked",
+            "Flight Controls => Controls – Free, Correct",
+            "Fuel Selector => Fuel Selector – Both",
+            "Mixture => Mixture – Rich",
+            "Elevator, Rudder Trim => Trim – Takeoff",
+            "Cowl Flaps => Cowl Flaps – Open",
+            "Throttle~1 => Throttle – 1700 RPM",
+            "EIS~1 => EIS – CHT/EGT, Normalize",
+            "Magnetos => Mags – 150 Max, 50 Diff",
+            "Propeller => Prop – Cycle, Full In",
+            "Carb Heat => Carb Heat – Check, Cold",
+            "Engine Monitor => EIS – Check, Green",
+            "Ammeter, Volts => Ammeter, Volts – Check",
+            "Throttle~2 => Throttle – Idle, 1000 RPM",
+            "EIS~2 => EIS – Monitor, Main Page",
+            "Autopilot => Autopilot – Off",
+            "Throttle Friction => Throttle Friction – Adjust"
+          ]
+        },
+        "PRE-TAKEOFF": {
+          "from": "Pre Takeoff",
+          "color": "orange",
+          "lines": [
+            "Trim (Elevator, Rudder) => Trim – Takeoff",
+            "Flaps => Flaps – 10° (20° Short/Soft)",
+            "Fuel Selector => Fuel Selector – Both",
+            "Cowl Flaps => Cowl Flaps – Open",
+            "Carb Heat => Carb Heat – Cold",
+            "Mixture => Mixt. – Rich (Best Pwr - Mtn)",
+            "Propeller => Prop – High RPM (Full In)",
+            "Autopilot => Autopilot – Off",
+            "Lights => Lights – On",
+            "Transponder => Transponder – ALT",
+            "CDI Source => CDI Source – Set (HSI)",
+            "Altitude Preselect => Alt Preselect – Set",
+            "GA Button => GA – Press (TO)",
+            "FD Lateral Mode => FD – HDG or NAV",
+            "Parking Brake => Parking Brake – Release",
+            "Abort Plan => Abort Plan – Ready"
+          ]
+        },
+        "TAKEOFF": {
+          "from": "Normal Takeoff",
+          "color": "orange",
+          "lines": [
+            "Flaps~1 => Flaps – 10° (Club)",
+            "Power~1 => Power – Full, 2400 RPM",
+            "Engine Instruments => Engine – Check, Green",
+            "EGT => EGT – Low 1400s °F",
+            "Rotate (Lift Nose Wheel) => Rotate – 50 KIAS",
+            "Climb => Climb – 70 (F20), 80 (Up)",
+            "Flaps~2 => Flaps – Up Above 70 KIAS",
+            "Power~2 => Power – 23 In, 2400 RPM",
+            "Cowl Flaps => Cowl Flaps – Open"
+          ]
+        },
+        "SHORT / SOFT TAKEOFF": {
+          "from": "Short / Soft Field Takeoff",
+          "color": "yellow",
+          "lines": [
+            "Flaps~1 => Flaps – 20°",
+            "Power => Brakes, Full, 2400 RPM",
+            "Elevator => Slightly Tail Low",
+            "Climb (Obstacle) => Obstacle – 57 KIAS",
+            "Flaps~2 => Flaps – Up Slowly >70",
+            "Climb => Then – 78 KIAS"
+          ]
+        },
+        "CLIMB": {
+          "from": "Climb",
+          "color": "orange",
+          "lines": [
+            "Airspeed => Airspeed – 85 to 95 KIAS",
+            "Power => Power – 23 In, 2400 RPM",
+            "Mixture => Mixture – Rich, Lean >5000",
+            "Cowl Flaps => Cowl Flaps – Open",
+            "Engine Instruments => Engine – CHT <380°F",
+            "CHT Rising => CHT Up – Less Pwr, Faster",
+            "!Runs hot: cowl open, rich mix"
+          ]
+        },
+        "CRUISE": {
+          "from": "Cruise",
+          "color": "purple",
+          "lines": [
+            "Power => Power – 15-23 In, 2100-2400",
+            "Elevator, Rudder Trim => Elevator, Rudder Trim – Set",
+            "Cowl Flaps => Cowl Flaps – Open for CHT",
+            "Mixture => Mixture – Lean",
+            "Engine Instruments => Engine – CHT <380°F",
+            "Fuel Balance => Fuel Balance – Check"
+          ]
+        },
+        "DESCENT": {
+          "from": "Descent",
+          "color": "purple",
+          "lines": [
+            "Power => Power – As Desired, In Steps",
+            "Carb Heat => Carb Heat – As Required",
+            "Mixture => Mixture – Enrichen as Reqd",
+            "Cowl Flaps => Cowl Flaps – Closed",
+            "Flaps => Flaps – 10° <140, Full <95",
+            "Landing Light => Landing Light – On"
+          ]
+        },
+        "BEFORE LANDING": {
+          "from": "Before Landing",
+          "color": "red",
+          "lines": [
+            "Cowl Flaps => Cowl Flaps – Closed",
+            "Carb Heat => Carb Heat – On Before Idle",
+            "Fuel Selector => Fuel Selector – Both",
+            "Mixture => Mixt. – Rich (Best Pwr - Mtn)",
+            "Propeller => Prop – High RPM (In)",
+            "Seats, Belts, Harness => Belts, Harness – Secure",
+            "Landing Light => Landing Light – On",
+            "Autopilot => Autopilot – Off"
+          ]
+        },
+        "LANDING": {
+          "from": "Normal Landing",
+          "color": "red",
+          "lines": [
+            "Airspeed~1 => Approach – 70-80 (Flaps Up)",
+            "Flaps => Flaps – As Desired <95",
+            "Airspeed~2 => Final – 60-70 (Flaps Down)",
+            "Trim => Trim – Adjust, Nose-up"
+          ]
+        },
+        "SHORT FIELD LANDING": {
+          "from": "Short Field Landing",
+          "color": "yellow",
+          "lines": [
+            "Airspeed~2 => Final – 60 KIAS, Full Flaps"
+          ]
+        },
+        "AFTER LANDING": {
+          "from": "After Landing",
+          "color": "green",
+          "lines": [
+            "Flaps => Flaps – Up",
+            "Carb Heat => Carb Heat – Cold",
+            "Cowl Flaps => Cowl Flaps – Open",
+            "Mixture => Mixture – Lean for Taxi",
+            "Strobes, Landing Light => Strobes, Ldg Light – Off",
+            "Transponder => Transponder – VFR"
+          ]
+        },
+        "SECURING": {
+          "from": "Securing Airplane",
+          "color": "green",
+          "lines": [
+            "Avionics Master => Avionics Master – Off",
+            "Mixture => Mixture – Idle Cutoff",
+            "Ignition => Ignition – Off, Key Out",
+            "FPI: Keys => FPI: Keys – On Dash",
+            "FPI: Tach => FPI: Tach – Record (EIS)",
+            "Master Switch => Master – Off",
+            "ELT => ELT – Verify Silent",
+            "Control Lock => Control Lock – Install"
+          ]
+        },
+        "ENGINE FAILURE: TAKEOFF ROLL": {
+          "from": "Engine Failure During Takeoff Roll",
+          "color": "red",
+          "lines": [
+            "*Throttle => Throttle – Idle",
+            "*Brakes => Brakes – Apply",
+            "Flaps => Flaps – Retract",
+            "Mixture => Mixture – Idle Cutoff",
+            "Ignition => Ignition – Off",
+            "Master Switch => Master Switch – Off",
+            "Tower / CTAF => Tower / CTAF – Advise"
+          ]
+        },
+        "ENGINE FAILURE: AFTER TAKEOFF": {
+          "from": "Engine Failure After Takeoff",
+          "color": "red",
+          "lines": [
+            "*Airspeed => Airspeed – 70 Up, 65 Down",
+            "*Mixture => Mixture – Idle Cutoff",
+            "*Fuel Selector => Fuel Selector – Off",
+            "*Ignition => Ignition – Off",
+            "*Flaps => Flaps – As Reqd (40° Advised)",
+            "*Master Switch => Master Switch – Off",
+            "*Doors => Doors – Unlatch"
+          ]
+        },
+        "ENGINE FAILURE: RESTART": {
+          "from": "Engine Failure In Flight - Restart",
+          "color": "red",
+          "lines": [
+            "*Airspeed => Airspeed – 70 KIAS",
+            "*Carb Heat => Carb Heat – On",
+            "*Fuel Selector => Fuel Selector – Both",
+            "*Mixture => Mixture – Rich",
+            "*Ignition => Ignition – Both, Start If Stopped",
+            "*Primer => Primer – In, Locked"
+          ]
+        },
+        "FORCED LANDING": {
+          "from": "Forced Landing Without Power",
+          "color": "red",
+          "lines": [
+            "Airspeed => Airspeed – 70 Up, 65 Down",
+            "*Transponder => Transponder – 7700",
+            "*Mayday => Mayday – 121.5 or Atc",
+            "*Touchdown => Touchdown – Slightly Tail Low",
+            "*Brakes => Brakes – Apply Heavily"
+          ]
+        },
+        "ENGINE FIRE IN FLIGHT": {
+          "from": "Engine Fire In Flight",
+          "color": "red",
+          "lines": [
+            "*Mixture => Mixture – Idle Cutoff",
+            "*Fuel Selector => Fuel Selector – Off",
+            "*Master Switch => Master Switch – Off",
+            "*Cabin Heat, Air => Cabin Heat, Air – Off (Overhead Ok)",
+            "*Airspeed => Airspeed – 100 KIAS",
+            "*Airspeed (fire not out) => Airspeed (fire not out) – Increase",
+            "*Forced Landing => Forced Landing – Execute"
+          ]
+        },
+        "ENGINE FIRE: START": {
+          "from": "Engine Fire During Start",
+          "color": "red",
+          "lines": [
+            "*Cranking~1 => Cranking – Continue",
+            "*If It Starts => If It Starts – Run 1700 RPM, Few Min",
+            "*Then => Then – Shut Down, Inspect",
+            "*If Not Started: Throttle => If Not Started: Throttle – Full Open",
+            "*Mixture => Mixture – Idle Cutoff",
+            "*Cranking~2 => Cranking – Continue",
+            "*Master, Ignition, Fuel => Master, Ignition, Fuel – Off",
+            "*Flames => Flames – Extinguisher, Blanket"
+          ]
+        },
+        "ELECTRICAL FIRE": {
+          "from": "Electrical Fire In Flight",
+          "color": "red",
+          "lines": [
+            "*Master Switch => Master Switch – Off",
+            "*All Other Switches => All Other Switches – Off (Not Ignition)",
+            "*Vents, Cabin Air, Heat => Vents, Cabin Air, Heat – Closed",
+            "*Fire Extinguisher => Fire Extinguisher – Activate"
+          ]
+        },
+        "AP MALFUNCTION / TRIM RUNAWAY": {
+          "from": "Autopilot Malfunction / Trim Runaway",
+          "color": "red",
+          "lines": [
+            "*Control Wheel => Control Wheel – Grip Firmly",
+            "*AP DISC/TRIM INT~1 => AP DISC/TRIM INT – Press and Hold",
+            "Aircraft Attitude => Aircraft Attitude – Maintain, Regain",
+            "Elevator Trim => Elevator Trim – Re-trim By Wheel",
+            "AUTOPILOT Breaker => AUTOPILOT Breaker – Pull",
+            "AP DISC/TRIM INT~2 => AP DISC/TRIM INT – Release"
+          ]
+        },
+        "SPIN": {
+          "from": "Spin Recovery",
+          "color": "orange",
+          "lines": [
+            "*Throttle => Throttle – Idle",
+            "*Ailerons => Ailerons – Neutral",
+            "*Rudder~1 => Rudder – Full Opposite Rotation",
+            "*Control Wheel => Control Wheel – Briskly Forward",
+            "*Rudder~2 => Rudder – Neutral When Stopped",
+            "*Dive => Dive – Smooth Recovery"
+          ]
+        },
+        "GO AROUND": {
+          "from": "Go Around",
+          "color": "red",
+          "lines": [
+            "Power => Power – Full, 2400 RPM",
+            "Pitch => Pitch – Push, Hold Attitude",
+            "Carb Heat => Carb Heat – Cold",
+            "Flaps~1 => Flaps – Retract to 20°",
+            "Climb => Climb – 55 KIAS",
+            "Trim => Trim – Adjust",
+            "Flaps~2 => Flaps – Up Slowly Above 70",
+            "Cowl Flaps => Cowl Flaps – Open",
+            "GO Button => GO Button – As Required"
+          ]
+        },
+        "CARB ICE": {
+          "from": "Carburetor Icing",
+          "color": "orange",
+          "lines": [
+            "Throttle~1 => Throttle – Full",
+            "Carb Heat~1 => Carb Heat – Full on",
+            "Engine => Engine – Smooth",
+            "Carb Heat~2 => Carb Heat – Off",
+            "Throttle~2 => Throttle – Readjust"
+          ]
+        },
+        "HIGH VOLTAGE LIGHT": {
+          "from": "Excessive Charge (High Voltage)",
+          "color": "orange",
+          "lines": [
+            "Avionics Power Switch~1 => Avionics Power – Off",
+            "Master Switch (BAT, ALT) => Master (BAT, ALT) – Off, On",
+            "HIGH VOLTAGE Light => HIGH VOLTAGE Light – Check Off",
+            "Avionics Power Switch~2 => Avionics Power – On",
+            "Light Again => Light Again – Land Soon as Practical",
+            "Electrical Load => Electrical Load – Minimize"
+          ]
+        },
+        "AMMETER DISCHARGE": {
+          "from": "Ammeter Shows Discharge",
+          "color": "orange",
+          "lines": [
+            "Alternator (ALT) => Alternator (ALT) – Off",
+            "Nonessential Equipment => Nonessential Equipment – Off",
+            "Flight => Flight – Terminate ASAP"
+          ]
+        },
+        "STATIC BLOCKED": {
+          "from": "Static Source Blocked",
+          "color": "orange",
+          "lines": [
+            "Alternate Static => Alternate Static – Pull on",
+            "Windows, Vents => Windows, Vents – Closed"
+          ]
+        },
+        "V Speeds (KIAS) MGW 2,950 lb": {
+          "from": "V Speeds (KIAS) MGW 2,950 lb",
+          "lines": [
+            "V Speeds (KIAS) MGW 2,950 lb|VNE 179 (red line) => VNE 179 (red line)",
+            "V Speeds (KIAS) MGW 2,950 lb|VNO 143 (top of green arc) => VNO 143 (top of green)",
+            "V Speeds (KIAS) MGW 2,950 lb|VA 111 (100 at 2,450, 89 at 1,950 lb) => VA 111 (89 at 1,950 lb)",
+            "V Speeds (KIAS) MGW 2,950 lb|VFE 140 (flaps to 10°) => VFE 140 (flaps to 10°)",
+            "V Speeds (KIAS) MGW 2,950 lb|VFE 95 (flaps 10° to 40°) => VFE 95 (flaps past 10°)",
+            "V Speeds (KIAS) MGW 2,950 lb|VS 48 fwd CG, 41 aft (flaps up) => VS 48 (flaps up, fwd CG)",
+            "V Speeds (KIAS) MGW 2,950 lb|VSO 45 fwd CG, 38 aft (flaps 40°) => VSO 45 (flaps 40°, fwd CG)",
+            "V Speeds (KIAS) MGW 2,950 lb|VR 50 (lift nose wheel) => VR 50",
+            "V Speeds (KIAS) MGW 2,950 lb|VX 54 (62 at 10,000 ft) => VX 54 (62 at 10,000)",
+            "V Speeds (KIAS) MGW 2,950 lb|VY 78 (72 at 10,000 ft) => VY 78 (72 at 10,000)",
+            "V Speeds (KIAS) MGW 2,950 lb|Normal climb 85 to 95 => Climb 85 to 95",
+            "V Speeds (KIAS) MGW 2,950 lb|Short field obstacle 57 (flaps 20°) => Obstacle 57 (flaps 20°)",
+            "V Speeds (KIAS) MGW 2,950 lb|VG 70 (flaps up), 65 (flaps down) => VG 70 (65 flaps down)",
+            "V Speeds (KIAS) MGW 2,950 lb|VREF 70 to 80 (flaps up) => VREF 70 to 80 (flaps up)",
+            "V Speeds (KIAS) MGW 2,950 lb|VREF 60 to 70 (flaps down) => VREF 60 to 70 (flaps down)",
+            "V Speeds (KIAS) MGW 2,950 lb|VREF 60 (short field, flaps 40°) => Short field 60 (flaps 40°)",
+            "V Speeds (KIAS) MGW 2,950 lb|Go around 55 (flaps 20°) => Go around 55 (flaps 20°)",
+            "V Speeds (KIAS) MGW 2,950 lb|Crosswind demo 20 takeoff, 15 land => Crosswind 20 T/O, 15 land",
+            "V Speeds (KIAS) MGW 2,950 lb|Autopilot max engage 165 => Autopilot max 165"
+          ]
+        },
+        "N1080M DATA": {
+          "color": "blue",
+          "lines": [
+            "!Fuel: 75 gal usable (80), 37 per side level flight",
+            "!Oil: add 1 qt at 9, 12 full, 2 qt in baggage",
+            "!Limits: 2400 RPM, oil 240°F, 10-100 psi. CHT club 380",
+            "!Tires: nose 49 psi, mains 42 psi"
+          ]
+        }
+      }
+    }
+  }
+}
