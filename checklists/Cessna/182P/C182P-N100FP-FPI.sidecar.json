@@ -1,7 +1,9 @@
 {
   "4col": {
     "blocks": {
-      "V Speeds": { "style": "table" }
+      "V Speeds": {
+        "style": "table"
+      }
     }
   },
   "cards": {
@@ -10,13 +12,33 @@
         "title": "Flying Particles  Cessna 182P  N100FP",
         "subtitle": "Memory aid for proficient pilots. Not a substitute for the Owner's Manual or the full checklist. MPH.",
         "columns": [
-          ["INITIAL", "EXTERIOR"],
-          ["START", "BEFORE TAXI", "RUN-UP"],
-          ["PRE-TAKEOFF", "TAKEOFF", "CLIMB", "CRUISE", "DESCENT"],
-          ["BEFORE LANDING", "GO AROUND", "AFTER LANDING", "SECURING"]
+          [
+            "INITIAL",
+            "EXTERIOR",
+            "START"
+          ],
+          [
+            "BEFORE TAXI",
+            "RUN-UP",
+            "PRE-TAKEOFF"
+          ],
+          [
+            "TAKEOFF",
+            "SHORT / SOFT TAKEOFF",
+            "CLIMB",
+            "CRUISE",
+            "DESCENT",
+            "BEFORE LANDING"
+          ],
+          [
+            "SHORT FIELD LANDING",
+            "GO AROUND",
+            "AFTER LANDING",
+            "SECURING"
+          ]
         ],
         "speeds": "V Speeds (MPH IAS) MGW 2,950 lb",
-        "boxes": ["SHORT / SOFT FIELD", "POWER SETTINGS"]
+        "bandHeight": 57
       },
       "back": {
         "title": "Flying Particles  N100FP  EMERGENCY AND ABNORMAL",
@@ -56,18 +78,18 @@
             "Wx, W&B, Performance => Wx · W&B · Performance",
             "Documents (ARROW) => Papers – ARROW",
             "Tach Hours => Tach – Hold L, Read",
-            "Control Lock",
+            "Control Lock => Control Lock – Remove",
             "Master Switch~1 => Master – On",
-            "AUX INST AIR",
+            "AUX INST AIR => AUX INST AIR – Off",
             "EMERG AVIONICS => EMERG AVIONICS – Off",
-            "Flaps",
+            "Flaps => Flaps – Extend",
             "Lights, Pitot Heat => Lights · Pitot – Test",
-            "Stall Warning",
+            "Stall Warning => Stall Warning – Test",
             "Annunciators => Annunciators – Test",
             "Fuel Quantity~1 => Fuel Gauges – Check",
             "Master Switch~2 => Master – Off",
             "Alternate Static => Alt Static – Check",
-            "FPI Tach Logbook"
+            "FPI Tach Logbook => FPI Tach Logbook – Check"
           ]
         },
         "EXTERIOR": {
@@ -77,7 +99,7 @@
             "Fuel Sump Drain~1 => Sumps – Sample (both)",
             "Fuel Quantity~2 => Fuel Qty · Caps – Secure",
             "Fuel Tank Vent~1 => Tank Vents – Clear",
-            "Pitot Tube",
+            "Pitot Tube => Pitot Tube – Clear",
             "Static Ports (both) => Static Ports – Clear",
             "Aileron, Flap~1 => Ailerons · Flaps",
             "Elevator, Rudder, Trim => Elevator · Rudder · Trim",
@@ -93,26 +115,26 @@
           ]
         },
         "START": {
-          "from": "Cold Start",
+          "from": "Start",
           "color": "green",
           "lines": [
-            "Seats, Belts, Harness => Seats · Belts – Set",
-            "Radio Master",
-            "Radios, Autopilot, Elect. => Radios · A/P · Elect – Off",
-            "Brakes",
-            "Cowl Flaps",
-            "Fuel Selector => Fuel – Both",
-            "Mixture",
+            "Before Start|Seats, Belts, Harness => Seats · Belts – Set",
+            "Before Start|Radio Master => Radio Master – Off",
+            "Before Start|Radios, Autopilot, Elect. => Radios · A/P · Elect – Off",
+            "Before Start|Brakes => Brakes – Test, Hold",
+            "Before Start|Cowl Flaps => Cowl Flaps – Open",
+            "Before Start|Fuel Selector => Fuel – Both",
+            "Mixture => Mixture – Rich",
             "Propeller => Prop – High RPM",
             "Carb Heat => Carb Heat – Cold",
-            "Throttle~1 => Throttle – ¼ In",
+            "Throttle => Throttle – ¼ In",
             "Throttle Pumps => Pumps – 1-2, No Prime",
             "Master Switch => Master – On",
             "Fuel Totalizer (FS-450) => FS-450 – Enter Fuel",
-            "Beacon",
+            "Beacon => Beacon – On",
             "Propeller Area => Prop – Clear",
-            "Ignition",
-            "Throttle~2",
+            "Ignition => Ignition – Start",
+            "Throttle~2 => Throttle – 1000 RPM",
             "Oil Pressure => Oil Pressure – 30 sec"
           ]
         },
@@ -120,10 +142,10 @@
           "from": "Before Taxi",
           "color": "green",
           "lines": [
-            "Mixture",
-            "Radio Master",
+            "Mixture => Mixture – Lean for Taxi",
+            "Radio Master => Radio Master – On",
             "ATIS, Radios => ATIS · Radios – Set",
-            "Altimeter",
+            "Altimeter => Altimeter – Set",
             "Transponder => XPDR – Alt, VFR",
             "Brakes => Brakes – Test",
             "Flight Instruments => Instruments – Check"
@@ -137,9 +159,9 @@
             "Flight Controls => Flight Controls",
             "Elevator, Rudder Trim => Trim – Takeoff",
             "Fuel Selector => Fuel – Both",
-            "Cowl Flaps",
-            "Mixture",
-            "Throttle",
+            "Cowl Flaps => Cowl Flaps – Open",
+            "Mixture => Mixture – Best Power",
+            "Throttle => Throttle – 1700 RPM",
             "Engine Monitor~1 => EDM – Hold LF 5s",
             "Magnetos => Mags – R/L 150 Max, 50 Diff",
             "Propeller => Prop – Cycle",
@@ -155,17 +177,20 @@
           "from": "Pre Takeoff",
           "color": "orange",
           "lines": [
+            "Trim (Elevator, Rudder) => Trim – Takeoff",
+            "Flaps => Flaps – 10° (20° Short)",
+            "Fuel Selector => Fuel – Both",
+            "Cowl Flaps => Cowl Flaps – Open",
+            "Carb Heat => Carb Heat – Cold",
+            "Mixture => Mixture – Best Power",
+            "Propeller => Prop – High RPM (Full In)",
+            "Doors, Windows => Doors · Windows – Latched",
+            "Autopilot => Autopilot – Off",
+            "Pitot Heat => Pitot Heat – As Req",
+            "Landing Light, Strobes => Landing Light · Strobes – On",
+            "Transponder => XPDR – Set",
             "Departure Briefing => Departure Brief",
             "Emergency Briefing => Emergency Brief",
-            "Landing Light, Strobes => Landing Light · Strobes – On",
-            "Pitot Heat => Pitot Heat – As Req",
-            "Transponder => XPDR – Set",
-            "Autopilot",
-            "Trim (Elevator, Rudder) => Trim – Takeoff",
-            "Flaps",
-            "Fuel Selector => Fuel – Both",
-            "Mixture",
-            "Doors, Windows => Doors · Windows – Latched",
             "Abort Plan => Abort Plan – READY!"
           ]
         },
@@ -180,6 +205,18 @@
             "Flaps~2 => Flaps – Up (>80)"
           ]
         },
+        "SHORT / SOFT TAKEOFF": {
+          "from": "Short / Soft Field Takeoff",
+          "color": "yellow",
+          "lines": [
+            "Flaps~1 => Flaps – 20°",
+            "Brakes~1 => Brakes – Hold (Short)",
+            "Power => Full · 2600 RPM",
+            "Elevator => Slightly Tail Low",
+            "Climb~1 => Climb – 60 to Clear",
+            "Flaps~2 => Flaps – Up Slowly (>80)"
+          ]
+        },
         "CLIMB": {
           "from": "Climb",
           "color": "red",
@@ -187,7 +224,7 @@
             "Airspeed => Airspeed – 100-110",
             "Power => Power – 23 In · 2450",
             "Mixture => Mixture – As Req",
-            "Cowl Flaps",
+            "Cowl Flaps => Cowl Flaps – Open",
             "Engine Instruments => Engine Instruments"
           ]
         },
@@ -198,7 +235,7 @@
             "Power => Power – 15-23 In · 2200-2450",
             "Elevator, Rudder Trim => Trim – Set",
             "Cowl Flaps => Cowl Flaps – Closed",
-            "Mixture",
+            "Mixture => Mixture – Lean",
             "Engine Instruments => CHT <380°F",
             "Fuel Selector => Fuel – Both"
           ]
@@ -218,16 +255,24 @@
           "from": "Before Landing",
           "color": "purple",
           "lines": [
-            "Landing Light",
-            "Seat Backs, Belts => Belts – Secure",
+            "Cowl Flaps => Cowl Flaps – Closed",
             "Carb Heat => Carb Heat – On",
-            "Cowl Flaps",
             "Fuel Selector => Fuel – Both",
-            "Mixture",
+            "Mixture => Mixture – Best Power",
             "Propeller => Prop – High RPM",
             "Airspeed~1 => 80-90 Flaps Up",
             "Airspeed~2 => 70-80 Flaps Down",
-            "Autopilot"
+            "Seat Backs, Belts => Belts – Secure",
+            "Landing Light => Landing Light – On",
+            "Autopilot => Autopilot – Off"
+          ]
+        },
+        "SHORT FIELD LANDING": {
+          "from": "Short Field Landing",
+          "color": "yellow",
+          "lines": [
+            "Flaps => Flaps – 40°",
+            "Airspeed => Final – 69, Power Off"
           ]
         },
         "GO AROUND": {
@@ -236,24 +281,24 @@
           "lines": [
             "Power => Full Power · 2600 RPM",
             "Pitch => Pitch – Push",
-            "Carb Heat",
+            "Carb Heat => Carb Heat – Cold",
             "Flaps~1 => Flaps – 20°",
             "Airspeed => Airspeed – 80",
             "Trim => Trim – Now",
-            "Flaps~2"
+            "Flaps~2 => Flaps – Up Slowly"
           ]
         },
         "AFTER LANDING": {
           "from": "After Landing",
           "color": "blue",
           "lines": [
-            "Flaps",
-            "Carb Heat",
-            "Cowl Flaps",
-            "Mixture",
+            "Flaps => Flaps – Up",
+            "Carb Heat => Carb Heat – Cold",
+            "Cowl Flaps => Cowl Flaps – Open",
+            "Mixture => Mixture – Lean for Taxi",
             "Strobes, Landing Light => Strobes · Lights – Off",
-            "Pitot Heat",
-            "Trim",
+            "Pitot Heat => Pitot Heat – Off",
+            "Trim => Trim – Takeoff",
             "Transponder => XPDR – VFR"
           ]
         },
@@ -262,14 +307,14 @@
           "color": "blue",
           "lines": [
             "Avionics, Electrical => Avionics – Off",
-            "Mixture",
-            "Ignition",
-            "FPI: Keys",
+            "Mixture => Mixture – Idle Cutoff",
+            "Ignition => Ignition – Off, Key Out",
+            "FPI: Keys => FPI: Keys – On Dash",
             "FPI: Tach => FPI: Tach – Hold L, Record",
             "Master Switch => Master – Off",
             "EMERG AVIONICS => EMERG AVIONICS – Off",
-            "ELT",
-            "Control Lock",
+            "ELT => ELT – Verify Silent",
+            "Control Lock => Control Lock – Install",
             "FPI Tach Logbook => FPI Logbook – Complete",
             "Fuel Selector (Refuel) => Refuel – Selector L or R",
             "Chocks, Tie-Downs => Chocks · Ties",
@@ -277,43 +322,14 @@
             "Squawks => Squawks – ScheduleMaster"
           ]
         },
-        "V Speeds (MPH IAS) MGW 2,950 lb": {
-          "from": "V Speeds (MPH IAS) MGW 2,950 lb"
-        },
-        "SHORT / SOFT FIELD": {
-          "from": "Short / Soft Field Takeoff",
-          "color": "yellow",
-          "lines": [
-            "Flaps~1",
-            "Brakes~1 => Brakes – Hold (Short)",
-            "Power => Full · 2600 RPM",
-            "Elevator => Slightly Tail Low",
-            "Climb~1 => Climb – 60 to Clear",
-            "Flaps~2 => Flaps – Up Slowly (>80)",
-            "Short Field Landing|Flaps => Land: Flaps – 40°",
-            "Short Field Landing|Airspeed => Final – 69, Power Off"
-          ]
-        },
-        "POWER SETTINGS": {
-          "from": "Cruise",
-          "color": "blue",
-          "lines": [
-            "Normal Takeoff|Power~1 => Takeoff: Full · 2600",
-            "Climb|Power => Climb: 23 In · 2450",
-            "Power => Cruise: 15-23 In · 2200-2450",
-            "Descent|Power => Descent: Reduce in Steps",
-            "Go Around|Power => Go-Around: Full · 2600",
-            "Engine Instruments => CHT <380°F"
-          ]
-        },
         "ENGINE FAILURE: TAKEOFF ROLL": {
           "from": "Engine Failure During Takeoff Roll",
           "color": "red",
           "lines": [
-            "*Throttle",
-            "*Brakes",
-            "Flaps",
-            "Mixture",
+            "*Throttle => Throttle – Idle",
+            "*Brakes => Brakes – Apply",
+            "Flaps => Flaps – Retract",
+            "Mixture => Mixture – Idle Cutoff",
             "Ignition => Mags – Off",
             "Master Switch => Master – Off"
           ]
@@ -324,7 +340,7 @@
           "lines": [
             "!FLY THE PLANE",
             "*Airspeed => Airspeed – 80",
-            "*Mixture",
+            "*Mixture => Mixture – Idle Cutoff",
             "*Fuel Selector => Fuel – Off",
             "*Ignition => Mags – Off",
             "*Flaps => Flaps – As Req (40°)",
@@ -338,9 +354,9 @@
           "lines": [
             "!FLY THE PLANE",
             "*Airspeed => Airspeed – 80",
-            "*Carb Heat",
+            "*Carb Heat => Carb Heat – On",
             "*Fuel Selector => Fuel – Both",
-            "*Mixture",
+            "*Mixture => Mixture – Rich",
             "*Ignition => Mags – Both (Start)",
             "*Primer => Primer – In & Locked"
           ]
@@ -350,7 +366,7 @@
           "color": "red",
           "lines": [
             "Drag Field => Drag Field – 20° · 75",
-            "Flaps",
+            "Flaps => Flaps – 40° on Final",
             "Master Switch => Master – Off",
             "Doors => Unlatch Doors"
           ]
@@ -360,12 +376,12 @@
           "color": "red",
           "lines": [
             "Airspeed => 80 Up · 75 Down",
-            "*Mixture",
+            "*Mixture => Mixture – Idle Cutoff",
             "*Fuel Selector => Fuel – Off",
             "*Ignition => Mags – Off",
             "*Flaps => Flaps – As Req (40°)",
             "*Transponder => XPDR – 7700",
-            "*Mayday",
+            "*Mayday => Mayday – 121.5 or ATC",
             "*Master Switch => Master – Off",
             "*Doors => Unlatch Doors",
             "*Touchdown => Touchdown – Tail Low"
@@ -375,7 +391,7 @@
           "from": "Engine Fire In Flight",
           "color": "red",
           "lines": [
-            "*Mixture",
+            "*Mixture => Mixture – Idle Cutoff",
             "*Fuel Selector => Fuel – Off",
             "*Master Switch => Master – Off",
             "*Cabin Heat, Air => Cabin Heat · Air – Off",
@@ -406,11 +422,11 @@
           "from": "Spin Recovery",
           "color": "red",
           "lines": [
-            "*Throttle",
-            "*Ailerons",
+            "*Throttle => Throttle – Idle",
+            "*Ailerons => Ailerons – Neutral",
             "*Rudder~1 => Rudder – Full Opposite",
             "*Control Wheel => Wheel – Briskly Forward",
-            "*Inputs",
+            "*Inputs => Inputs – Hold Until Stopped",
             "*Rudder~2 => Rudder – Neutral"
           ]
         },
@@ -419,9 +435,9 @@
           "color": "blue",
           "lines": [
             "Carb Heat => Carb Heat – Full On",
-            "Throttle~1",
+            "Throttle~1 => Throttle – Full",
             "Carb Heat~2 => Carb Heat – Off When Clear",
-            "Throttle~2"
+            "Throttle~2 => Throttle – Readjust"
           ]
         },
         "OVER VOLTAGE": {
@@ -429,7 +445,7 @@
           "color": "blue",
           "lines": [
             "Master Switch (BAT, ALT) => Over V: Master Off, On",
-            "Light Again"
+            "Light Again => Light Again – Land ASAP"
           ]
         },
         "ALTERNATOR / MAIN BATT FAILURE": {
@@ -468,10 +484,10 @@
           "from": "Inadvertent Icing",
           "color": "blue",
           "lines": [
-            "Pitot Heat",
+            "Pitot Heat => Pitot Heat – On",
             "Cabin Heat, Defroster => Cabin Heat · Defrost – Max",
             "Propeller RPM => More RPM",
-            "Flaps",
+            "Flaps => Flaps – Retracted",
             "Approach => Approach – 90-100"
           ]
         },
@@ -493,13 +509,17 @@
             "Nearest Airport => Land for Repair"
           ]
         },
+        "V Speeds (MPH IAS) MGW 2,950 lb": {
+          "from": "V Speeds (MPH IAS) MGW 2,950 lb"
+        },
         "N100FP DATA": {
           "color": "blue",
           "lines": [
             "!Fuel: 75 gal usable (80 total)",
             "!Oil: add 1 qt at 9, full 12",
             "!CHT: <380°F, redline 400°F",
-            "!Red lines on EDM too high: use club limit"
+            "!Red lines on EDM too high: use club limit",
+            "!Tires: nose 49 psi, mains 42 psi"
           ]
         }
       }
