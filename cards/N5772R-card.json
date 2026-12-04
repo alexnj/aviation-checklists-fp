@@ -101,17 +101,17 @@
         "head": "BEFORE START",
         "color": "green",
         "lines": [
-          "Cold Start|Avionics Master Switch => Avionics Master – Off",
-          "Cold Start|ELT => ELT – Arm",
-          "Cold Start|Fuel Selector => Fuel Selector – Fuller Tank",
-          "Cold Start|Cowl Flaps => Cowl Flaps – Open",
-          "Cold Start|Landing Gear Switch => Gear Switch – Down",
-          "Cold Start|Brakes => Brakes – Hold",
-          "Cold Start|Propeller => Prop – Full Forward",
-          "Cold Start|Boost Pump~1 => Boost Pump – Off",
-          "Cold Start|Throttle~1 => Throttle – ¼ In (Warm: Leave)",
-          "Cold Start|Mixture~1 => Mixture – Idle Cutoff",
-          "Cold Start|Master Switch => Master – On"
+          "Before Start|Avionics Master Switch => Avionics Master – Off",
+          "Before Start|ELT => ELT – Arm",
+          "Before Start|Fuel Selector => Fuel Selector – Fuller Tank",
+          "Before Start|Cowl Flaps => Cowl Flaps – Open",
+          "Before Start|Landing Gear Switch => Gear Switch – Down",
+          "Before Start|Brakes => Brakes – Hold",
+          "Before Start|Propeller => Prop – Full Forward",
+          "Before Start|Boost Pump => Boost Pump – Off",
+          "Start (Cold)|Throttle => Throttle – ¼ In (Warm: Leave)",
+          "Before Start|Mixture => Mixture – Idle Cutoff",
+          "Before Start|Master Switch => Master – On"
         ]
       }
     ],
@@ -120,29 +120,29 @@
         "head": "COLD START: PRIME",
         "color": "green",
         "lines": [
-          "Cold Start|Mixture~2 => Mixture – Rich",
-          "Cold Start|Boost Pump~2 => Boost Pump – 3-5 Sec, Off",
-          "Cold Start|Mixture~3 => Mixture – Idle Cutoff"
+          "Start (Cold)|Mixture => Mixture – Rich",
+          "Start (Cold)|Boost Pump => Boost Pump – 3-5 Sec, Off",
+          "Start (Cold)|Mixture~2 => Mixture – Idle Cutoff"
         ]
       },
       {
         "head": "WARM START: NO PRIME",
         "color": "orange",
         "lines": [
-          "Warm Start|Boost Pump => Boost Pump – Off"
+          "Before Start|Boost Pump => Boost Pump – Off"
         ]
       },
       {
         "head": "START",
         "color": "green",
         "lines": [
-          "Cold Start|Recog Lights => Recog Lights – On",
-          "Cold Start|Propeller Area => Prop Area – Clear",
-          "Cold Start|Ignition Switch~2 => Ignition – Start",
-          "Cold Start|Mixture~4 => Mixture – Advance Slowly",
-          "Cold Start|Throttle~2 => Throttle – 1000 RPM",
-          "Cold Start|Oil Pressure => Oil Press – Green, 30 Sec",
-          "Cold Start|Mixture~5 => Mixture – Lean for Taxi"
+          "Start (Cold)|Recog Lights => Recog Lights – On",
+          "Start (Cold)|Propeller Area => Prop Area – Clear",
+          "Start (Cold)|Ignition Switch => Ignition – Start",
+          "Start (Cold)|Mixture~3 => Mixture – Advance Slowly",
+          "Start (Cold)|Throttle~2 => Throttle – 1000 RPM",
+          "Start (Cold)|Oil Pressure => Oil Press – Green, 30 Sec",
+          "Start (Cold)|Mixture~4 => Mixture – Lean for Taxi"
         ]
       },
       {
@@ -266,7 +266,7 @@
           "Before Landing|Propeller => Prop – Full Forward",
           "Before Landing|Ram Air => Ram Air – Off",
           "Before Landing|Seat Backs / Belts => Seat Backs, Belts – Secure",
-          "Before Landing|Flaps => Flaps – Full (<115)",
+          "Before Landing|Flaps => Flaps – Full by Base",
           "Before Landing|Autopilot => Autopilot – Off",
           "Before Landing|Parking Brake => Park Brake – Off (Recheck)",
           "Normal Landing|Airspeed => Final – 71 KIAS"
