@@ -26,7 +26,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Start each checklist at its trigger, the \"When\" line at its top. Each normal checklist ends with a COMPLETE line: say it aloud.",
+              "prompt": "Start each checklist when the \"When:\" line under its title is met. Normal checklists end with COMPLETE: say it aloud.",
               "type": "ITEM_NOTE"
             },
             {
@@ -34,7 +34,27 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "*** around a title marks a memory checklist. Items marked FPI are club practice, and technique notes say so: neither is from the POH.",
+              "prompt": "*** marks a memory checklist. FPI marks a club item, not from the POH.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "FPI rule: a club document requires it. FPI practice: club convention. Technique: neither POH nor club.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "(FPI) on a title or item: taken from the checkout form.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Placards: an old or incorrect placard may remain while the plane captains replace it.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "If a placard disagrees with this checklist, follow the POH and write up the placard as a squawk.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Lost communications: squawk 7600 and follow 14 CFR 91.185 and AIM 6-4-1.",
               "type": "ITEM_NOTE"
             }
           ]
@@ -43,7 +63,7 @@
           "title": "Read Me First (Checkout Marks)",
           "items": [
             {
-              "prompt": "# reflects an entry on the PA28 checkout form rev. 11/18/2026.",
+              "prompt": "(FPI) on a title or item marks an entry on the PA28 checkout form rev. 11/18/2026.",
               "type": "ITEM_NOTE"
             },
             {
@@ -69,7 +89,7 @@
           ]
         },
         {
-          "title": "V Speeds (KIAS) MGW 2,440 lb #",
+          "title": "V Speeds (KIAS) MGW 2,440 lb (FPI)",
           "items": [
             {
               "prompt": "VNE 160 (red line)",
@@ -236,11 +256,6 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Tow Bar",
-              "expectation": "STOW",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
               "prompt": "Baggage",
               "expectation": "SECURE, DOOR CLOSED",
               "type": "ITEM_CHALLENGE_RESPONSE"
@@ -251,7 +266,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "FPI Tach Logbook",
+              "prompt": "FPI: Tach Logbook",
               "expectation": "CHECK",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -352,12 +367,12 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "# Oil Level",
+              "prompt": "Oil Level (FPI)",
               "expectation": "CHECK, ADD 1 QT AT 5",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Club rule: add one quart when it falls to 5 quarts. Seat the dipstick properly.",
+              "prompt": "FPI rule: add one quart when it falls to 5 quarts. Seat the dipstick properly.",
               "type": "ITEM_NOTE"
             },
             {
@@ -482,7 +497,25 @@
           "title": "Before Start",
           "items": [
             {
-              "prompt": "When: preflight done, passengers aboard and briefed.",
+              "prompt": "When: preflight done, passengers aboard.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "FPI: Tow Bar",
+              "expectation": "STOWED",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "FPI practice: tow bar off the nose gear and stowed before every start. Stowage location: to be confirmed.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Passenger Briefing",
+              "expectation": "GIVEN",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Brief belts and harnesses (14 CFR 91.107), doors and exits, and the fire extinguisher.",
               "type": "ITEM_NOTE"
             },
             {
@@ -544,12 +577,12 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "# Primer",
+              "prompt": "Primer (FPI)",
               "expectation": "3 STROKES, LOCK",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "3 strokes is club practice, primed last so the fuel stays atomized. No start in 5 to 10 seconds: prime and try again.",
+              "prompt": "FPI practice: 3 strokes, primed last so the fuel stays atomized. No start in 5 to 10 seconds: prime and try again.",
               "type": "ITEM_NOTE"
             },
             {
@@ -734,7 +767,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Club practice: lean on the ground to avoid plug fouling. Enrich before takeoff.",
+              "prompt": "FPI practice: lean on the ground to avoid plug fouling. Enrich before takeoff.",
               "type": "ITEM_NOTE"
             },
             {
@@ -778,6 +811,15 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
+              "prompt": "Taxi Briefing",
+              "expectation": "BRIEFED ALOUD",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Brief aloud: taxi route, hot spots, hold short points and any runway crossings.",
+              "type": "ITEM_NOTE"
+            },
+            {
               "prompt": "BEFORE TAXI COMPLETE",
               "type": "ITEM_TITLE"
             }
@@ -787,7 +829,7 @@
           "title": "Runup",
           "items": [
             {
-              "prompt": "When: in the run-up area, into wind, brakes held.",
+              "prompt": "When: in the run-up area, into wind.",
               "type": "ITEM_NOTE"
             },
             {
@@ -813,6 +855,10 @@
               "prompt": "Vacuum",
               "expectation": "4.8 TO 5.1 IN HG",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Low vacuum lights the annunciator (POH Section 7). Cross-check the attitude and heading gyros and write it up.",
+              "type": "ITEM_NOTE"
             },
             {
               "prompt": "Oil Temperature, Pressure",
@@ -876,7 +922,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "CRITICAL ITEMS FIRST: trim, flaps, fuel and fuel pump, carb heat, mixture and primer come first because a miss there hurts most on the takeoff roll. Then gauges, instruments, seats, belts, controls and doors.",
+              "prompt": "CRITICAL ITEMS FIRST: trim, flaps, fuel, fuel pump, carb heat, mixture, primer.",
               "type": "ITEM_NOTE"
             },
             {
@@ -906,7 +952,7 @@
             },
             {
               "prompt": "Mixture",
-              "expectation": "FULL RICH",
+              "expectation": "RICH (BEST PWR MTN)",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -978,12 +1024,13 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Club practice: strobes on when crossing the hold short line, not before.",
+              "prompt": "FPI practice: strobes on when crossing the hold short line, not before.",
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Lineup: confirm the runway. The heading matches and the signs and markings agree.",
-              "type": "ITEM_NOTE"
+              "prompt": "Lineup",
+              "expectation": "CHECK RWY, HDG, SIGNS",
+              "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
               "prompt": "PRE TAKEOFF COMPLETE",
@@ -1202,6 +1249,11 @@
               "type": "ITEM_NOTE"
             },
             {
+              "prompt": "ATIS, Altimeter",
+              "expectation": "SET, DESTINATION",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
               "prompt": "Throttle",
               "expectation": "2500 RPM",
               "type": "ITEM_CHALLENGE_RESPONSE"
@@ -1249,7 +1301,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "FLOW BY BCCGUMPFS: Boost (electric fuel pump ON), Cowl flaps (none), Carb heat if required, Gas (fullest tank), Undercarriage (fixed), Mixture, Prop (fixed pitch), Flaps (Normal Landing), Seat backs and belts.",
+              "prompt": "BCCGUMPFS: electric fuel pump ON, carb heat as required, gas fullest tank, mixture, flaps, seat backs and belts.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1273,7 +1325,7 @@
             },
             {
               "prompt": "Mixture",
-              "expectation": "RICH (BEST PWR - MTN)",
+              "expectation": "RICH (BEST PWR MTN)",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -1440,9 +1492,18 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Lights, Transponder",
-              "expectation": "OFF, STBY",
+              "prompt": "Strobes, Landing Light",
+              "expectation": "OFF",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Transponder",
+              "expectation": "VFR",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Leave the transponder in ALT until parked: VFR just sets 1200 (AIM 4-1-20).",
+              "type": "ITEM_NOTE"
             },
             {
               "prompt": "Mixture",
@@ -1517,21 +1578,12 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Control Lock",
-              "expectation": "STRAP FITTED",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "FPI: fit the Piper control lock strap between the control wheel and the throttle quadrant. Without it, loop a seat belt through the control wheel and pull it snug (POH 4.35).",
-              "type": "ITEM_NOTE"
-            },
-            {
               "prompt": "Parking Brake",
               "expectation": "SET",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Refuel If Required",
+              "prompt": "FPI: Refuel",
               "expectation": "SELECTOR L OR R",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -1540,29 +1592,61 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "# Oil Level",
+              "prompt": "FPI: Oil Level",
               "expectation": "CHECK, 2 QT SPARE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Tach Logbook",
+              "prompt": "FPI: Tach Logbook",
               "expectation": "ENTRY MADE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Squawks",
+              "prompt": "FPI: Squawks",
               "expectation": "SCHEDULEMASTER",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Cabin",
-              "expectation": "CLEAN, NO TRASH",
+              "prompt": "FPI: Cabin, Windshield",
+              "expectation": "CLEAN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Chocks, Tie-Downs",
-              "expectation": "IN PLACE",
+              "prompt": "Shelter, Ramp, Away or Overnight",
+              "type": "ITEM_TITLE"
+            },
+            {
+              "prompt": "The shelter is open to the wind: fit everything below every time, as on the ramp.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Chocks",
+              "expectation": "IN",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Tie-Downs",
+              "expectation": "WING, TAIL",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Pitot Cover",
+              "expectation": "INSTALL",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Cowl Plugs",
+              "expectation": "INSTALL",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Control Lock",
+              "expectation": "STRAP FITTED",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "FPI practice: Piper lock strap from wheel to throttle quadrant. No strap: seat belt through the wheel, snug (POH 4.35).",
+              "type": "ITEM_NOTE"
             },
             {
               "prompt": "Throttle Lock",
@@ -1570,13 +1654,19 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Doors, Hangar",
+              "prompt": "Cabin Vents",
+              "expectation": "CLOSED",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Doors",
               "expectation": "LOCK",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "FPI: leave the airplane better than you found it. Cabin clean, trash out, and any squawk written up.",
-              "type": "ITEM_NOTE"
+              "prompt": "FPI: Lockbox",
+              "expectation": "LOCK",
+              "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
               "prompt": "SECURING COMPLETE",
@@ -1684,26 +1774,6 @@
           ]
         },
         {
-          "title": "Loss of Fuel Pressure",
-          "items": [
-            {
-              "prompt": "Electric Fuel Pump",
-              "expectation": "ON",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Fuel Selector",
-              "expectation": "FULL TANK",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Not Resolved",
-              "expectation": "LAND ASAP",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            }
-          ]
-        },
-        {
           "title": "High Oil Temperature",
           "items": [
             {
@@ -1719,6 +1789,26 @@
             {
               "prompt": "Landing",
               "expectation": "NEAREST AIRPORT",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            }
+          ]
+        },
+        {
+          "title": "Loss of Fuel Pressure",
+          "items": [
+            {
+              "prompt": "Electric Fuel Pump",
+              "expectation": "ON",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Fuel Selector",
+              "expectation": "FULL TANK",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Not Resolved",
+              "expectation": "LAND ASAP",
               "type": "ITEM_CHALLENGE_RESPONSE"
             }
           ]
@@ -1846,79 +1936,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Altimeter error is under 50 ft unless placarded (POH 7.21).",
-              "type": "ITEM_NOTE"
-            }
-          ]
-        },
-        {
-          "title": "Lost Communications",
-          "items": [
-            {
-              "prompt": "Mic Button",
-              "expectation": "NOT STUCK",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Audio Panel",
-              "expectation": "CORRECT RADIO",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Volume, Squelch",
-              "expectation": "UP, CHECK",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Frequency",
-              "expectation": "CORRECT",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Headset, Mic Jacks",
-              "expectation": "PLUGGED IN",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Circuit Breakers",
-              "expectation": "IN",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Still No Contact: Transponder",
-              "expectation": "7600",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Class D",
-              "expectation": "STAY OUTSIDE",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Traffic Flow",
-              "expectation": "DETERMINE",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Pattern",
-              "expectation": "JOIN, WATCH TOWER",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Light Signals",
-              "expectation": "ACKNOWLEDGE",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Acknowledge light signals: day, rock the wings; night, flash the landing or nav lights (AIM).",
-              "type": "ITEM_NOTE"
-            },
-            {
-              "prompt": "Steady green: cleared to land. Flashing green: return for landing. Steady red: give way, keep circling.",
-              "type": "ITEM_NOTE"
-            },
-            {
-              "prompt": "Flashing red: airport unsafe, do not land. Alternating red and green: exercise extreme caution (14 CFR 91.125).",
+              "prompt": "If fitted (TBC). Altimeter error is under 50 ft unless placarded (POH 7.21).",
               "type": "ITEM_NOTE"
             }
           ]
@@ -1966,10 +1984,6 @@
         {
           "title": "*** Engine Fire During Start ***",
           "items": [
-            {
-                          "prompt": "*** marks a memory checklist. Fly the MEMORY ITEMS from memory, then confirm them with the checklist and continue.",
-                          "type": "ITEM_NOTE"
-                        },
             {
               "prompt": "MEMORY ITEMS",
               "type": "ITEM_TITLE"
@@ -2326,11 +2340,15 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Pitch trim ON/OFF switch: POH Supplement 1 puts it above the ignition switch. The plane captain reports a white push button under the left side of the panel. To be confirmed.",
+              "prompt": "Trim ON/OFF switch: POH Supplement 1 puts it above the ignition switch.",
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "A runaway can be overpowered with the manual trim wheel. Expect about 10° of pitch and 200 ft in cruise, 5° and 50 ft on approach (Supplement 1).",
+              "prompt": "The plane captain reports a white push button under the left side of the panel. To be confirmed.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "A runaway can be overpowered by the trim wheel. Expect about 10° and 200 ft in cruise, 5° and 50 ft on approach (Supp. 1).",
               "type": "ITEM_NOTE"
             }
           ]

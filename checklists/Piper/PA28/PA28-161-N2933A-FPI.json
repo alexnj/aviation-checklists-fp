@@ -165,11 +165,6 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Tow Bar",
-              "expectation": "STOW",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
               "prompt": "Baggage",
               "expectation": "SECURE, DOOR CLOSED",
               "type": "ITEM_CHALLENGE_RESPONSE"
@@ -180,7 +175,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "FPI Tach Logbook",
+              "prompt": "FPI: Tach Logbook",
               "expectation": "CHECK",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -379,7 +374,20 @@
         {
           "title": "Before Start",
           "items": [
-            {"prompt": "When: preflight done, passengers aboard and briefed.", "type": "ITEM_NOTE"},
+            {
+              "prompt": "When: preflight done, passengers aboard.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "FPI: Tow Bar",
+              "expectation": "STOWED",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Passenger Briefing",
+              "expectation": "GIVEN",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
             {
               "prompt": "Brakes",
               "expectation": "SET",
@@ -609,13 +617,21 @@
             {"prompt": "Brakes", "expectation": "TESTED", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "Steering", "expectation": "TESTED", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "Flight Instruments", "expectation": "CORRECT IN TURNS", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {
+              "prompt": "Taxi Briefing",
+              "expectation": "BRIEFED ALOUD",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
             {"prompt": "BEFORE TAXI COMPLETE", "type": "ITEM_TITLE"}
           ]
         },
         {
           "title": "Runup",
           "items": [
-            {"prompt": "When: in the run-up area, into wind, brakes held.", "type": "ITEM_NOTE"},
+            {
+              "prompt": "When: in the run-up area, into wind.",
+              "type": "ITEM_NOTE"
+            },
             {
               "prompt": "Parking Brake",
               "expectation": "SET",
@@ -702,7 +718,7 @@
             },
             {
               "prompt": "Mixture",
-              "expectation": "FULL RICH",
+              "expectation": "RICH (BEST PWR MTN)",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -751,6 +767,11 @@
             {
               "prompt": "Lights",
               "expectation": "ON",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Lineup",
+              "expectation": "CHECK RWY, HDG, SIGNS",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {"prompt": "PRE TAKEOFF COMPLETE", "type": "ITEM_TITLE"}
@@ -936,6 +957,11 @@
           "items": [
             {"prompt": "When: leaving cruise altitude.", "type": "ITEM_NOTE"},
             {
+              "prompt": "ATIS, Altimeter",
+              "expectation": "SET, DESTINATION",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
               "prompt": "Throttle",
               "expectation": "2500 RPM",
               "type": "ITEM_CHALLENGE_RESPONSE"
@@ -993,7 +1019,7 @@
             },
             {
               "prompt": "Mixture",
-              "expectation": "RICH (BEST PWR - MTN)",
+              "expectation": "RICH (BEST PWR MTN)",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -1138,8 +1164,13 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Lights, Transponder",
-              "expectation": "OFF, STBY",
+              "prompt": "Strobes, Landing Light",
+              "expectation": "OFF",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Transponder",
+              "expectation": "VFR",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -1209,17 +1240,12 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Control Lock",
-              "expectation": "STRAP FITTED",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
               "prompt": "Parking Brake",
               "expectation": "SET",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Refuel If Required",
+              "prompt": "FPI: Refuel",
               "expectation": "SELECTOR L OR R",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -1228,24 +1254,56 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Oil Level",
+              "prompt": "FPI: Oil Level",
               "expectation": "CHECK, 2 QT SPARE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {"prompt": "Tach Logbook", "expectation": "ENTRY MADE", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
-              "prompt": "Squawks",
+              "prompt": "FPI: Tach Logbook",
+              "expectation": "ENTRY MADE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "FPI: Squawks",
               "expectation": "SCHEDULEMASTER",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Cabin",
-              "expectation": "CLEAN, NO TRASH",
+              "prompt": "FPI: Cabin, Windshield",
+              "expectation": "CLEAN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Chocks, Tie-Downs",
-              "expectation": "IN PLACE",
+              "prompt": "Shelter, Ramp, Away or Overnight",
+              "type": "ITEM_TITLE"
+            },
+            {
+              "prompt": "Shelter: every time. It is open to the wind.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Chocks",
+              "expectation": "IN",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Tie-Downs",
+              "expectation": "WING, TAIL",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Pitot Cover",
+              "expectation": "INSTALL",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Cowl Plugs",
+              "expectation": "INSTALL",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Control Lock",
+              "expectation": "STRAP FITTED",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -1254,11 +1312,20 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Doors, Hangar",
+              "prompt": "Cabin Vents",
+              "expectation": "CLOSED",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Doors",
               "expectation": "LOCK",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {"prompt": "FPI: cabin clean, trash out, and any squawk written up.", "type": "ITEM_NOTE"},
+            {
+              "prompt": "FPI: Lockbox",
+              "expectation": "LOCK",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
             {"prompt": "SECURING COMPLETE", "type": "ITEM_TITLE"}
           ]
         }
@@ -1354,6 +1421,22 @@
           ]
         },
         {
+          "title": "High Oil Temperature",
+          "items": [
+            {"prompt": "Oil Pressure", "expectation": "WATCH FOR DROP", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {
+              "prompt": "Power",
+              "expectation": "REDUCE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Landing",
+              "expectation": "NEAREST AIRPORT",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            }
+          ]
+        },
+        {
           "title": "Loss of Fuel Pressure",
           "items": [
             {
@@ -1369,22 +1452,6 @@
             {
               "prompt": "Not Resolved",
               "expectation": "LAND ASAP",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            }
-          ]
-        },
-        {
-          "title": "High Oil Temperature",
-          "items": [
-            {"prompt": "Oil Pressure", "expectation": "WATCH FOR DROP", "type": "ITEM_CHALLENGE_RESPONSE"},
-            {
-              "prompt": "Power",
-              "expectation": "REDUCE",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Landing",
-              "expectation": "NEAREST AIRPORT",
               "type": "ITEM_CHALLENGE_RESPONSE"
             }
           ]
@@ -1510,66 +1577,6 @@
           ]
         },
         {
-          "title": "Lost Communications",
-          "items": [
-            {
-              "prompt": "Mic Button",
-              "expectation": "NOT STUCK",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Audio Panel",
-              "expectation": "CORRECT RADIO",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Volume, Squelch",
-              "expectation": "UP, CHECK",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Frequency",
-              "expectation": "CORRECT",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Headset, Mic Jacks",
-              "expectation": "PLUGGED IN",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Circuit Breakers",
-              "expectation": "IN",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Still No Contact: Transponder",
-              "expectation": "7600",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Class D",
-              "expectation": "STAY OUTSIDE",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Traffic Flow",
-              "expectation": "DETERMINE",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Pattern",
-              "expectation": "JOIN, WATCH TOWER",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Light Signals",
-              "expectation": "ACKNOWLEDGE",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            }
-          ]
-        },
-        {
           "title": "Open Door",
           "items": [
             {
@@ -1612,10 +1619,6 @@
         {
           "title": "*** Engine Fire During Start ***",
           "items": [
-            {
-                          "prompt": "*** around a title marks memory items: fly them from memory, then confirm with the checklist.",
-                          "type": "ITEM_NOTE"
-                        },
             {
               "prompt": "MEMORY ITEMS",
               "type": "ITEM_TITLE"

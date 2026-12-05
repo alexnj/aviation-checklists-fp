@@ -24,20 +24,21 @@
           ],
           [
             "BEFORE TAXI",
-            "RUN-UP"
+            "RUN-UP",
+            "PRE-TAKEOFF"
           ],
           [
-            "PRE-TAKEOFF",
             "TAKEOFF",
             "SHORT / SOFT TAKEOFF",
-            "CLIMB"
+            "CLIMB",
+            "CRUISE",
+            "DESCENT"
           ],
           [
-            "CRUISE",
-            "DESCENT",
             "BEFORE LANDING",
             "LANDING",
             "SHORT FIELD LANDING",
+            "GO AROUND",
             "AFTER LANDING",
             "SECURING"
           ]
@@ -56,18 +57,18 @@
             "FORCED LANDING"
           ],
           [
-            "ENGINE FIRE IN FLIGHT",
+            "ENGINE FIRE: FLIGHT",
             "ENGINE FIRE: START",
             "ELECTRICAL FIRE",
-            "AP MALFUNCTION / TRIM RUNAWAY",
+            "AUTOPILOT / TRIM RUNAWAY",
             "SPIN"
           ],
           [
-            "GO AROUND",
             "CARB ICE",
-            "HIGH VOLTAGE LIGHT",
+            "HIGH VOLTAGE",
             "AMMETER DISCHARGE",
-            "STATIC BLOCKED"
+            "STATIC BLOCKED",
+            "ELEVATOR MISTRIM"
           ]
         ],
         "data": "N1080M DATA"
@@ -82,7 +83,7 @@
             "AP, Trim Breakers => AP, Trim Breakers – Identify",
             "ELT => ELT – Armed",
             "Alternate Static => Alt Static – Off (In)",
-            "FPI Tach Logbook => FPI Tach Log – Check vs EIS",
+            "FPI: Tach Logbook => FPI Tach Log – Check vs EIS",
             "Baggage Door => Baggage Door – Secure"
           ]
         },
@@ -127,6 +128,7 @@
           "from": "Start",
           "color": "blue",
           "lines": [
+            "Before Start|FPI: Tow Bar => Tow Bar – Stowed",
             "Before Start|Seats, Belts, Harness => Seats · Belts – Adjust",
             "Before Start|Avionics Master => Avionics Master – Off",
             "Before Start|Radios, Autopilot, Elect. => Radios, AP, Elect. – Off",
@@ -163,7 +165,8 @@
             "Transponder => Transponder – ALT, VFR",
             "Brakes => Brakes – Release, Test",
             "!Stay Off Brakes (Placard)",
-            "Turn Coordinator => Turn Coord., ADI – Check"
+            "Turn Coordinator => Turn Coord., ADI – Check",
+            "Taxi Briefing => Taxi Briefing – Aloud"
           ]
         },
         "RUN-UP": {
@@ -174,7 +177,7 @@
             "Cabin Doors, Windows => Doors, Windows – Locked",
             "Flight Controls => Controls – Free, Correct",
             "Fuel Selector => Fuel Selector – Both",
-            "Mixture => Mixture – Rich",
+            "Mixture => Mixt. – Rich (Best Pwr Mtn)",
             "Elevator, Rudder Trim => Trim – Takeoff",
             "Cowl Flaps => Cowl Flaps – Open",
             "Throttle~1 => Throttle – 1700 RPM",
@@ -199,26 +202,27 @@
             "Fuel Selector => Fuel Selector – Both",
             "Cowl Flaps => Cowl Flaps – Open",
             "Carb Heat => Carb Heat – Cold",
-            "Mixture => Mixt. – Rich (Best Pwr - Mtn)",
+            "Mixture => Mixt. – Rich (Best Pwr Mtn)",
             "Propeller => Prop – High RPM (Full In)",
             "Autopilot => Autopilot – Off",
             "Transponder => Transponder – ALT",
             "ADS-B (GDL 88) => ADS-B – No Datalink Msg",
             "CDI Source => CDI Source – Set (HSI)",
             "Altitude Preselect => Alt Preselect – Set",
-            "GA Button => GA – Press (TO)",
+            "Go Around Button => Go Around Btn – Press (TO)",
             "FD Lateral Mode => FD – HDG or NAV",
             "Parking Brake => Parking Brake – Release",
             "Departure Briefing => Departure Briefing – Aloud",
             "Emergency Briefing => Emergency Briefing – Aloud",
-            "Lights => Lights – On"
+            "Lights => Lights – On",
+            "Lineup => Lineup – Rwy, Hdg, Signs"
           ]
         },
         "TAKEOFF": {
           "from": "Normal Takeoff",
           "color": "green",
           "lines": [
-            "Flaps~1 => Flaps – 10° (Club)",
+            "Flaps~1 => Flaps – 10° (FPI)",
             "Power~1 => Power – Full, 2400 RPM",
             "Engine Instruments => Engine – Check, Green",
             "EGT => EGT – Low 1400s °F",
@@ -270,6 +274,7 @@
           "from": "Descent",
           "color": "yellow",
           "lines": [
+            "ATIS, Altimeter => ATIS, Altimeter – Set",
             "Power => Power – As Desired, In Steps",
             "Carb Heat => Carb Heat – As Required",
             "Mixture => Mixture – Enrichen as Reqd",
@@ -285,7 +290,7 @@
             "Cowl Flaps => Cowl Flaps – Closed",
             "Carb Heat => Carb Heat – On Before Idle",
             "Fuel Selector => Fuel Selector – Both",
-            "Mixture => Mixt. – Rich (Best Pwr - Mtn)",
+            "Mixture => Mixt. – Rich (Best Pwr Mtn)",
             "Propeller => Prop – High RPM (In)",
             "Seats, Belts, Harness => Belts, Harness – Secure",
             "Landing Light => Landing Light – On",
@@ -332,7 +337,11 @@
             "FPI: Tach => FPI: Tach – Record (EIS)",
             "Master Switch => Master – Off",
             "ELT => ELT – Verify Silent",
-            "Control Lock => Control Lock – Install"
+            "FPI: Oil Level => Oil – Check, 2 Qt Spare",
+            "FPI: Tach Logbook => Tach Logbook – Entry",
+            "FPI: Squawks => Squawks – ScheduleMaster",
+            "FPI: Hangar Doors => Hangar Doors – Lock",
+            "!Ramp, Away: Chocks, Ties, Pitot, Plugs, Locks"
           ]
         },
         "ENGINE FAILURE: TAKEOFF ROLL": {
@@ -383,7 +392,7 @@
             "*Brakes => Brakes – Apply Heavily"
           ]
         },
-        "ENGINE FIRE IN FLIGHT": {
+        "ENGINE FIRE: FLIGHT": {
           "from": "Engine Fire In Flight",
           "color": "red",
           "lines": [
@@ -420,7 +429,7 @@
             "*Fire Extinguisher => Fire Extinguisher – Activate"
           ]
         },
-        "AP MALFUNCTION / TRIM RUNAWAY": {
+        "AUTOPILOT / TRIM RUNAWAY": {
           "from": "Autopilot Malfunction / Trim Runaway",
           "color": "red",
           "lines": [
@@ -456,7 +465,7 @@
             "Trim => Trim – Adjust",
             "Flaps~2 => Flaps – Up Slowly Above 70",
             "Cowl Flaps => Cowl Flaps – Open",
-            "GO Button => GO Button – As Required"
+            "Go Around Button => Go Around Btn – As Req"
           ]
         },
         "CARB ICE": {
@@ -470,7 +479,7 @@
             "Throttle~2 => Throttle – Readjust"
           ]
         },
-        "HIGH VOLTAGE LIGHT": {
+        "HIGH VOLTAGE": {
           "from": "Excessive Charge (High Voltage)",
           "color": "orange",
           "lines": [
@@ -542,6 +551,15 @@
             "Mixture~2 => Mixture – Rich",
             "Throttle~2 => Throttle – Open ¼ to ½ In",
             "Start => Restart – No Priming"
+          ]
+        },
+        "ELEVATOR MISTRIM": {
+          "from": "Elevator Mistrim",
+          "color": "yellow",
+          "lines": [
+            "Control Wheel => Control Wheel – Grip Firmly",
+            "AP DISC/TRIM INT => AP DISC – Press",
+            "Elevator Trim => Trim – Re-trim By Wheel"
           ]
         }
       }

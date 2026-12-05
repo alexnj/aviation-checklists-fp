@@ -16,9 +16,9 @@
           [
             "COCKPIT",
             "RIGHT WING",
-            "TAIL / LIGHTS",
             "NOSE",
-            "LEFT WING"
+            "LEFT WING",
+            "TAIL / LIGHTS"
           ],
           [
             "START",
@@ -38,6 +38,7 @@
             "BEFORE LANDING",
             "LANDING",
             "SHORT FIELD LANDING",
+            "GO AROUND",
             "AFTER LANDING",
             "SECURING"
           ]
@@ -52,18 +53,17 @@
           [
             "ENGINE FAILURE: TAKEOFF",
             "ENGINE FAILURE: RESTART",
-            "POWER OFF LANDING"
+            "FORCED LANDING"
           ],
           [
             "ENGINE FIRE: START",
             "FIRE IN FLIGHT",
             "ELECTRIC TRIM RUNAWAY",
-            "SPIN",
-            "GO AROUND"
+            "SPIN"
           ],
           [
             "CARB ICE",
-            "ALT FAILURE",
+            "ALTERNATOR FAILURE",
             "ELECTRICAL OVERLOAD"
           ]
         ],
@@ -83,7 +83,7 @@
             "Flaps, Trim => Flaps · Trim – Check",
             "Pitot, Static Drains => Pitot · Static Drains",
             "Spare Oil (2 qt) => Spare Oil – 2 Qt",
-            "FPI Tach Logbook => FPI Tach Log – Check"
+            "FPI: Tach Logbook => FPI Tach Log – Check"
           ]
         },
         "RIGHT WING": {
@@ -138,6 +138,7 @@
           "from": "Start (Cold)",
           "color": "blue",
           "lines": [
+            "Before Start|FPI: Tow Bar => Tow Bar – Stowed",
             "Throttle => Throttle – Open 1/4 Inch",
             "Master Switch => Master Switch – On",
             "Electric Fuel Pump => Electric Fuel Pump – On",
@@ -161,7 +162,8 @@
             "Mixture => Mixture – Lean for Taxi",
             "Brakes => Brakes – Check",
             "Steering => Steering – Check",
-            "Flight Instruments => Flight Instruments – Check"
+            "Flight Instruments => Flight Instruments – Check",
+            "Taxi Briefing => Taxi Briefing – Aloud"
           ]
         },
         "RUN-UP": {
@@ -190,7 +192,7 @@
             "Fuel Selector => Fuel Selector – Fullest Tank",
             "Electric Fuel Pump => Electric Fuel Pump – On",
             "Carburetor Heat => Carburetor Heat – Off",
-            "Mixture => Mixture – Full Rich",
+            "Mixture => Mixt. – Rich (Best Pwr Mtn)",
             "Primer => Primer – Locked",
             "Master Switch => Master Switch – On",
             "Flight Instruments => Flight Instruments – Set",
@@ -200,7 +202,8 @@
             "Transponder => Transponder – Alt",
             "Departure Briefing => Departure Briefing – Aloud",
             "Emergency Briefing => Emergency Briefing – Aloud",
-            "Lights => Lights – On"
+            "Lights => Lights – On",
+            "Lineup => Lineup – Rwy, Hdg, Signs"
           ]
         },
         "TAKEOFF": {
@@ -251,6 +254,7 @@
           "from": "Descent",
           "color": "yellow",
           "lines": [
+            "ATIS, Altimeter => ATIS, Altimeter – Set",
             "Throttle => Throttle – 2500 RPM",
             "Airspeed => Airspeed – 126 KIAS Max",
             "Mixture => Mixture – Rich",
@@ -265,7 +269,7 @@
             "Electric Fuel Pump => Electric Fuel Pump – On",
             "Carburetor Heat => Carb Heat – As Required",
             "Fuel Selector => Fuel Selector – Fullest Tank",
-            "Mixture => Mixt. – Rich (Best Pwr - Mtn)",
+            "Mixture => Mixt. – Rich (Best Pwr Mtn)",
             "Seat Backs => Seat Backs – Erect",
             "Belts, Harness => Belts, Harness – Fasten"
           ]
@@ -295,7 +299,8 @@
             "Flaps => Flaps – Up",
             "Electric Fuel Pump => Electric Fuel Pump – Off",
             "Carburetor Heat => Carburetor Heat – Off",
-            "Lights, Transponder => Lights, XPDR – Off, STBY",
+            "Strobes, Landing Light => Strobes, Ldg Light – Off",
+            "Transponder => XPDR – VFR",
             "Mixture => Mixture – Lean for Taxi"
           ]
         },
@@ -310,8 +315,11 @@
             "FPI: Keys => FPI: Keys – On Dash",
             "FPI: Tach => FPI: Tach – Record",
             "Master Switch => Master – Off",
-            "Control Lock => Control Lock – Strap",
-            "Oil Level => Oil Level – Check, 2 Qt Spare"
+            "FPI: Oil Level => Oil Level – Check, 2 Qt Spare",
+            "FPI: Tach Logbook => Tach Logbook – Entry",
+            "FPI: Squawks => Squawks – ScheduleMaster",
+            "FPI: Lockbox => Lockbox – Lock",
+            "!Every Time: Chocks, Ties, Pitot, Plugs, Locks"
           ]
         },
         "ENGINE FAILURE: TAKEOFF": {
@@ -346,7 +354,7 @@
             "No Power => No Power – Power Off Landing"
           ]
         },
-        "POWER OFF LANDING": {
+        "FORCED LANDING": {
           "from": "Power Off Landing",
           "color": "red",
           "lines": [
@@ -439,7 +447,7 @@
             "Oil Pressure => Oil Pressure – Check"
           ]
         },
-        "ALT FAILURE": {
+        "ALTERNATOR FAILURE": {
           "from": "Alternator Failure (ALT Light)",
           "color": "orange",
           "lines": [
