@@ -14,7 +14,7 @@
           "title": "How To Use",
           "items": [
             {"prompt": "Read-do: read each item, do it, touch the control, say the response. Card: flow, then confirm.", "type": "ITEM_NOTE"},
-            {"prompt": "Start at the \"When\" line. Interrupted? Restart from the first item. *** = memory items.", "type": "ITEM_NOTE"}
+            {"prompt": "Start at the \"When\" line. Interrupted? Restart from the first item. ★ = memory items.", "type": "ITEM_NOTE"}
           ]
         },
         {
@@ -1339,7 +1339,7 @@
       "category": "emergency",
       "checklists": [
         {
-          "title": "*** Engine Fire During Start ***",
+          "title": "Engine Fire During Start",
           "items": [
             {
               "prompt": "MEMORY ITEMS",
@@ -1392,7 +1392,7 @@
           ]
         },
         {
-          "title": "*** Engine Failure During Takeoff Roll ***",
+          "title": "Engine Failure During Takeoff Roll",
           "items": [
             {
               "prompt": "MEMORY ITEMS",
@@ -1435,7 +1435,7 @@
           ]
         },
         {
-          "title": "*** Engine Failure After Takeoff ***",
+          "title": "Engine Failure After Takeoff",
           "items": [
             {
               "prompt": "MEMORY ITEMS",
@@ -1478,7 +1478,7 @@
           ]
         },
         {
-          "title": "*** Engine Failure In Flight - Restart ***",
+          "title": "Engine Failure In Flight - Restart",
           "items": [
             {
               "prompt": "MEMORY ITEMS",
@@ -1521,7 +1521,7 @@
           ]
         },
         {
-          "title": "*** Forced Landing Without Power ***",
+          "title": "Forced Landing Without Power",
           "items": [
             {
               "prompt": "Airspeed",
@@ -1649,7 +1649,7 @@
           ]
         },
         {
-          "title": "*** Engine Fire In Flight ***",
+          "title": "Engine Fire In Flight",
           "items": [
             {
               "prompt": "MEMORY ITEMS",
@@ -1692,7 +1692,7 @@
           ]
         },
         {
-          "title": "*** Electrical Fire In Flight ***",
+          "title": "Electrical Fire In Flight",
           "items": [
             {
               "prompt": "MEMORY ITEMS",
@@ -1725,7 +1725,7 @@
           ]
         },
         {
-          "title": "*** Cabin Fire ***",
+          "title": "Cabin Fire",
           "items": [
             {
               "prompt": "MEMORY ITEMS",
@@ -1806,7 +1806,7 @@
           ]
         },
         {
-          "title": "*** Spin Recovery ***",
+          "title": "Spin Recovery",
           "items": [
             {
               "prompt": "Intentional spins are not approved.",

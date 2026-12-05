@@ -33,7 +33,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "*** marks a memory checklist. FPI marks a club item, not from the POH.",
+              "prompt": "★ marks a memory checklist. FPI marks a club item, not from the POH.",
               "type": "ITEM_NOTE"
             },
             {
@@ -2306,7 +2306,7 @@
       "category": "emergency",
       "checklists": [
         {
-          "title": "*** Engine Fire During Start ***",
+          "title": "Engine Fire During Start",
           "items": [
             {
               "prompt": "MEMORY ITEMS",
@@ -2349,7 +2349,7 @@
           ]
         },
         {
-          "title": "*** Engine Failure During Takeoff Roll ***",
+          "title": "Engine Failure During Takeoff Roll",
           "items": [
             {
               "prompt": "MEMORY ITEMS",
@@ -2392,7 +2392,7 @@
           ]
         },
         {
-          "title": "*** Engine Failure After Takeoff ***",
+          "title": "Engine Failure After Takeoff",
           "items": [
             {
               "prompt": "Nose down first and hold the glide. Land ahead with small turns: there is seldom height to return to the runway.",
@@ -2440,7 +2440,7 @@
           ]
         },
         {
-          "title": "*** Engine Failure In Flight - Restart ***",
+          "title": "Engine Failure In Flight - Restart",
           "items": [
             {
               "prompt": "MEMORY ITEMS",
@@ -2483,7 +2483,7 @@
           ]
         },
         {
-          "title": "*** Forced Landing Without Power ***",
+          "title": "Forced Landing Without Power",
           "items": [
             {
               "prompt": "Airspeed",
@@ -2601,7 +2601,7 @@
           ]
         },
         {
-          "title": "*** Engine Fire In Flight ***",
+          "title": "Engine Fire In Flight",
           "items": [
             {
               "prompt": "MEMORY ITEMS",
@@ -2645,7 +2645,7 @@
           ]
         },
         {
-          "title": "*** Electrical Fire In Flight ***",
+          "title": "Electrical Fire In Flight",
           "items": [
             {
               "prompt": "MEMORY ITEMS",
@@ -2731,7 +2731,7 @@
           ]
         },
         {
-          "title": "*** Spin Recovery ***",
+          "title": "Spin Recovery",
           "items": [
             {
               "prompt": "Intentional spins are prohibited.",

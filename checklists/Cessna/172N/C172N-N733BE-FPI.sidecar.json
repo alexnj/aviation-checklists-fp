@@ -47,7 +47,7 @@
       },
       "back": {
         "title": "Flying Particles  N733BE  EMERGENCY AND ABNORMAL",
-        "subtitle": "FLY THE PLANE first. Boxed items are memory items (*** in the checklist). Then confirm with the full checklist.",
+        "subtitle": "FLY THE PLANE first. Boxed items are memory items (★ in the checklist). Then confirm with the full checklist.",
         "columns": [
           [
             "ENGINE FAILURE: TAKEOFF ROLL",
@@ -505,5 +505,16 @@
         }
       }
     }
-  }
+  },
+  "memory": [
+    "Engine Fire During Start",
+    "Engine Failure During Takeoff Roll",
+    "Engine Failure After Takeoff",
+    "Engine Failure In Flight - Restart",
+    "Forced Landing Without Power",
+    "Engine Fire In Flight",
+    "Electrical Fire In Flight",
+    "Cabin Fire",
+    "Spin Recovery"
+  ]
 }

@@ -50,7 +50,7 @@
       },
       "back": {
         "title": "Flying Particles  N5772R  EMERGENCY AND ABNORMAL",
-        "subtitle": "FLY THE PLANE first. Boxed items are memory items (*** in the checklist). Then confirm with the full checklist.",
+        "subtitle": "FLY THE PLANE first. Boxed items are memory items (★ in the checklist). Then confirm with the full checklist.",
         "columns": [
           [
             "ENGINE FAILURE: TAKEOFF ROLL",
@@ -661,5 +661,17 @@
         }
       }
     }
-  }
+  },
+  "memory": [
+    "Engine Fire On Ground",
+    "Engine Failure During Takeoff Roll",
+    "Engine Failure After Takeoff",
+    "Engine Failure In Flight - Restart",
+    "Propeller Overspeed",
+    "Forced Landing Without Power",
+    "Engine Fire In Flight",
+    "Electrical / Cabin Fire",
+    "Autopilot / Electric Trim Malfunction",
+    "Spin Recovery"
+  ]
 }
