@@ -1006,6 +1006,11 @@
           "items": [
             {"prompt": "When: leaving cruise altitude.", "type": "ITEM_NOTE"},
             {
+              "prompt": "ATIS, Altimeter",
+              "expectation": "SET, DESTINATION",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
               "prompt": "Power",
               "expectation": "AS DESIRED, IN STEPS",
               "type": "ITEM_CHALLENGE_RESPONSE"

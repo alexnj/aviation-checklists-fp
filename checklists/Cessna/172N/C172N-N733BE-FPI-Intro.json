@@ -602,6 +602,15 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
+              "prompt": "Transponder",
+              "expectation": "ALT",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Set ALT before moving: altitude reporting and ADS-B Out on the airport surface (AIM 4-1-20).",
+              "type": "ITEM_NOTE"
+            },
+            {
               "prompt": "Taxi Briefing",
               "expectation": "BRIEFED ALOUD",
               "type": "ITEM_CHALLENGE_RESPONSE"
@@ -1226,9 +1235,18 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Lights, Transponder",
-              "expectation": "OFF, STBY",
+              "prompt": "Strobes, Landing Light",
+              "expectation": "OFF",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Transponder",
+              "expectation": "VFR",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Leave the transponder in ALT until parked: VFR just sets 1200 (AIM 4-1-20).",
+              "type": "ITEM_NOTE"
             },
             {
               "prompt": "Mixture",
@@ -1251,6 +1269,11 @@
             {
               "prompt": "Parking Brake",
               "expectation": "SET",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "ELT",
+              "expectation": "VERIFY SILENT (121.5)",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {

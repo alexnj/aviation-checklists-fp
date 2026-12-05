@@ -936,6 +936,11 @@
           "items": [
             {"prompt": "When: leaving cruise altitude.", "type": "ITEM_NOTE"},
             {
+              "prompt": "ATIS, Altimeter",
+              "expectation": "SET, DESTINATION",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
               "prompt": "Throttle",
               "expectation": "2500 RPM",
               "type": "ITEM_CHALLENGE_RESPONSE"
@@ -1138,8 +1143,13 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Lights, Transponder",
-              "expectation": "OFF, STBY",
+              "prompt": "Strobes, Landing Light",
+              "expectation": "OFF",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Transponder",
+              "expectation": "VFR",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {

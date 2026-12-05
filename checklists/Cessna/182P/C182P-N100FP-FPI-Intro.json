@@ -2074,6 +2074,24 @@
               "type": "ITEM_NOTE"
             }
           ]
+        },
+        {
+          "title": "Static Source Blocked",
+          "items": [
+            {
+              "prompt": "Alternate Static Source",
+              "expectation": "PULL ON",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Reads high in climb and cruise, low on approach: at most 6 MPH and 50 ft (Owner's Manual 7-2).",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Fly the normal approach speeds: the low reading gives a little extra margin.",
+              "type": "ITEM_NOTE"
+            }
+          ]
         }
       ]
     },

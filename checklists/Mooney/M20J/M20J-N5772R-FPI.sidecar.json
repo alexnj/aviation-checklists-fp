@@ -28,7 +28,7 @@
           [
             "PRE-TAKEOFF",
             "TAKEOFF",
-            "SHORT / SOFT TAKEOFF",
+            "SHORT FIELD TAKEOFF",
             "CLIMB",
             "CRUISE",
             "DESCENT"
@@ -240,7 +240,7 @@
             "Climb Airspeed => Climb – 100 (VY 88)"
           ]
         },
-        "SHORT / SOFT TAKEOFF": {
+        "SHORT FIELD TAKEOFF": {
           "from": "Short Field Takeoff",
           "color": "green",
           "lines": [
@@ -350,6 +350,7 @@
           "color": "blue",
           "lines": [
             "Parking Brake => Parking Brake – Set",
+            "ELT => ELT – Verify Silent (121.5)",
             "Avionics Master => Avionics Master – Off",
             "Electrical Switches => Electrical Switches – Off",
             "Throttle => Throttle – 1100 to Cool",
@@ -364,7 +365,7 @@
           ]
         },
         "ENGINE FAILURE: TAKEOFF ROLL": {
-          "from": "Engine Failure During T/O Roll",
+          "from": "Engine Failure During Takeoff Roll",
           "color": "red",
           "lines": [
             "*Throttle => Throttle – Closed",

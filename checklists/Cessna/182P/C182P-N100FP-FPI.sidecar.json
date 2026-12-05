@@ -66,7 +66,8 @@
             "AUTOPILOT",
             "ICING",
             "LOW OIL PRESSURE",
-            "ENGINE ROUGH"
+            "ENGINE ROUGH",
+            "STATIC BLOCKED"
           ]
         ],
         "data": "N100FP DATA"
@@ -532,6 +533,14 @@
             "Mixture~2 => Mixture – Rich",
             "Throttle~2 => Throttle – Open ¼ In",
             "Start => Restart – No Priming"
+          ]
+        },
+        "STATIC BLOCKED": {
+          "from": "Static Source Blocked",
+          "color": "yellow",
+          "lines": [
+            "Alternate Static Source => Alt Static – Pull On",
+            "!High in Cruise, Low on Approach"
           ]
         }
       }

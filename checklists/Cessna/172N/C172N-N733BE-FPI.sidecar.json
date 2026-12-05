@@ -159,6 +159,7 @@
             "Brakes => Brakes – Check",
             "Flight Instruments => Flight Instruments – Check",
             "ATIS, Clearance => ATIS, Clearance – Obtain",
+            "Transponder => XPDR – Alt",
             "Taxi Briefing => Taxi Briefing – Done"
           ]
         },
@@ -305,7 +306,8 @@
           "lines": [
             "Flaps => Flaps – Up",
             "Carburetor Heat => Carburetor Heat – Cold",
-            "Lights, Transponder => Lights, XPDR – Off, STBY",
+            "Strobes, Landing Light => Strobes, Ldg Light – Off",
+            "Transponder => XPDR – VFR",
             "Mixture => Mixture – Lean for Taxi"
           ]
         },
@@ -314,6 +316,7 @@
           "color": "blue",
           "lines": [
             "Parking Brake => Parking Brake – Set",
+            "ELT => ELT – Verify Silent (121.5)",
             "Avionics Master, Lights => Avionics Master, Lights – Off",
             "Mixture => Mixture – Idle Cutoff",
             "Ignition => Ignition – Off, Key Out",

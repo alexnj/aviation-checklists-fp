@@ -1357,6 +1357,11 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
+              "prompt": "ELT",
+              "expectation": "VERIFY SILENT (121.5)",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
               "prompt": "Avionics Master",
               "expectation": "OFF",
               "type": "ITEM_CHALLENGE_RESPONSE"
@@ -1988,7 +1993,7 @@
       "category": "emergency",
       "checklists": [
         {
-          "title": "*** Engine Failure During T/O Roll ***",
+          "title": "*** Engine Failure During Takeoff Roll ***",
           "items": [
             {
                           "prompt": "*** around a title marks memory items: fly them from memory, then confirm with the checklist.",

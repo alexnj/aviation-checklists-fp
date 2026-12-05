@@ -1270,6 +1270,10 @@
           "title": "Short Field Takeoff",
           "items": [
             {
+              "prompt": "No soft field procedure in the POH. On soft ground use this setup, lift the nose early, accelerate in ground effect (FAA AFH).",
+              "type": "ITEM_NOTE"
+            },
+            {
               "prompt": "Wing Flaps",
               "expectation": "TAKEOFF (15°)",
               "type": "ITEM_CHALLENGE_RESPONSE"
@@ -1754,6 +1758,11 @@
             {
               "prompt": "Parking Brake",
               "expectation": "SET",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "ELT",
+              "expectation": "VERIFY SILENT (121.5)",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -2410,7 +2419,7 @@
       "category": "emergency",
       "checklists": [
         {
-          "title": "*** Engine Failure During T/O Roll ***",
+          "title": "*** Engine Failure During Takeoff Roll ***",
           "items": [
             {
                           "prompt": "*** marks a memory checklist. Fly the MEMORY ITEMS from memory, then confirm them with the checklist and continue.",

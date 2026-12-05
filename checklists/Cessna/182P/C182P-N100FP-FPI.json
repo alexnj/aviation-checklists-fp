@@ -1735,6 +1735,20 @@
               "type": "ITEM_NOTE"
             }
           ]
+        },
+        {
+          "title": "Static Source Blocked",
+          "items": [
+            {
+              "prompt": "Alternate Static Source",
+              "expectation": "PULL ON",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Reads high in cruise, low on approach: max 6 MPH, 50 ft (Owner's Manual 7-2).",
+              "type": "ITEM_NOTE"
+            }
+          ]
         }
       ]
     },

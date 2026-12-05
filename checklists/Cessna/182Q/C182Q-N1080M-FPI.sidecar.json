@@ -269,6 +269,7 @@
           "from": "Descent",
           "color": "yellow",
           "lines": [
+            "ATIS, Altimeter => ATIS, Altimeter – Set",
             "Power => Power – As Desired, In Steps",
             "Carb Heat => Carb Heat – As Required",
             "Mixture => Mixture – Enrichen as Reqd",

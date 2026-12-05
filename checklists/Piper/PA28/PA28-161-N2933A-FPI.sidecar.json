@@ -15,9 +15,9 @@
           [
             "COCKPIT",
             "RIGHT WING",
-            "TAIL / LIGHTS",
             "NOSE",
-            "LEFT WING"
+            "LEFT WING",
+            "TAIL / LIGHTS"
           ],
           [
             "START",
@@ -250,6 +250,7 @@
           "from": "Descent",
           "color": "yellow",
           "lines": [
+            "ATIS, Altimeter => ATIS, Altimeter – Set",
             "Throttle => Throttle – 2500 RPM",
             "Airspeed => Airspeed – 126 KIAS Max",
             "Mixture => Mixture – Rich",
@@ -294,7 +295,8 @@
             "Flaps => Flaps – Up",
             "Electric Fuel Pump => Electric Fuel Pump – Off",
             "Carburetor Heat => Carburetor Heat – Off",
-            "Lights, Transponder => Lights, XPDR – Off, STBY",
+            "Strobes, Landing Light => Strobes, Ldg Light – Off",
+            "Transponder => XPDR – VFR",
             "Mixture => Mixture – Lean for Taxi"
           ]
         },
