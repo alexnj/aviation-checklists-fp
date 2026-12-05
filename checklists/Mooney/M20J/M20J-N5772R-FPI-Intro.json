@@ -1830,11 +1830,11 @@
             },
             {
               "prompt": "Flaps",
-              "expectation": "FULL BY BASE",
+              "expectation": "AS REQUIRED (BELOW 115)",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Full by base (below 115 KIAS).",
+              "prompt": "Extend below 115 KIAS (POH). Full flaps for a normal landing (POH).",
               "type": "ITEM_NOTE"
             },
             {

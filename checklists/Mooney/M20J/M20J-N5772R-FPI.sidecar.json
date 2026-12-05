@@ -258,7 +258,7 @@
             "Gear Indicators => Gear Lights + Floor Ind",
             "Mixture => Mixt. – Rich (Best Pwr Mtn)",
             "Propeller => Prop – Full Forward",
-            "Flaps => Flaps – Full by Base",
+            "Flaps => Flaps – Below 115",
             "Seat Backs / Belts => Seat Backs, Belts – Secure",
             "Ram Air => Ram Air – Off",
             "Autopilot => Autopilot – Off",
@@ -304,6 +304,7 @@
             "ELT => ELT – Verify Silent (121.5)",
             "Avionics Master => Avionics, Elec. Switches – Off",
             "Throttle => Throttle – 1000-1200 to Cool",
+            "!Refuel Stop: From 1100",
             "Ignition Switch~1 => Mag Grounding Check",
             "Mixture => Mixture – Idle Cutoff",
             "Ignition Switch~2 => Ignition – Off, Key Out",
@@ -311,8 +312,7 @@
             "FPI: Tach (Hold L Button) => FPI: Tach – Hold L, Record",
             "Master Switch => Master – Off",
             "FPI: Oil Level => Oil – Check, 2 Qt Spare",
-            "FPI: Tach Logbook => Tach Logbook – Entry",
-            "FPI: Squawks => Squawks – ScheduleMaster",
+            "FPI: Tach Logbook => Logbook, Squawks – Entered",
             "FPI: Hangar Doors => Hangar Doors – Lock",
             "!Ramp, Away: Chocks, Ties, Pitot, Plugs, Locks"
           ]

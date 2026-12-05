@@ -1207,7 +1207,7 @@
               "expectation": "FULL FORWARD (HIGH RPM)",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {"prompt": "Flaps", "expectation": "FULL BY BASE", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Flaps", "expectation": "AS REQUIRED (BELOW 115)", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Seat Backs / Belts",
               "expectation": "UPRIGHT / SECURE",
