@@ -4,7 +4,8 @@
       "V Speeds": {
         "style": "table"
       }
-    }
+    },
+    "logo": "../../fpi-logo.png"
   },
   "cards": {
     "N733BE": {
