@@ -48,7 +48,7 @@
       },
       "back": {
         "title": "Flying Particles  N5525V  EMERGENCY AND ABNORMAL",
-        "subtitle": "FLY THE PLANE first. Boxed items are memory items (*** in the checklist). Then confirm with the full checklist.",
+        "subtitle": "FLY THE PLANE first. Boxed items are memory items (★ in the checklist). Then confirm with the full checklist.",
         "columns": [
           [
             "ENGINE FAILURE: TAKEOFF",
@@ -554,7 +554,7 @@
       },
       "back": {
         "title": "Flying Particles  N9658K  EMERGENCY AND ABNORMAL",
-        "subtitle": "FLY THE PLANE first. Boxed items are memory items (*** in the checklist). Then confirm with the full checklist.",
+        "subtitle": "FLY THE PLANE first. Boxed items are memory items (★ in the checklist). Then confirm with the full checklist.",
         "columns": [
           [
             "ENGINE FAILURE: TAKEOFF",
@@ -1005,5 +1005,14 @@
         }
       }
     }
-  }
+  },
+  "memory": [
+    "Engine Fire During Start",
+    "Engine Power Loss During Takeoff",
+    "Engine Power Loss In Flight",
+    "Power Off Landing",
+    "Fire In Flight",
+    "Electric Trim Runaway",
+    "Spin Recovery"
+  ]
 }

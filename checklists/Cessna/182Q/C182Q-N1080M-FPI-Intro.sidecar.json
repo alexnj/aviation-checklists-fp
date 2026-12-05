@@ -6,5 +6,17 @@
       }
     },
     "logo": "../../fpi-logo.png"
-  }
+  },
+  "memory": [
+    "Engine Fire During Start",
+    "Engine Failure During Takeoff Roll",
+    "Engine Failure After Takeoff",
+    "Engine Failure In Flight - Restart",
+    "Forced Landing Without Power",
+    "Engine Fire In Flight",
+    "Electrical Fire In Flight",
+    "Cabin Fire",
+    "Autopilot Malfunction / Trim Runaway (FPI)",
+    "Spin Recovery"
+  ]
 }

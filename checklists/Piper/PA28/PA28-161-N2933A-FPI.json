@@ -14,7 +14,7 @@
           "title": "How To Use",
           "items": [
             {"prompt": "Read-do: read each item, do it, touch the control, say the response. Card: flow, then confirm.", "type": "ITEM_NOTE"},
-            {"prompt": "Start at the \"When\" line. Interrupted? Restart from the first item. *** = memory items.", "type": "ITEM_NOTE"}
+            {"prompt": "Start at the \"When\" line. Interrupted? Restart from the first item. ★ = memory items.", "type": "ITEM_NOTE"}
           ]
         },
         {
@@ -1617,7 +1617,7 @@
       "category": "emergency",
       "checklists": [
         {
-          "title": "*** Engine Fire During Start ***",
+          "title": "Engine Fire During Start",
           "items": [
             {
               "prompt": "MEMORY ITEMS",
@@ -1660,7 +1660,7 @@
           ]
         },
         {
-          "title": "*** Engine Power Loss During Takeoff ***",
+          "title": "Engine Power Loss During Takeoff",
           "items": [
             {
               "prompt": "MEMORY ITEMS",
@@ -1719,7 +1719,7 @@
           ]
         },
         {
-          "title": "*** Engine Power Loss In Flight ***",
+          "title": "Engine Power Loss In Flight",
           "items": [
             {
               "prompt": "MEMORY ITEMS",
@@ -1786,7 +1786,7 @@
           ]
         },
         {
-          "title": "*** Power Off Landing ***",
+          "title": "Power Off Landing",
           "items": [
             {
               "prompt": "Trim",
@@ -1859,7 +1859,7 @@
           ]
         },
         {
-          "title": "*** Fire In Flight ***",
+          "title": "Fire In Flight",
           "items": [
             {
               "prompt": "MEMORY ITEMS",
@@ -1928,7 +1928,7 @@
           ]
         },
         {
-          "title": "*** Electric Trim Runaway ***",
+          "title": "Electric Trim Runaway",
           "items": [
             {
               "prompt": "MEMORY ITEMS",
@@ -1965,7 +1965,7 @@
           ]
         },
         {
-          "title": "*** Spin Recovery ***",
+          "title": "Spin Recovery",
           "items": [
             {
               "prompt": "Intentional spins are prohibited.",

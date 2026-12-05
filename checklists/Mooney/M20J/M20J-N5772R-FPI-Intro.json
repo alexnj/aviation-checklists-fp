@@ -34,7 +34,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "*** marks a memory checklist. FPI marks a club item, not from the POH.",
+              "prompt": "★ marks a memory checklist. FPI marks a club item, not from the POH.",
               "type": "ITEM_NOTE"
             },
             {
@@ -2913,7 +2913,7 @@
       "category": "emergency",
       "checklists": [
         {
-          "title": "*** Engine Fire On Ground ***",
+          "title": "Engine Fire On Ground",
           "items": [
             {
               "prompt": "MEMORY ITEMS",
@@ -2951,7 +2951,7 @@
           ]
         },
         {
-          "title": "*** Engine Failure During Takeoff Roll ***",
+          "title": "Engine Failure During Takeoff Roll",
           "items": [
             {
               "prompt": "MEMORY ITEMS",
@@ -2999,7 +2999,7 @@
           ]
         },
         {
-          "title": "*** Engine Failure After Takeoff ***",
+          "title": "Engine Failure After Takeoff",
           "items": [
             {
               "prompt": "MEMORY ITEMS",
@@ -3108,7 +3108,7 @@
           ]
         },
         {
-          "title": "*** Engine Failure In Flight - Restart ***",
+          "title": "Engine Failure In Flight - Restart",
           "items": [
             {
               "prompt": "MEMORY ITEMS",
@@ -3210,7 +3210,7 @@
           ]
         },
         {
-          "title": "*** Propeller Overspeed ***",
+          "title": "Propeller Overspeed",
           "items": [
             {
               "prompt": "MEMORY ITEMS",
@@ -3256,7 +3256,7 @@
           ]
         },
         {
-          "title": "*** Forced Landing Without Power ***",
+          "title": "Forced Landing Without Power",
           "items": [
             {
               "prompt": "Airspeed",
@@ -3410,7 +3410,7 @@
           ]
         },
         {
-          "title": "*** Engine Fire In Flight ***",
+          "title": "Engine Fire In Flight",
           "items": [
             {
               "prompt": "MEMORY ITEMS",
@@ -3471,7 +3471,7 @@
           ]
         },
         {
-          "title": "*** Electrical / Cabin Fire ***",
+          "title": "Electrical / Cabin Fire",
           "items": [
             {
               "prompt": "MEMORY ITEMS",
@@ -3555,7 +3555,7 @@
           ]
         },
         {
-          "title": "*** Autopilot / Electric Trim Malfunction ***",
+          "title": "Autopilot / Electric Trim Malfunction",
           "items": [
             {
               "prompt": "A/P Malfunction (Steps 1 & 2 Together):",
@@ -3719,7 +3719,7 @@
           ]
         },
         {
-          "title": "*** Spin Recovery ***",
+          "title": "Spin Recovery",
           "items": [
             {
               "prompt": "Intentional spins are prohibited. Up to 2,000 feet of altitude may be lost in a one-turn spin and recovery.",
