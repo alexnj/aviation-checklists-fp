@@ -939,6 +939,11 @@
               "expectation": "ON",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {
+              "prompt": "Lineup",
+              "expectation": "CHECK RWY, HDG, SIGNS",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
             {"prompt": "PRE TAKEOFF COMPLETE", "type": "ITEM_TITLE"}
           ]
         },
@@ -1989,7 +1994,7 @@
             },
             {
               "prompt": "T-Handle",
-              "expectation": "PULL 12-20 IN, REPEAT",
+              "expectation": "PULL 12-20 IN, REPEAT UNTIL DOWN OR RESISTANCE FELT",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -2237,7 +2242,11 @@
               "expectation": "2700 RPM (FULL FORWARD)",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {"prompt": "Fuel Pressure", "expectation": "IN GREEN", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {
+              "prompt": "Fuel Pressure",
+              "expectation": "IN GREEN, ELSE BOOST",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
             {
               "prompt": "Boost Pump",
               "expectation": "ON (IF NO FUEL PRESSURE)",
@@ -2748,7 +2757,7 @@
             },
             {
               "prompt": "Control Wheel",
-              "expectation": "BRISKLY FWD OF NEUTRAL",
+              "expectation": "FORWARD OF NEUTRAL, BRISKLY (MORE FORWARD IF ROTATION DOES NOT STOP)",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
