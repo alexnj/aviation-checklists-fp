@@ -379,7 +379,15 @@
         {
           "title": "Before Start",
           "items": [
-            {"prompt": "When: preflight done, passengers aboard and briefed.", "type": "ITEM_NOTE"},
+            {
+              "prompt": "When: preflight done, passengers aboard.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Passenger Briefing",
+              "expectation": "GIVEN",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
             {
               "prompt": "Brakes",
               "expectation": "SET",
@@ -609,6 +617,11 @@
             {"prompt": "Brakes", "expectation": "TESTED", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "Steering", "expectation": "TESTED", "type": "ITEM_CHALLENGE_RESPONSE"},
             {"prompt": "Flight Instruments", "expectation": "CORRECT IN TURNS", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {
+              "prompt": "Taxi Briefing",
+              "expectation": "BRIEFED ALOUD",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
             {"prompt": "BEFORE TAXI COMPLETE", "type": "ITEM_TITLE"}
           ]
         },
@@ -702,7 +715,7 @@
             },
             {
               "prompt": "Mixture",
-              "expectation": "FULL RICH",
+              "expectation": "RICH (BEST PWR MTN)",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -998,7 +1011,7 @@
             },
             {
               "prompt": "Mixture",
-              "expectation": "RICH (BEST PWR - MTN)",
+              "expectation": "RICH (BEST PWR MTN)",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -1364,6 +1377,22 @@
           ]
         },
         {
+          "title": "High Oil Temperature",
+          "items": [
+            {"prompt": "Oil Pressure", "expectation": "WATCH FOR DROP", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {
+              "prompt": "Power",
+              "expectation": "REDUCE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Landing",
+              "expectation": "NEAREST AIRPORT",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            }
+          ]
+        },
+        {
           "title": "Loss of Fuel Pressure",
           "items": [
             {
@@ -1379,22 +1408,6 @@
             {
               "prompt": "Not Resolved",
               "expectation": "LAND ASAP",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            }
-          ]
-        },
-        {
-          "title": "High Oil Temperature",
-          "items": [
-            {"prompt": "Oil Pressure", "expectation": "WATCH FOR DROP", "type": "ITEM_CHALLENGE_RESPONSE"},
-            {
-              "prompt": "Power",
-              "expectation": "REDUCE",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Landing",
-              "expectation": "NEAREST AIRPORT",
               "type": "ITEM_CHALLENGE_RESPONSE"
             }
           ]

@@ -395,7 +395,16 @@
           "title": "Before Start",
           "items": [
             {
-              "prompt": "When: preflight done, passengers aboard and briefed.",
+              "prompt": "When: preflight done, passengers aboard.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Passenger Briefing",
+              "expectation": "GIVEN",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Brief belts and harnesses (14 CFR 91.107), doors and exits, and the fire extinguisher.",
               "type": "ITEM_NOTE"
             },
             {
@@ -616,6 +625,10 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
+              "prompt": "Brief aloud: taxi route, hot spots, hold short points and any runway crossings.",
+              "type": "ITEM_NOTE"
+            },
+            {
               "prompt": "BEFORE TAXI COMPLETE",
               "type": "ITEM_TITLE"
             }
@@ -640,7 +653,7 @@
             },
             {
               "prompt": "Mixture",
-              "expectation": "RICH",
+              "expectation": "RICH (BEST PWR MTN)",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -724,7 +737,7 @@
             },
             {
               "prompt": "Mixture",
-              "expectation": "RICH (LEAN ABOVE 3000 FT)",
+              "expectation": "RICH (BEST PWR MTN)",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -1072,7 +1085,7 @@
             },
             {
               "prompt": "Mixture",
-              "expectation": "RICH",
+              "expectation": "RICH (BEST PWR MTN)",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -1548,6 +1561,59 @@
       "category": "emergency",
       "checklists": [
         {
+          "title": "*** Engine Fire During Start ***",
+          "items": [
+            {
+              "prompt": "MEMORY ITEMS",
+              "type": "ITEM_TITLE"
+            },
+            {
+              "prompt": "Cranking",
+              "expectation": "CONTINUE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "If It Starts",
+              "expectation": "1700 RPM, FEW MIN",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "If Not Started",
+              "expectation": "THROTTLE FULL OPEN",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Mixture",
+              "expectation": "IDLE CUTOFF",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Cranking",
+              "expectation": "CONTINUE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Fire Extinguisher",
+              "expectation": "OBTAIN",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Master, Ignition, Fuel",
+              "expectation": "OFF",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Airplane",
+              "expectation": "EVACUATE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "The aim is to draw flames and fuel into the engine.",
+              "type": "ITEM_NOTE"
+            }
+          ]
+        },
+        {
           "title": "*** Engine Failure During Takeoff Roll ***",
           "items": [
             {
@@ -1809,59 +1875,6 @@
           ]
         },
         {
-          "title": "*** Engine Fire During Start ***",
-          "items": [
-            {
-              "prompt": "MEMORY ITEMS",
-              "type": "ITEM_TITLE"
-            },
-            {
-              "prompt": "Cranking",
-              "expectation": "CONTINUE",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "If It Starts",
-              "expectation": "1700 RPM, FEW MIN",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "If Not Started",
-              "expectation": "THROTTLE FULL OPEN",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Mixture",
-              "expectation": "IDLE CUTOFF",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Cranking",
-              "expectation": "CONTINUE",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Fire Extinguisher",
-              "expectation": "OBTAIN",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Master, Ignition, Fuel",
-              "expectation": "OFF",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Airplane",
-              "expectation": "EVACUATE",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "The aim is to draw flames and fuel into the engine.",
-              "type": "ITEM_NOTE"
-            }
-          ]
-        },
-        {
           "title": "*** Engine Fire In Flight ***",
           "items": [
             {
@@ -1934,6 +1947,43 @@
             {
               "prompt": "Power needed: master ON, check breakers (do not reset), switch equipment on one at a time.",
               "type": "ITEM_NOTE"
+            }
+          ]
+        },
+        {
+          "title": "*** Cabin Fire ***",
+          "items": [
+            {
+              "prompt": "MEMORY ITEMS",
+              "type": "ITEM_TITLE"
+            },
+            {
+              "prompt": "Master Switch",
+              "expectation": "OFF",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Vents, Cabin Air, Heat",
+              "expectation": "CLOSED",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Fire Extinguisher",
+              "expectation": "ACTIVATE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "CONFIRM, THEN CONTINUE",
+              "type": "ITEM_TITLE"
+            },
+            {
+              "prompt": "After discharging an extinguisher in a closed cabin, ventilate the cabin (POH).",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Landing",
+              "expectation": "AS SOON AS POSSIBLE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
             }
           ]
         },

@@ -446,11 +446,20 @@
           "title": "Before Start",
           "items": [
             {
-              "prompt": "When: preflight done, passengers aboard and briefed.",
+              "prompt": "When: preflight done, passengers aboard.",
               "type": "ITEM_NOTE"
             },
             {
               "prompt": "FLOW BY ZONE: grouped by where your hand goes. Cabin (seat, belts), left switch panel (avionics, ignition), floor and pedestal (brakes, cowl flaps, fuel selector), engine controls (mixture, propeller, carb heat, throttle), then master and start. Do the flow, then confirm with the checklist.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Passenger Briefing",
+              "expectation": "GIVEN",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Brief belts and harnesses (14 CFR 91.107), doors and exits, and the fire extinguisher.",
               "type": "ITEM_NOTE"
             },
             {
@@ -761,6 +770,15 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
+              "prompt": "Taxi Briefing",
+              "expectation": "BRIEFED ALOUD",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Brief aloud: taxi route, hot spots, hold short points and any runway crossings.",
+              "type": "ITEM_NOTE"
+            },
+            {
               "prompt": "BEFORE TAXI COMPLETE",
               "type": "ITEM_TITLE"
             }
@@ -800,7 +818,7 @@
             },
             {
               "prompt": "Mixture",
-              "expectation": "BEST POWER",
+              "expectation": "RICH (BEST PWR MTN)",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -931,7 +949,7 @@
             },
             {
               "prompt": "Mixture",
-              "expectation": "BEST POWER",
+              "expectation": "RICH (BEST PWR MTN)",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -1438,7 +1456,7 @@
             },
             {
               "prompt": "Mixture",
-              "expectation": "BEST POWER",
+              "expectation": "RICH (BEST PWR MTN)",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -1761,6 +1779,11 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
+              "prompt": "Oil Level",
+              "expectation": "CHECK, 2 QT SPARE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
               "prompt": "Club practice for a C182. LEFT or RIGHT prevents cross-feeding during refueling and lets you fill the tanks fully (OM, Checkmate). Return it to BOTH at the next preflight. Use self-service fuel when available. The logbook has two credit cards: one for Five Rivers FBO at Livermore and one for fueling away from Livermore. Mark the card you used.",
               "type": "ITEM_NOTE"
             },
@@ -2004,102 +2027,6 @@
           ]
         },
         {
-          "title": "Autopilot Malfunction #",
-          "items": [
-            {
-              "prompt": "The autopilot is an S-TEC System 40/50 family unit (handbook on board). Its controller has ON/OFF, ALT, NAV and APR buttons and the HDG/STB knob, with no REV button. The panel also has an AP toggle (with a test position) at the far left. The red button on the left side of the pilot's yoke is the autopilot disconnect.",
-              "type": "ITEM_NOTE"
-            },
-            {
-              "prompt": "Control Wheel",
-              "expectation": "HOLD FIRMLY",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Controller",
-              "expectation": "ON/OFF BUTTON",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Panel AP Switch",
-              "expectation": "OFF",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "If Still Engaged",
-              "expectation": "A/P BREAKER OUT",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Trim",
-              "expectation": "CHECK, RETRIM",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Hand Fly",
-              "expectation": "CONTINUE",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            }
-          ]
-        },
-        {
-          "title": "Vacuum Failure #",
-          "items": [
-            {
-              "prompt": "Engine-driven vacuum pumps feed the six-pack gyros. N100FP has an electric alternate vacuum pump. Its switch is the AUX INST AIR toggle (ON/OFF) on the panel, just below and left of the pilot's yoke panel entry. A VACUUM light is also on the far-left annunciator column, but its trigger is not described in the manuals on hand.",
-              "type": "ITEM_NOTE"
-            },
-            {
-              "prompt": "Suction Gauge",
-              "expectation": "LOW OR ZERO",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "AUX INST AIR Switch",
-              "expectation": "ON",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Suction Gauge",
-              "expectation": "CHECK 4.6-5.4",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Attitude, Heading",
-              "expectation": "CROSS-CHECK",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Until suction reads normal, treat the attitude indicator and heading indicator as unreliable. Fly by the other instruments and the horizon, and land at the nearest suitable airport if suction does not recover.",
-              "type": "ITEM_NOTE"
-            }
-          ]
-        },
-        {
-          "title": "Static Source Blocked",
-          "items": [
-            {
-              "prompt": "Alternate Static Source",
-              "expectation": "PULL ON",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Reads high in climb and cruise, low on approach: at most 6 MPH and 50 ft (Owner's Manual 7-2).",
-              "type": "ITEM_NOTE"
-            },
-            {
-              "prompt": "Fly the normal approach speeds: the low reading gives a little extra margin.",
-              "type": "ITEM_NOTE"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "title": "Emergency Procedures",
-      "category": "emergency",
-      "checklists": [
-        {
           "title": "Alternator and Main Battery Failure #",
           "items": [
             {
@@ -2156,51 +2083,141 @@
           ]
         },
         {
-          "title": "Inadvertent Icing",
+          "title": "Vacuum Failure #",
           "items": [
             {
-              "prompt": "Pitot Heat",
+              "prompt": "Engine-driven vacuum pumps feed the six-pack gyros. N100FP has an electric alternate vacuum pump. Its switch is the AUX INST AIR toggle (ON/OFF) on the panel, just below and left of the pilot's yoke panel entry. A VACUUM light is also on the far-left annunciator column, but its trigger is not described in the manuals on hand.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Suction Gauge",
+              "expectation": "LOW OR ZERO",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "AUX INST AIR Switch",
               "expectation": "ON",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Alt or Heading",
-              "expectation": "WARMER AIR",
+              "prompt": "Suction Gauge",
+              "expectation": "CHECK 4.6-5.4",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Cabin Heat, Defroster",
-              "expectation": "MAX",
+              "prompt": "Attitude, Heading",
+              "expectation": "CROSS-CHECK",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Propeller RPM",
-              "expectation": "INCREASE",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Carb Heat",
-              "expectation": "AS REQUIRED",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Flaps",
-              "expectation": "RETRACTED",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Nearest Airport",
-              "expectation": "LAND",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Approach",
-              "expectation": "90-100 MPH",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Expect a higher stall speed with 1/4 in or more of ice on the leading edges. Flap extension can reduce elevator effectiveness with tail ice (OM).",
+              "prompt": "Until suction reads normal, treat the attitude indicator and heading indicator as unreliable. Fly by the other instruments and the horizon, and land at the nearest suitable airport if suction does not recover.",
               "type": "ITEM_NOTE"
+            }
+          ]
+        },
+        {
+          "title": "Static Source Blocked",
+          "items": [
+            {
+              "prompt": "Alternate Static Source",
+              "expectation": "PULL ON",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Reads high in climb and cruise, low on approach: at most 6 MPH and 50 ft (Owner's Manual 7-2).",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Fly the normal approach speeds: the low reading gives a little extra margin.",
+              "type": "ITEM_NOTE"
+            }
+          ]
+        },
+        {
+          "title": "Autopilot Malfunction #",
+          "items": [
+            {
+              "prompt": "The autopilot is an S-TEC System 40/50 family unit (handbook on board). Its controller has ON/OFF, ALT, NAV and APR buttons and the HDG/STB knob, with no REV button. The panel also has an AP toggle (with a test position) at the far left. The red button on the left side of the pilot's yoke is the autopilot disconnect.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Control Wheel",
+              "expectation": "HOLD FIRMLY",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Controller",
+              "expectation": "ON/OFF BUTTON",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Panel AP Switch",
+              "expectation": "OFF",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "If Still Engaged",
+              "expectation": "A/P BREAKER OUT",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Trim",
+              "expectation": "CHECK, RETRIM",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Hand Fly",
+              "expectation": "CONTINUE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Emergency Procedures",
+      "category": "emergency",
+      "checklists": [
+        {
+          "title": "*** Engine Fire During Start ***",
+          "items": [
+            {
+              "prompt": "MEMORY ITEMS",
+              "type": "ITEM_TITLE"
+            },
+            {
+              "prompt": "Cranking",
+              "expectation": "CONTINUE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "The goal is to suck the flames and fuel through the carburetor into the engine (OM).",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "If It Starts",
+              "expectation": "RUN 1700 RPM, FEW MIN",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "If Not Started",
+              "expectation": "KEEP CRANKING",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "To Extinguish: Cranking",
+              "expectation": "STOP",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Master, Ignition, Fuel",
+              "expectation": "OFF",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Flames",
+              "expectation": "SMOTHER, EXTINGUISHER",
+              "type": "ITEM_CHALLENGE_RESPONSE"
             }
           ]
         },
@@ -2501,49 +2518,6 @@
           ]
         },
         {
-          "title": "*** Engine Fire During Start ***",
-          "items": [
-            {
-              "prompt": "MEMORY ITEMS",
-              "type": "ITEM_TITLE"
-            },
-            {
-              "prompt": "Cranking",
-              "expectation": "CONTINUE",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "The goal is to suck the flames and fuel through the carburetor into the engine (OM).",
-              "type": "ITEM_NOTE"
-            },
-            {
-              "prompt": "If It Starts",
-              "expectation": "RUN 1700 RPM, FEW MIN",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "If Not Started",
-              "expectation": "KEEP CRANKING",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "To Extinguish: Cranking",
-              "expectation": "STOP",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Master, Ignition, Fuel",
-              "expectation": "OFF",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Flames",
-              "expectation": "SMOTHER, EXTINGUISHER",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            }
-          ]
-        },
-        {
           "title": "*** Electrical Fire In Flight ***",
           "items": [
             {
@@ -2572,6 +2546,55 @@
             },
             {
               "prompt": "If the fire is out and you need power: master ON, check for the faulty circuit breaker (do not reset), then switch radios and equipment on one at a time with a pause after each. Open the vents only when the fire is certainly out.",
+              "type": "ITEM_NOTE"
+            }
+          ]
+        },
+        {
+          "title": "Inadvertent Icing",
+          "items": [
+            {
+              "prompt": "Pitot Heat",
+              "expectation": "ON",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Alt or Heading",
+              "expectation": "WARMER AIR",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Cabin Heat, Defroster",
+              "expectation": "MAX",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Propeller RPM",
+              "expectation": "INCREASE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Carb Heat",
+              "expectation": "AS REQUIRED",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Flaps",
+              "expectation": "RETRACTED",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Nearest Airport",
+              "expectation": "LAND",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Approach",
+              "expectation": "90-100 MPH",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Expect a higher stall speed with 1/4 in or more of ice on the leading edges. Flap extension can reduce elevator effectiveness with tail ice (OM).",
               "type": "ITEM_NOTE"
             }
           ]

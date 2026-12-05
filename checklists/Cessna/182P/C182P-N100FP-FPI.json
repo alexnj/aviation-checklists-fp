@@ -359,7 +359,15 @@
         {
           "title": "Before Start",
           "items": [
-            {"prompt": "When: preflight done, passengers aboard and briefed.", "type": "ITEM_NOTE"},
+            {
+              "prompt": "When: preflight done, passengers aboard.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Passenger Briefing",
+              "expectation": "GIVEN",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
             {
               "prompt": "Seats, Belts, Harness",
               "expectation": "ADJUST, LOCK",
@@ -612,6 +620,11 @@
               "expectation": "CHECK ON TAXI",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {
+              "prompt": "Taxi Briefing",
+              "expectation": "BRIEFED ALOUD",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
             {"prompt": "BEFORE TAXI COMPLETE", "type": "ITEM_TITLE"}
           ]
         },
@@ -646,7 +659,7 @@
             },
             {
               "prompt": "Mixture",
-              "expectation": "BEST POWER",
+              "expectation": "RICH (BEST PWR MTN)",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -743,7 +756,7 @@
             },
             {
               "prompt": "Mixture",
-              "expectation": "BEST POWER",
+              "expectation": "RICH (BEST PWR MTN)",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -1156,7 +1169,7 @@
             },
             {
               "prompt": "Mixture",
-              "expectation": "BEST POWER",
+              "expectation": "RICH (BEST PWR MTN)",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {"prompt": "Propeller", "expectation": "HIGH RPM (FULL IN)", "type": "ITEM_CHALLENGE_RESPONSE"},
@@ -1435,6 +1448,11 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
+              "prompt": "Oil Level",
+              "expectation": "CHECK, 2 QT SPARE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
               "prompt": "Chocks, Tie-Downs",
               "expectation": "INSTALL",
               "type": "ITEM_CHALLENGE_RESPONSE"
@@ -1660,103 +1678,6 @@
           ]
         },
         {
-          "title": "Autopilot Malfunction",
-          "items": [
-            {
-              "prompt": "S-TEC System 40/50, no REV button. Red AP disconnect on the left of the pilot's yoke. Panel AP toggle at far left.",
-              "type": "ITEM_NOTE"
-            },
-            {
-              "prompt": "Control Wheel",
-              "expectation": "HOLD FIRMLY",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "AP Disconnect (Yoke)",
-              "expectation": "PRESS",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Controller",
-              "expectation": "ON/OFF BUTTON",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Panel AP Switch",
-              "expectation": "OFF",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "If Still Engaged",
-              "expectation": "A/P BREAKER OUT",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Trim",
-              "expectation": "CHECK, RETRIM",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Hand Fly",
-              "expectation": "CONTINUE",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            }
-          ]
-        },
-        {
-          "title": "Vacuum Failure",
-          "items": [
-            {
-              "prompt": "AUX INST AIR: panel toggle below and left of the pilot's yoke panel entry.",
-              "type": "ITEM_NOTE"
-            },
-            {
-              "prompt": "Suction Gauge",
-              "expectation": "LOW OR ZERO",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "AUX INST AIR Switch",
-              "expectation": "ON",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Suction Gauge",
-              "expectation": "CHECK 4.6-5.4",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Attitude, Heading",
-              "expectation": "CROSS-CHECK",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Treat attitude and heading indicators as unreliable until suction is normal.",
-              "type": "ITEM_NOTE"
-            }
-          ]
-        },
-        {
-          "title": "Static Source Blocked",
-          "items": [
-            {
-              "prompt": "Alternate Static Source",
-              "expectation": "PULL ON",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Reads high in cruise, low on approach: max 6 MPH, 50 ft (Owner's Manual 7-2).",
-              "type": "ITEM_NOTE"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "title": "Emergency Procedures",
-      "category": "emergency",
-      "checklists": [
-        {
           "title": "Alternator and Main Battery Failure",
           "items": [
             {
@@ -1809,51 +1730,138 @@
           ]
         },
         {
-          "title": "Inadvertent Icing",
+          "title": "Vacuum Failure",
           "items": [
             {
-              "prompt": "Pitot Heat",
+              "prompt": "AUX INST AIR: panel toggle below and left of the pilot's yoke panel entry.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Suction Gauge",
+              "expectation": "LOW OR ZERO",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "AUX INST AIR Switch",
               "expectation": "ON",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Alt or Heading",
-              "expectation": "WARMER AIR",
+              "prompt": "Suction Gauge",
+              "expectation": "CHECK 4.6-5.4",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Cabin Heat, Defroster",
-              "expectation": "MAX",
+              "prompt": "Attitude, Heading",
+              "expectation": "CROSS-CHECK",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Propeller RPM",
-              "expectation": "INCREASE",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Carb Heat",
-              "expectation": "AS REQUIRED",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Flaps",
-              "expectation": "RETRACTED",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Nearest Airport",
-              "expectation": "LAND",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Approach",
-              "expectation": "90-100 MPH",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Ice raises stall speed. Flaps can reduce elevator effectiveness with tail ice.",
+              "prompt": "Treat attitude and heading indicators as unreliable until suction is normal.",
               "type": "ITEM_NOTE"
+            }
+          ]
+        },
+        {
+          "title": "Static Source Blocked",
+          "items": [
+            {
+              "prompt": "Alternate Static Source",
+              "expectation": "PULL ON",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Reads high in cruise, low on approach: max 6 MPH, 50 ft (Owner's Manual 7-2).",
+              "type": "ITEM_NOTE"
+            }
+          ]
+        },
+        {
+          "title": "Autopilot Malfunction",
+          "items": [
+            {
+              "prompt": "S-TEC System 40/50, no REV button. Red AP disconnect on the left of the pilot's yoke. Panel AP toggle at far left.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Control Wheel",
+              "expectation": "HOLD FIRMLY",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "AP Disconnect (Yoke)",
+              "expectation": "PRESS",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Controller",
+              "expectation": "ON/OFF BUTTON",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Panel AP Switch",
+              "expectation": "OFF",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "If Still Engaged",
+              "expectation": "A/P BREAKER OUT",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Trim",
+              "expectation": "CHECK, RETRIM",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Hand Fly",
+              "expectation": "CONTINUE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Emergency Procedures",
+      "category": "emergency",
+      "checklists": [
+        {
+          "title": "*** Engine Fire During Start ***",
+          "items": [
+            {
+              "prompt": "MEMORY ITEMS",
+              "type": "ITEM_TITLE"
+            },
+            {
+              "prompt": "Cranking",
+              "expectation": "CONTINUE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "If It Starts",
+              "expectation": "RUN 1700 RPM, FEW MIN",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "If Not Started",
+              "expectation": "KEEP CRANKING",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "To Extinguish: Cranking",
+              "expectation": "STOP",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Master, Ignition, Fuel",
+              "expectation": "OFF",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Flames",
+              "expectation": "SMOTHER, EXTINGUISHER",
+              "type": "ITEM_CHALLENGE_RESPONSE"
             }
           ]
         },
@@ -2142,45 +2150,6 @@
           ]
         },
         {
-          "title": "*** Engine Fire During Start ***",
-          "items": [
-            {
-              "prompt": "MEMORY ITEMS",
-              "type": "ITEM_TITLE"
-            },
-            {
-              "prompt": "Cranking",
-              "expectation": "CONTINUE",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "If It Starts",
-              "expectation": "RUN 1700 RPM, FEW MIN",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "If Not Started",
-              "expectation": "KEEP CRANKING",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "To Extinguish: Cranking",
-              "expectation": "STOP",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Master, Ignition, Fuel",
-              "expectation": "OFF",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Flames",
-              "expectation": "SMOTHER, EXTINGUISHER",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            }
-          ]
-        },
-        {
           "title": "*** Electrical Fire In Flight ***",
           "items": [
             {
@@ -2209,6 +2178,55 @@
             },
             {
               "prompt": "Fire out and power needed: master ON, find the tripped breaker (do not reset), add equipment one at a time.",
+              "type": "ITEM_NOTE"
+            }
+          ]
+        },
+        {
+          "title": "Inadvertent Icing",
+          "items": [
+            {
+              "prompt": "Pitot Heat",
+              "expectation": "ON",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Alt or Heading",
+              "expectation": "WARMER AIR",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Cabin Heat, Defroster",
+              "expectation": "MAX",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Propeller RPM",
+              "expectation": "INCREASE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Carb Heat",
+              "expectation": "AS REQUIRED",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Flaps",
+              "expectation": "RETRACTED",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Nearest Airport",
+              "expectation": "LAND",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Approach",
+              "expectation": "90-100 MPH",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Ice raises stall speed. Flaps can reduce elevator effectiveness with tail ice.",
               "type": "ITEM_NOTE"
             }
           ]

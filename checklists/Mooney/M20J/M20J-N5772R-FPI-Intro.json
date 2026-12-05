@@ -511,7 +511,7 @@
           "title": "Before Start",
           "items": [
             {
-              "prompt": "When: preflight done, passengers aboard and briefed.",
+              "prompt": "When: preflight done, passengers aboard.",
               "type": "ITEM_NOTE"
             },
             {
@@ -519,9 +519,13 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Passenger Briefing (SAFETY)",
+              "prompt": "Passenger Briefing",
               "expectation": "GIVEN (BELTS, DOOR, EXITS)",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Brief belts and harnesses (14 CFR 91.107), doors and exits, and the fire extinguisher.",
+              "type": "ITEM_NOTE"
             },
             {
               "prompt": "Seats & Seat Belts/Harnesses",
@@ -890,6 +894,15 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
+              "prompt": "Taxi Briefing",
+              "expectation": "BRIEFED ALOUD",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Brief aloud: taxi route, hot spots, hold short points and any runway crossings.",
+              "type": "ITEM_NOTE"
+            },
+            {
               "prompt": "BEFORE TAXI COMPLETE",
               "type": "ITEM_TITLE"
             }
@@ -937,7 +950,7 @@
             },
             {
               "prompt": "Mixture",
-              "expectation": "RICH",
+              "expectation": "RICH (BEST PWR MTN)",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -1534,7 +1547,7 @@
             },
             {
               "prompt": "Mixture",
-              "expectation": "FULL RICH",
+              "expectation": "RICH (BEST PWR MTN)",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -1833,6 +1846,20 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
+              "prompt": "Refuel If Required",
+              "expectation": "IF OVER 1 TACH HR",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Club rule: refuel after flight if more than 1 tach hour since the last fill (Owner-Operator Information Sheet).",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Oil Level",
+              "expectation": "CHECK, 2 QT SPARE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
               "prompt": "FPI: In LVK Hangar - Nothing Further",
               "type": "ITEM_TITLE"
             },
@@ -2005,68 +2032,6 @@
       "category": "abnormal",
       "checklists": [
         {
-          "title": "Failure of Landing Gear to Extend Electrically",
-          "items": [
-            {
-              "prompt": "Airspeed",
-              "expectation": "REDUCE TO 132 KIAS OR LESS",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "An electric gear failure is a real, not-uncommon Mooney event, and the manual extension sequence (12-20 inch pulls, repeated) is physical and can be fumbled under stress. Mentally prepare.",
-              "type": "ITEM_NOTE"
-            },
-            {
-              "prompt": "Gear Actuator Circuit Breaker",
-              "expectation": "PULL",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {"prompt": "Landing Gear Switch", "expectation": "DOWN", "type": "ITEM_CHALLENGE_RESPONSE"},
-            {
-              "prompt": "Manual Gear Extension Mechanism",
-              "expectation": "LATCH FORWARD/LEVER BACK",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Do not operate the landing gear electrically with the manual extension system engaged.",
-              "type": "ITEM_WARNING"
-            },
-            {
-              "prompt": "Slowly pull T-Handle 1-2 inches to rotate clutch mechanism and allow it to engage drive shaft",
-              "type": "ITEM_NOTE"
-            },
-            {
-              "prompt": "Pull Extension T-Handle",
-              "expectation": "PULL 12-20 INCHES & RETURN, REPEAT UNTIL GEAR DOWN & LOCKED (STOP WHEN RESISTANCE IS FELT)",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Gear Down Lights",
-              "expectation": "VERIFY GEAR DOWN LIGHT ON",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Floor Indicator",
-              "expectation": "VERIFY VISUAL ALIGNMENT",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Manual Extension Lever",
-              "expectation": "RETURN TO NORMAL POSITION & SECURE WITH LATCH",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Gear Actuator Circuit Breaker",
-              "expectation": "RESET",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Malfunction of the landing gear requires maintenance inspection and repair before the electrical system is used.",
-              "type": "ITEM_NOTE"
-            }
-          ]
-        },
-        {
           "title": "Failure to Retract Landing Gear Electrically",
           "items": [
             {
@@ -2093,11 +2058,7 @@
               "expectation": "RESET 'GEAR RELAYS' CIRCUIT BREAKER",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "Landing Gear Switch",
-              "expectation": "DOWN",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
+            {"prompt": "Landing Gear Switch", "expectation": "DOWN", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Check AIRSPEED safety switch as soon as practicable",
               "expectation": "CHECK",
@@ -2158,6 +2119,21 @@
           ]
         },
         {
+          "title": "Low Oil Pressure",
+          "items": [
+            {
+              "prompt": "Oil Temperature & Pressure",
+              "expectation": "MONITOR",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Oil Pressure Below 25 PSI",
+              "expectation": "EXPECT ENGINE FAILURE - PROCEED TO FORCED LANDING WITHOUT POWER",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            }
+          ]
+        },
+        {
           "title": "High Cylinder Head Temperature",
           "items": [
             {
@@ -2212,21 +2188,6 @@
           ]
         },
         {
-          "title": "Low Oil Pressure",
-          "items": [
-            {
-              "prompt": "Oil Temperature & Pressure",
-              "expectation": "MONITOR",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Oil Pressure Below 25 PSI",
-              "expectation": "EXPECT ENGINE FAILURE - PROCEED TO FORCED LANDING WITHOUT POWER",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            }
-          ]
-        },
-        {
           "title": "Engine Driven Fuel Pump Failure",
           "items": [
             {
@@ -2261,44 +2222,6 @@
           ]
         },
         {
-          "title": "*** Propeller Overspeed ***",
-          "items": [
-            {
-              "prompt": "MEMORY ITEMS",
-              "type": "ITEM_TITLE"
-            },
-            {
-              "prompt": "Throttle",
-              "expectation": "RETARD",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Oil Pressure",
-              "expectation": "IN GREEN",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Propeller",
-              "expectation": "DECREASE (SET IF ANY CONTROL AVAILABLE)",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "CONFIRM, THEN CONTINUE",
-              "type": "ITEM_TITLE"
-            },
-            {
-              "prompt": "Airspeed",
-              "expectation": "REDUCE",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Throttle",
-              "expectation": "AS REQUIRED TO MAINTAIN RPM BELOW 2700",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            }
-          ]
-        },
-        {
           "title": "Low Fuel Flow",
           "items": [
             {
@@ -2320,6 +2243,87 @@
               "prompt": "Landing",
               "expectation": "AS SOON AS PRACTICABLE IF CONDITION PERSISTS",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            }
+          ]
+        },
+        {
+          "title": "Alternator Failure / High Voltage",
+          "items": [
+            {
+              "prompt": "Volts Warning Light",
+              "expectation": "VERIFY STEADY (ILLUMINATED)",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Radio / Avionics Master",
+              "expectation": "OFF",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Master Switch (ALT & BAT)",
+              "expectation": "OFF, THEN ON",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "If Light Remains ON:",
+              "type": "ITEM_TITLE"
+            },
+            {
+              "prompt": "Alternator Field Circuit Breaker",
+              "expectation": "PULL",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Nonessential Electrical",
+              "expectation": "OFF",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Landing",
+              "expectation": "AS SOON AS PRACTICABLE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            }
+          ]
+        },
+        {
+          "title": "Alternator Low Voltage (Flashing Light)",
+          "items": [
+            {
+              "prompt": "Volts Warning Light",
+              "expectation": "FLASHING (LOW VOLTAGE)",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Alternator Field Circuit Breaker",
+              "expectation": "RESET ONCE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "If Warning Light Still Flashing:",
+              "type": "ITEM_TITLE"
+            },
+            {
+              "prompt": "Alternator Field Circuit Breaker",
+              "expectation": "PULL",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Non-Essential Electrical Equipment",
+              "expectation": "OFF",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Landing",
+              "expectation": "AS SOON AS PRACTICABLE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "A tripped main alternator circuit breaker can only be caused by a shorted alternator circuit and cannot be corrected by resetting the breaker. Verify by attempting to reset it no more than once. If that fails, pull the alternator field breaker, turn off all non-essential electrical equipment and terminate the flight as soon as practical.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Battery power could be depleted within 10 to 15 minutes, depending on load.",
+              "type": "ITEM_NOTE"
             }
           ]
         },
@@ -2380,34 +2384,67 @@
           ]
         },
         {
-          "title": "Inadvertent Icing",
+          "title": "Failure of Landing Gear to Extend Electrically",
           "items": [
             {
-              "prompt": "Do not operate in known icing conditions.",
+              "prompt": "Airspeed",
+              "expectation": "REDUCE TO 132 KIAS OR LESS",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "An electric gear failure is a real, not-uncommon Mooney event, and the manual extension sequence (12-20 inch pulls, repeated) is physical and can be fumbled under stress. Mentally prepare.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Gear Actuator Circuit Breaker",
+              "expectation": "PULL",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Landing Gear Switch",
+              "expectation": "DOWN",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Manual Gear Extension Mechanism",
+              "expectation": "LATCH FORWARD/LEVER BACK",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Do not operate the landing gear electrically with the manual extension system engaged.",
               "type": "ITEM_WARNING"
             },
             {
-              "prompt": "Ram Air",
-              "expectation": "OFF (DO NOT TURN ON AGAIN IN CLEAR AIR UNTIL ALL ICE & SNOW HAS MELTED)",
+              "prompt": "Slowly pull T-Handle 1-2 inches to rotate clutch mechanism and allow it to engage drive shaft",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Pull Extension T-Handle",
+              "expectation": "PULL 12-20 INCHES & RETURN, REPEAT UNTIL GEAR DOWN & LOCKED (STOP WHEN RESISTANCE IS FELT)",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Pitot Heat",
-              "expectation": "ON",
+              "prompt": "Gear Down Lights",
+              "expectation": "VERIFY GEAR DOWN LIGHT ON",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Alternate Static Source",
-              "expectation": "ON",
+              "prompt": "Floor Indicator",
+              "expectation": "VERIFY VISUAL ALIGNMENT",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Cabin Heat",
-              "expectation": "OFF UNTIL ENGINE OPERATION IS NORMAL",
+              "prompt": "Manual Extension Lever",
+              "expectation": "RETURN TO NORMAL POSITION & SECURE WITH LATCH",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Avoid further icing conditions.",
+              "prompt": "Gear Actuator Circuit Breaker",
+              "expectation": "RESET",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Malfunction of the landing gear requires maintenance inspection and repair before the electrical system is used.",
               "type": "ITEM_NOTE"
             }
           ]
@@ -2418,6 +2455,40 @@
       "title": "Emergency Procedures",
       "category": "emergency",
       "checklists": [
+        {
+          "title": "*** Engine Fire On Ground ***",
+          "items": [
+            {
+              "prompt": "MEMORY ITEMS",
+              "type": "ITEM_TITLE"
+            },
+            {
+              "prompt": "Mixture",
+              "expectation": "IDLE CUTOFF (FULL AFT)",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Fuel Selector",
+              "expectation": "OFF",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Ignition Switch",
+              "expectation": "OFF",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Master Switch",
+              "expectation": "OFF",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Fire",
+              "expectation": "EXTINGUISH WITH FIRE EXTINGUISHER",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            }
+          ]
+        },
         {
           "title": "*** Engine Failure During Takeoff Roll ***",
           "items": [
@@ -2654,6 +2725,44 @@
           ]
         },
         {
+          "title": "*** Propeller Overspeed ***",
+          "items": [
+            {
+              "prompt": "MEMORY ITEMS",
+              "type": "ITEM_TITLE"
+            },
+            {
+              "prompt": "Throttle",
+              "expectation": "RETARD",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Oil Pressure",
+              "expectation": "IN GREEN",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Propeller",
+              "expectation": "DECREASE (SET IF ANY CONTROL AVAILABLE)",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "CONFIRM, THEN CONTINUE",
+              "type": "ITEM_TITLE"
+            },
+            {
+              "prompt": "Airspeed",
+              "expectation": "REDUCE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Throttle",
+              "expectation": "AS REQUIRED TO MAINTAIN RPM BELOW 2700",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            }
+          ]
+        },
+        {
           "title": "*** Forced Landing Without Power ***",
           "items": [
             {
@@ -2727,6 +2836,70 @@
             {
               "prompt": "Cabin Door",
               "expectation": "UNLATCH PRIOR TO TOUCHDOWN",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            }
+          ]
+        },
+        {
+          "title": "Forced Landing With Power (Gear Retracted)",
+          "items": [
+            {
+              "prompt": "ELT",
+              "expectation": "ARMED",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Seat Belts & Shoulder Harnesses",
+              "expectation": "SECURE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Cabin Door",
+              "expectation": "UNLATCHED",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "When Sure Of Making The Landing Area (Firm Sod Or Foamed Runway Recommended):",
+              "type": "ITEM_TITLE"
+            },
+            {
+              "prompt": "Fuel Selector",
+              "expectation": "OFF",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Throttle",
+              "expectation": "CLOSED",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Mixture",
+              "expectation": "IDLE CUTOFF",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Ignition Switch",
+              "expectation": "OFF",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Flaps",
+              "expectation": "FULL DOWN (33°)",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Master Switch",
+              "expectation": "OFF",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Approach Speed",
+              "expectation": "AS SLOW AS POSSIBLE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Wings",
+              "expectation": "KEEP LEVEL",
               "type": "ITEM_CHALLENGE_RESPONSE"
             }
           ]
@@ -2857,121 +3030,6 @@
           ]
         },
         {
-          "title": "Alternator Failure / High Voltage",
-          "items": [
-            {
-              "prompt": "Volts Warning Light",
-              "expectation": "VERIFY STEADY (ILLUMINATED)",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Radio / Avionics Master",
-              "expectation": "OFF",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Master Switch (ALT & BAT)",
-              "expectation": "OFF, THEN ON",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "If Light Remains ON:",
-              "type": "ITEM_TITLE"
-            },
-            {
-              "prompt": "Alternator Field Circuit Breaker",
-              "expectation": "PULL",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Nonessential Electrical",
-              "expectation": "OFF",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Landing",
-              "expectation": "AS SOON AS PRACTICABLE",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            }
-          ]
-        },
-        {
-          "title": "Alternator Low Voltage (Flashing Light)",
-          "items": [
-            {
-              "prompt": "Volts Warning Light",
-              "expectation": "FLASHING (LOW VOLTAGE)",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Alternator Field Circuit Breaker",
-              "expectation": "RESET ONCE",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "If Warning Light Still Flashing:",
-              "type": "ITEM_TITLE"
-            },
-            {
-              "prompt": "Alternator Field Circuit Breaker",
-              "expectation": "PULL",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Non-Essential Electrical Equipment",
-              "expectation": "OFF",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Landing",
-              "expectation": "AS SOON AS PRACTICABLE",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "A tripped main alternator circuit breaker can only be caused by a shorted alternator circuit and cannot be corrected by resetting the breaker. Verify by attempting to reset it no more than once. If that fails, pull the alternator field breaker, turn off all non-essential electrical equipment and terminate the flight as soon as practical.",
-              "type": "ITEM_NOTE"
-            },
-            {
-              "prompt": "Battery power could be depleted within 10 to 15 minutes, depending on load.",
-              "type": "ITEM_NOTE"
-            }
-          ]
-        },
-        {
-          "title": "*** Engine Fire On Ground ***",
-          "items": [
-            {
-              "prompt": "MEMORY ITEMS",
-              "type": "ITEM_TITLE"
-            },
-            {
-              "prompt": "Mixture",
-              "expectation": "IDLE CUTOFF (FULL AFT)",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Fuel Selector",
-              "expectation": "OFF",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Ignition Switch",
-              "expectation": "OFF",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Master Switch",
-              "expectation": "OFF",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Fire",
-              "expectation": "EXTINGUISH WITH FIRE EXTINGUISHER",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            }
-          ]
-        },
-        {
           "title": "*** Autopilot / Electric Trim Malfunction ***",
           "items": [
             {
@@ -3036,6 +3094,39 @@
           ]
         },
         {
+          "title": "Inadvertent Icing",
+          "items": [
+            {
+              "prompt": "Do not operate in known icing conditions.",
+              "type": "ITEM_WARNING"
+            },
+            {
+              "prompt": "Ram Air",
+              "expectation": "OFF (DO NOT TURN ON AGAIN IN CLEAR AIR UNTIL ALL ICE & SNOW HAS MELTED)",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Pitot Heat",
+              "expectation": "ON",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Alternate Static Source",
+              "expectation": "ON",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Cabin Heat",
+              "expectation": "OFF UNTIL ENGINE OPERATION IS NORMAL",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Avoid further icing conditions.",
+              "type": "ITEM_NOTE"
+            }
+          ]
+        },
+        {
           "title": "Emergency Descent",
           "items": [
             {
@@ -3071,70 +3162,6 @@
             {
               "prompt": "About 2,000 fpm or more is achievable either gear and flaps up at 195 KIAS or gear down at 132 KIAS. At 132 KIAS the descent angle is steeper (less distance covered), the ride is smoother and pilot workload is lower.",
               "type": "ITEM_NOTE"
-            }
-          ]
-        },
-        {
-          "title": "Forced Landing With Power (Gear Retracted)",
-          "items": [
-            {
-              "prompt": "ELT",
-              "expectation": "ARMED",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Seat Belts & Shoulder Harnesses",
-              "expectation": "SECURE",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Cabin Door",
-              "expectation": "UNLATCHED",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "When Sure Of Making The Landing Area (Firm Sod Or Foamed Runway Recommended):",
-              "type": "ITEM_TITLE"
-            },
-            {
-              "prompt": "Fuel Selector",
-              "expectation": "OFF",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Throttle",
-              "expectation": "CLOSED",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Mixture",
-              "expectation": "IDLE CUTOFF",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Ignition Switch",
-              "expectation": "OFF",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Flaps",
-              "expectation": "FULL DOWN (33°)",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Master Switch",
-              "expectation": "OFF",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Approach Speed",
-              "expectation": "AS SLOW AS POSSIBLE",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Wings",
-              "expectation": "KEEP LEVEL",
-              "type": "ITEM_CHALLENGE_RESPONSE"
             }
           ]
         },

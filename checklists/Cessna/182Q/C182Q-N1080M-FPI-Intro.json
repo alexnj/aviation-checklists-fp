@@ -485,7 +485,7 @@
           "title": "Before Start",
           "items": [
             {
-              "prompt": "When: preflight done, passengers aboard and briefed.",
+              "prompt": "When: preflight done, passengers aboard.",
               "type": "ITEM_NOTE"
             },
             {
@@ -494,6 +494,15 @@
             },
             {
               "prompt": "Do the flow, then confirm with the checklist.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Passenger Briefing",
+              "expectation": "GIVEN",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Brief belts and harnesses (14 CFR 91.107), doors and exits, and the fire extinguisher.",
               "type": "ITEM_NOTE"
             },
             {
@@ -808,6 +817,15 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
+              "prompt": "Taxi Briefing",
+              "expectation": "BRIEFED ALOUD",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Brief aloud: taxi route, hot spots, hold short points and any runway crossings.",
+              "type": "ITEM_NOTE"
+            },
+            {
               "prompt": "BEFORE TAXI COMPLETE",
               "type": "ITEM_TITLE"
             }
@@ -847,7 +865,7 @@
             },
             {
               "prompt": "Mixture",
-              "expectation": "RICH",
+              "expectation": "RICH (BEST PWR MTN)",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -1521,7 +1539,7 @@
             },
             {
               "prompt": "Mixture",
-              "expectation": "RICH (BEST PWR - MTN)",
+              "expectation": "RICH (BEST PWR MTN)",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -1872,6 +1890,11 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
+              "prompt": "Oil Level",
+              "expectation": "CHECK, 2 QT SPARE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
               "prompt": "LEFT or RIGHT stops cross-feeding so the tanks fill fully (POH 2-8). Return it to BOTH at the next preflight.",
               "type": "ITEM_NOTE"
             },
@@ -1920,39 +1943,6 @@
       "title": "Abnormal Procedures",
       "category": "abnormal",
       "checklists": [
-        {
-          "title": "Static Source Blocked",
-          "items": [
-            {
-              "prompt": "Suspect airspeed, altimeter or vertical speed readings (POH).",
-              "type": "ITEM_NOTE"
-            },
-            {
-              "prompt": "Alternate Static",
-              "expectation": "PULL ON",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Windows, Vents",
-              "expectation": "CLOSED",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Altitude",
-              "expectation": "CRUISE 50 FT HIGHER",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Approach",
-              "expectation": "30 FT HIGHER",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Airspeed may read up to 3 knots fast and the altimeter 45 ft high in cruise. Use normal approach speeds (POH).",
-              "type": "ITEM_NOTE"
-            }
-          ]
-        },
         {
           "title": "Carburetor Icing",
           "items": [
@@ -2139,70 +2129,34 @@
           ]
         },
         {
-          "title": "Autopilot PFT Fail #",
+          "title": "Static Source Blocked",
           "items": [
             {
-              "prompt": "An amber AP with a red X in the autopilot status box after power up (GFC 500 AFMS 3A).",
+              "prompt": "Suspect airspeed, altimeter or vertical speed readings (POH).",
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Autopilot",
-              "expectation": "INOPERATIVE",
+              "prompt": "Alternate Static",
+              "expectation": "PULL ON",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Electric Trim, ESP",
-              "expectation": "INOPERATIVE",
+              "prompt": "Windows, Vents",
+              "expectation": "CLOSED",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Manual Trim",
-              "expectation": "USE TRIM WHEEL",
+              "prompt": "Altitude",
+              "expectation": "CRUISE 50 FT HIGHER",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Squawks",
-              "expectation": "SCHEDULEMASTER",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            }
-          ]
-        },
-        {
-          "title": "ESP Activation #",
-          "items": [
-            {
-              "prompt": "ESP works only with the autopilot off.",
-              "type": "ITEM_NOTE"
-            },
-            {
-              "prompt": "It pushes back past +20° or -15° pitch, 45° bank, 176 KIAS, or below 60 KIAS (above 200 ft AGL).",
-              "type": "ITEM_NOTE"
-            },
-            {
-              "prompt": "After about 10 seconds it engages the autopilot in LVL mode (GFC 500 AFMS).",
-              "type": "ITEM_NOTE"
-            },
-            {
-              "prompt": "Throttle",
-              "expectation": "AS REQUIRED",
+              "prompt": "Approach",
+              "expectation": "30 FT HIGHER",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Attitude",
-              "expectation": "MAINTAIN, REGAIN",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "# ESP Override",
-              "expectation": "HOLD AP DISC/TRIM INT",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Holding AP DISC/TRIM INT stops ESP while held.",
-              "type": "ITEM_NOTE"
-            },
-            {
-              "prompt": "For steep turns or stall training, disable ESP through the GI 275 ADI (familiarization sheet).",
+              "prompt": "Airspeed may read up to 3 knots fast and the altimeter 45 ft high in cruise. Use normal approach speeds (POH).",
               "type": "ITEM_NOTE"
             }
           ]
@@ -2271,6 +2225,75 @@
               "type": "ITEM_NOTE"
             }
           ]
+        },
+        {
+          "title": "Autopilot PFT Fail #",
+          "items": [
+            {
+              "prompt": "An amber AP with a red X in the autopilot status box after power up (GFC 500 AFMS 3A).",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Autopilot",
+              "expectation": "INOPERATIVE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Electric Trim, ESP",
+              "expectation": "INOPERATIVE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Manual Trim",
+              "expectation": "USE TRIM WHEEL",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Squawks",
+              "expectation": "SCHEDULEMASTER",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            }
+          ]
+        },
+        {
+          "title": "ESP Activation #",
+          "items": [
+            {
+              "prompt": "ESP works only with the autopilot off.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "It pushes back past +20° or -15° pitch, 45° bank, 176 KIAS, or below 60 KIAS (above 200 ft AGL).",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "After about 10 seconds it engages the autopilot in LVL mode (GFC 500 AFMS).",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Throttle",
+              "expectation": "AS REQUIRED",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Attitude",
+              "expectation": "MAINTAIN, REGAIN",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "# ESP Override",
+              "expectation": "HOLD AP DISC/TRIM INT",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Holding AP DISC/TRIM INT stops ESP while held.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "For steep turns or stall training, disable ESP through the GI 275 ADI (familiarization sheet).",
+              "type": "ITEM_NOTE"
+            }
+          ]
         }
       ]
     },
@@ -2279,114 +2302,55 @@
       "category": "emergency",
       "checklists": [
         {
-          "title": "*** Autopilot Malfunction / Trim Runaway *** #",
+          "title": "*** Engine Fire During Start ***",
           "items": [
-            {
-                          "prompt": "*** marks a memory checklist. Fly the MEMORY ITEMS from memory, then confirm them with the checklist and continue.",
-                          "type": "ITEM_NOTE"
-                        },
             {
               "prompt": "MEMORY ITEMS",
               "type": "ITEM_TITLE"
             },
             {
-              "prompt": "Control Wheel",
-              "expectation": "GRIP FIRMLY",
+              "prompt": "Cranking",
+              "expectation": "CONTINUE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "# AP DISC/TRIM INT",
-              "expectation": "PRESS AND HOLD",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "CONFIRM, THEN CONTINUE",
-              "type": "ITEM_TITLE"
-            },
-            {
-              "prompt": "Be prepared for high elevator control forces.",
-              "type": "ITEM_WARNING"
-            },
-            {
-              "prompt": "Aircraft Attitude",
-              "expectation": "MAINTAIN, REGAIN",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Elevator Trim",
-              "expectation": "RE-TRIM BY WHEEL",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "# AUTOPILOT Breaker",
-              "expectation": "PULL",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "AP DISC/TRIM INT",
-              "expectation": "RELEASE",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Release the button only after the breaker is out. The breaker removes the autopilot, electric trim and ESP.",
+              "prompt": "The goal is to suck the flames and fuel through the carburetor into the engine (POH).",
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Do not overpower the autopilot in flight: the trim runs against you (GFC 500 AFMS).",
-              "type": "ITEM_NOTE"
-            }
-          ]
-        },
-        {
-          "title": "Inadvertent Icing",
-          "items": [
-            {
-              "prompt": "Pitot Heat",
-              "expectation": "ON",
+              "prompt": "If It Starts",
+              "expectation": "RUN 1700 RPM, FEW MIN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Alt or Heading",
-              "expectation": "WARMER AIR",
+              "prompt": "Then",
+              "expectation": "SHUT DOWN, INSPECT",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Cabin Heat, Defroster",
-              "expectation": "MAX",
+              "prompt": "If Not Started: Throttle",
+              "expectation": "FULL OPEN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Propeller RPM",
-              "expectation": "INCREASE",
+              "prompt": "Mixture",
+              "expectation": "IDLE CUTOFF",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Carb Heat",
-              "expectation": "AS REQUIRED",
+              "prompt": "Cranking",
+              "expectation": "CONTINUE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Flaps",
-              "expectation": "RETRACTED",
+              "prompt": "Master, Ignition, Fuel",
+              "expectation": "OFF",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Nearest Airport",
-              "expectation": "LAND",
+              "prompt": "Flames",
+              "expectation": "EXTINGUISHER, BLANKET",
               "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Approach",
-              "expectation": "80-90 KIAS",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Expect a higher stall speed with 1/4 in or more of ice on the leading edges.",
-              "type": "ITEM_NOTE"
-            },
-            {
-              "prompt": "Flap extension can reduce elevator effectiveness with tail ice (POH).",
-              "type": "ITEM_NOTE"
             }
           ]
         },
@@ -2691,59 +2655,6 @@
           ]
         },
         {
-          "title": "*** Engine Fire During Start ***",
-          "items": [
-            {
-              "prompt": "MEMORY ITEMS",
-              "type": "ITEM_TITLE"
-            },
-            {
-              "prompt": "Cranking",
-              "expectation": "CONTINUE",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "The goal is to suck the flames and fuel through the carburetor into the engine (POH).",
-              "type": "ITEM_NOTE"
-            },
-            {
-              "prompt": "If It Starts",
-              "expectation": "RUN 1700 RPM, FEW MIN",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Then",
-              "expectation": "SHUT DOWN, INSPECT",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "If Not Started: Throttle",
-              "expectation": "FULL OPEN",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Mixture",
-              "expectation": "IDLE CUTOFF",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Cranking",
-              "expectation": "CONTINUE",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Master, Ignition, Fuel",
-              "expectation": "OFF",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Flames",
-              "expectation": "EXTINGUISHER, BLANKET",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            }
-          ]
-        },
-        {
           "title": "*** Electrical Fire In Flight ***",
           "items": [
             {
@@ -2814,6 +2725,118 @@
               "prompt": "Landing",
               "expectation": "AS SOON AS POSSIBLE",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            }
+          ]
+        },
+        {
+          "title": "*** Autopilot Malfunction / Trim Runaway *** #",
+          "items": [
+            {
+                          "prompt": "*** marks a memory checklist. Fly the MEMORY ITEMS from memory, then confirm them with the checklist and continue.",
+                          "type": "ITEM_NOTE"
+                        },
+            {
+              "prompt": "MEMORY ITEMS",
+              "type": "ITEM_TITLE"
+            },
+            {
+              "prompt": "Control Wheel",
+              "expectation": "GRIP FIRMLY",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "# AP DISC/TRIM INT",
+              "expectation": "PRESS AND HOLD",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "CONFIRM, THEN CONTINUE",
+              "type": "ITEM_TITLE"
+            },
+            {
+              "prompt": "Be prepared for high elevator control forces.",
+              "type": "ITEM_WARNING"
+            },
+            {
+              "prompt": "Aircraft Attitude",
+              "expectation": "MAINTAIN, REGAIN",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Elevator Trim",
+              "expectation": "RE-TRIM BY WHEEL",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "# AUTOPILOT Breaker",
+              "expectation": "PULL",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "AP DISC/TRIM INT",
+              "expectation": "RELEASE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Release the button only after the breaker is out. The breaker removes the autopilot, electric trim and ESP.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Do not overpower the autopilot in flight: the trim runs against you (GFC 500 AFMS).",
+              "type": "ITEM_NOTE"
+            }
+          ]
+        },
+        {
+          "title": "Inadvertent Icing",
+          "items": [
+            {
+              "prompt": "Pitot Heat",
+              "expectation": "ON",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Alt or Heading",
+              "expectation": "WARMER AIR",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Cabin Heat, Defroster",
+              "expectation": "MAX",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Propeller RPM",
+              "expectation": "INCREASE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Carb Heat",
+              "expectation": "AS REQUIRED",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Flaps",
+              "expectation": "RETRACTED",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Nearest Airport",
+              "expectation": "LAND",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Approach",
+              "expectation": "80-90 KIAS",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Expect a higher stall speed with 1/4 in or more of ice on the leading edges.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Flap extension can reduce elevator effectiveness with tail ice (POH).",
+              "type": "ITEM_NOTE"
             }
           ]
         },

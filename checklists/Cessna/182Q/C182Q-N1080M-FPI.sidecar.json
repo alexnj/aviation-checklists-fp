@@ -55,16 +55,16 @@
             "FORCED LANDING"
           ],
           [
-            "ENGINE FIRE IN FLIGHT",
+            "ENGINE FIRE: FLIGHT",
             "ENGINE FIRE: START",
             "ELECTRICAL FIRE",
-            "AP MALFUNCTION / TRIM RUNAWAY",
+            "AUTOPILOT / TRIM RUNAWAY",
             "SPIN"
           ],
           [
             "GO AROUND",
             "CARB ICE",
-            "HIGH VOLTAGE LIGHT",
+            "HIGH VOLTAGE",
             "AMMETER DISCHARGE",
             "STATIC BLOCKED"
           ]
@@ -162,7 +162,8 @@
             "Transponder => Transponder – ALT, VFR",
             "Brakes => Brakes – Release, Test",
             "!Stay Off Brakes (Placard)",
-            "Turn Coordinator => Turn Coord., ADI – Check"
+            "Turn Coordinator => Turn Coord., ADI – Check",
+            "Taxi Briefing => Taxi Briefing – Aloud"
           ]
         },
         "RUN-UP": {
@@ -173,7 +174,7 @@
             "Cabin Doors, Windows => Doors, Windows – Locked",
             "Flight Controls => Controls – Free, Correct",
             "Fuel Selector => Fuel Selector – Both",
-            "Mixture => Mixture – Rich",
+            "Mixture => Mixt. – Rich (Best Pwr Mtn)",
             "Elevator, Rudder Trim => Trim – Takeoff",
             "Cowl Flaps => Cowl Flaps – Open",
             "Throttle~1 => Throttle – 1700 RPM",
@@ -198,7 +199,7 @@
             "Fuel Selector => Fuel Selector – Both",
             "Cowl Flaps => Cowl Flaps – Open",
             "Carb Heat => Carb Heat – Cold",
-            "Mixture => Mixt. – Rich (Best Pwr - Mtn)",
+            "Mixture => Mixt. – Rich (Best Pwr Mtn)",
             "Propeller => Prop – High RPM (Full In)",
             "Autopilot => Autopilot – Off",
             "Transponder => Transponder – ALT",
@@ -285,7 +286,7 @@
             "Cowl Flaps => Cowl Flaps – Closed",
             "Carb Heat => Carb Heat – On Before Idle",
             "Fuel Selector => Fuel Selector – Both",
-            "Mixture => Mixt. – Rich (Best Pwr - Mtn)",
+            "Mixture => Mixt. – Rich (Best Pwr Mtn)",
             "Propeller => Prop – High RPM (In)",
             "Seats, Belts, Harness => Belts, Harness – Secure",
             "Landing Light => Landing Light – On",
@@ -383,7 +384,7 @@
             "*Brakes => Brakes – Apply Heavily"
           ]
         },
-        "ENGINE FIRE IN FLIGHT": {
+        "ENGINE FIRE: FLIGHT": {
           "from": "Engine Fire In Flight",
           "color": "red",
           "lines": [
@@ -420,7 +421,7 @@
             "*Fire Extinguisher => Fire Extinguisher – Activate"
           ]
         },
-        "AP MALFUNCTION / TRIM RUNAWAY": {
+        "AUTOPILOT / TRIM RUNAWAY": {
           "from": "Autopilot Malfunction / Trim Runaway",
           "color": "red",
           "lines": [
@@ -470,7 +471,7 @@
             "Throttle~2 => Throttle – Readjust"
           ]
         },
-        "HIGH VOLTAGE LIGHT": {
+        "HIGH VOLTAGE": {
           "from": "Excessive Charge (High Voltage)",
           "color": "orange",
           "lines": [

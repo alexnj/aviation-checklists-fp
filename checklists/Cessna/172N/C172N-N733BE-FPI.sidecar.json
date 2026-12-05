@@ -61,8 +61,9 @@
           [
             "ENGINE FIRE: FLIGHT",
             "ELECTRICAL FIRE",
+            "CABIN FIRE",
             "CARB ICE",
-            "HIGH VOLTAGE LIGHT",
+            "HIGH VOLTAGE",
             "SPIN"
           ]
         ],
@@ -160,7 +161,7 @@
             "Flight Instruments => Flight Instruments – Check",
             "ATIS, Clearance => ATIS, Clearance – Obtain",
             "Transponder => XPDR – Alt",
-            "Taxi Briefing => Taxi Briefing – Done"
+            "Taxi Briefing => Taxi Briefing – Aloud"
           ]
         },
         "RUN-UP": {
@@ -169,7 +170,7 @@
           "lines": [
             "Parking Brake => Parking Brake – Set",
             "Fuel Selector => Fuel Selector – Both",
-            "Mixture => Mixture – Rich",
+            "Mixture => Mixt. – Rich (Best Pwr Mtn)",
             "Throttle~1 => Throttle – 1700 RPM",
             "Magnetos => Mags – 125 Max Drop",
             "Carburetor Heat => Carb Heat – On, Drop, Cold",
@@ -186,7 +187,7 @@
             "Elevator, Rudder Trim => Trim – Takeoff",
             "Flaps => Flaps – Set",
             "Fuel Selector => Fuel Selector – Both",
-            "Mixture => Mixture – Rich (Lean >3000)",
+            "Mixture => Mixt. – Rich (Best Pwr Mtn)",
             "Carburetor Heat => Carburetor Heat – Cold",
             "Doors, Windows => Doors, Windows – Locked",
             "Flight Instruments => Flight Instruments – Set",
@@ -262,7 +263,7 @@
           "lines": [
             "Carburetor Heat => Carburetor Heat – On",
             "Fuel Selector => Fuel Selector – Both",
-            "Mixture => Mixture – Rich",
+            "Mixture => Mixt. – Rich (Best Pwr Mtn)",
             "Seat Belts, Harnesses => Belts, Harnesses – Secure",
             "Lights => Lights – As Required"
           ]
@@ -458,7 +459,7 @@
             "Restart => Restart – No Added Priming"
           ]
         },
-        "HIGH VOLTAGE LIGHT": {
+        "HIGH VOLTAGE": {
           "from": "Excessive Rate of Charge",
           "color": "orange",
           "lines": [
@@ -490,6 +491,16 @@
             "!Oil: add 1 qt at 5 (min 4), 2 qt in baggage",
             "!Limits: 2700 RPM, oil 25-100 psi, oil temp 245°F",
             "!Tires: mains 29 psi; nose 31 psi (5.00-5 tire) or 26 psi (6.00-6 tire)"
+          ]
+        },
+        "CABIN FIRE": {
+          "from": "Cabin Fire",
+          "color": "red",
+          "lines": [
+            "*Master Switch => Master – Off",
+            "*Vents, Cabin Air, Heat => Vents, Heat – Closed",
+            "*Fire Extinguisher => Extinguisher – Activate",
+            "Landing => Land ASAP"
           ]
         }
       }

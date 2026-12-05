@@ -52,21 +52,21 @@
             "PRECAUTIONARY LANDING"
           ],
           [
-            "FORCED LANDING (NO POWER)",
-            "ENGINE FIRE IN FLIGHT",
+            "FORCED LANDING",
+            "ENGINE FIRE: FLIGHT",
             "ELECTRICAL FIRE",
-            "FIRE DURING START",
-            "SPIN RECOVERY"
+            "ENGINE FIRE: START",
+            "SPIN"
           ],
           [
             "CARB ICE",
-            "OVER VOLTAGE",
+            "HIGH VOLTAGE",
             "ALTERNATOR / MAIN BATT FAILURE",
             "VACUUM FAILURE",
-            "AUTOPILOT",
+            "AUTOPILOT MALFUNCTION",
             "ICING",
             "LOW OIL PRESSURE",
-            "ENGINE ROUGH",
+            "ENGINE ROUGHNESS",
             "STATIC BLOCKED"
           ]
         ],
@@ -150,7 +150,8 @@
             "Altimeter => Altimeter – Set",
             "Transponder => XPDR – Alt, VFR",
             "Brakes => Brakes – Test",
-            "Flight Instruments => Instruments – Check"
+            "Flight Instruments => Instruments – Check",
+            "Taxi Briefing => Taxi Briefing – Aloud"
           ]
         },
         "RUN-UP": {
@@ -162,7 +163,7 @@
             "Elevator, Rudder Trim => Trim – Takeoff",
             "Fuel Selector => Fuel – Both",
             "Cowl Flaps => Cowl Flaps – Open",
-            "Mixture => Mixture – Best Power",
+            "Mixture => Mixt. – Rich (Best Pwr Mtn)",
             "Throttle => Throttle – 1700 RPM",
             "Engine Monitor~1 => EDM – Hold LF 5s",
             "Magnetos => Mags – R/L 150 Max, 50 Diff",
@@ -184,7 +185,7 @@
             "Fuel Selector => Fuel – Both",
             "Cowl Flaps => Cowl Flaps – Open",
             "Carb Heat => Carb Heat – Cold",
-            "Mixture => Mixture – Best Power",
+            "Mixture => Mixt. – Rich (Best Pwr Mtn)",
             "Propeller => Prop – High RPM (Full In)",
             "Doors, Windows => Doors · Windows – Latched",
             "Autopilot => Autopilot – Off",
@@ -259,7 +260,7 @@
             "Cowl Flaps => Cowl Flaps – Closed",
             "Carb Heat => Carb Heat – On",
             "Fuel Selector => Fuel – Both",
-            "Mixture => Mixture – Best Power",
+            "Mixture => Mixt. – Rich (Best Pwr Mtn)",
             "Propeller => Prop – High RPM",
             "Airspeed~1 => 80-90 Flaps Up",
             "Airspeed~2 => 70-80 Flaps Down",
@@ -372,7 +373,7 @@
             "Doors => Unlatch Doors"
           ]
         },
-        "FORCED LANDING (NO POWER)": {
+        "FORCED LANDING": {
           "from": "Forced Landing Without Power",
           "color": "red",
           "lines": [
@@ -388,7 +389,7 @@
             "*Touchdown => Touchdown – Tail Low"
           ]
         },
-        "ENGINE FIRE IN FLIGHT": {
+        "ENGINE FIRE: FLIGHT": {
           "from": "Engine Fire In Flight",
           "color": "red",
           "lines": [
@@ -410,7 +411,7 @@
             "*Fire Extinguisher => Fire Extinguisher"
           ]
         },
-        "FIRE DURING START": {
+        "ENGINE FIRE: START": {
           "from": "Engine Fire During Start",
           "color": "red",
           "lines": [
@@ -419,7 +420,7 @@
             "*Flames => Extinguish"
           ]
         },
-        "SPIN RECOVERY": {
+        "SPIN": {
           "from": "Spin Recovery",
           "color": "red",
           "lines": [
@@ -441,7 +442,7 @@
             "Throttle~2 => Throttle – Readjust"
           ]
         },
-        "OVER VOLTAGE": {
+        "HIGH VOLTAGE": {
           "from": "Excessive Charge (High Voltage)",
           "color": "orange",
           "lines": [
@@ -470,7 +471,7 @@
             "Attitude, Heading => Cross-Check Instruments"
           ]
         },
-        "AUTOPILOT": {
+        "AUTOPILOT MALFUNCTION": {
           "from": "Autopilot Malfunction",
           "color": "yellow",
           "lines": [
@@ -501,7 +502,7 @@
             "Forced Landing Field => Select Field"
           ]
         },
-        "ENGINE ROUGH": {
+        "ENGINE ROUGHNESS": {
           "from": "Engine Roughness / Plug Fouling",
           "color": "yellow",
           "lines": [

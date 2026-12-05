@@ -55,11 +55,11 @@
             "PROPELLER OVERSPEED"
           ],
           [
-            "FORCED LANDING (NO POWER)",
-            "ENGINE FIRE IN FLIGHT",
-            "ENGINE FIRE ON GROUND",
+            "FORCED LANDING",
+            "ENGINE FIRE: FLIGHT",
+            "ENGINE FIRE: START",
             "ELECTRICAL / CABIN FIRE",
-            "SPIN RECOVERY"
+            "SPIN"
           ],
           [
             "GEAR WON'T EXTEND",
@@ -182,7 +182,8 @@
             "Transponder => Transponder – Set",
             "Parking Brake => Parking Brake – Release",
             "Brakes => Brakes – Test",
-            "Flight Instruments => Flight Instruments – Turns"
+            "Flight Instruments => Flight Instruments – Turns",
+            "Taxi Briefing => Taxi Briefing – Aloud"
           ]
         },
         "RUN-UP": {
@@ -193,7 +194,7 @@
             "Flight Controls => Flight Controls – Free",
             "Cowl Flaps => Cowl Flaps – Open",
             "Ram Air => Ram Air – In",
-            "Mixture => Mixture – Rich",
+            "Mixture => Mixt. – Rich (Best Pwr Mtn)",
             "Oil Temp => Oil Temp – Off Dot (75°F)",
             "Throttle => Throttle – 1900 RPM",
             "Engine Gauges, Annunc => Gauges, Annunc – Green",
@@ -297,7 +298,7 @@
             "Boost Pump => Boost Pump – On",
             "Landing Gear => Gear – Down (<132)",
             "Gear Indicators => Gear Lights + Floor Ind",
-            "Mixture => Mixture – Full Rich",
+            "Mixture => Mixt. – Rich (Best Pwr Mtn)",
             "Propeller => Prop – Full Forward",
             "Flaps => Flaps – Full by Base",
             "Seat Backs / Belts => Seat Backs, Belts – Secure",
@@ -424,7 +425,7 @@
             "Throttle~2 => Throttle – Keep RPM < 2700"
           ]
         },
-        "FORCED LANDING (NO POWER)": {
+        "FORCED LANDING": {
           "from": "Forced Landing Without Power",
           "color": "red",
           "lines": [
@@ -443,7 +444,7 @@
             "*Cabin Door => Cabin Door – Unlatch"
           ]
         },
-        "ENGINE FIRE IN FLIGHT": {
+        "ENGINE FIRE: FLIGHT": {
           "from": "Engine Fire In Flight",
           "color": "red",
           "lines": [
@@ -457,7 +458,7 @@
             "*Forced Landing => Forced Landing – Execute"
           ]
         },
-        "ENGINE FIRE ON GROUND": {
+        "ENGINE FIRE: START": {
           "from": "Engine Fire On Ground",
           "color": "red",
           "lines": [
@@ -480,7 +481,7 @@
             "Circuit Breakers => Circuit Breakers – Find Fault, No Reset"
           ]
         },
-        "SPIN RECOVERY": {
+        "SPIN": {
           "from": "Spin Recovery",
           "color": "red",
           "lines": [

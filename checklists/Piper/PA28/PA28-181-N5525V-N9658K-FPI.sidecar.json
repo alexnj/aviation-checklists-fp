@@ -51,7 +51,7 @@
           [
             "ENGINE FAILURE: TAKEOFF",
             "ENGINE FAILURE: RESTART",
-            "POWER OFF LANDING"
+            "FORCED LANDING"
           ],
           [
             "ENGINE FIRE: START",
@@ -62,7 +62,7 @@
           ],
           [
             "CARB ICE",
-            "ALT FAILURE",
+            "ALTERNATOR FAILURE",
             "AUTOPILOT MALFUNCTION"
           ]
         ],
@@ -162,7 +162,8 @@
             "Mixture => Mixture – Lean for Taxi",
             "Brakes => Brakes – Check",
             "Steering => Steering – Check",
-            "Flight Instruments => Flight Instruments – Check"
+            "Flight Instruments => Flight Instruments – Check",
+            "Taxi Briefing => Taxi Briefing – Aloud"
           ]
         },
         "RUN-UP": {
@@ -191,7 +192,7 @@
             "Fuel Selector => Fuel Selector – Fullest Tank",
             "Electric Fuel Pump => Electric Fuel Pump – On",
             "Carburetor Heat => Carburetor Heat – Off",
-            "Mixture => Mixt. – Rich (Best Pwr - Mtn)",
+            "Mixture => Mixt. – Rich (Best Pwr Mtn)",
             "Primer => Primer – Locked",
             "Master Switch => Master Switch – On",
             "Flight Instruments => Flight Instruments – Set",
@@ -271,7 +272,7 @@
             "Electric Fuel Pump => Electric Fuel Pump – On",
             "Carburetor Heat => Carb Heat – As Required",
             "Fuel Selector => Fuel Selector – Fullest Tank",
-            "Mixture => Mixt. – Rich (Best Pwr - Mtn)",
+            "Mixture => Mixt. – Rich (Best Pwr Mtn)",
             "Belts, Harness => Belts, Harness – Fasten",
             "Autopilot (25V) => Autopilot – Off"
           ]
@@ -352,7 +353,7 @@
             "No Power => No Power – Power Off Landing"
           ]
         },
-        "POWER OFF LANDING": {
+        "FORCED LANDING": {
           "from": "Power Off Landing",
           "color": "red",
           "lines": [
@@ -454,7 +455,7 @@
             "Oil Pressure => Oil Pressure – Check"
           ]
         },
-        "ALT FAILURE": {
+        "ALTERNATOR FAILURE": {
           "from": "Alternator Failure",
           "color": "orange",
           "lines": [
@@ -551,7 +552,7 @@
           [
             "ENGINE FAILURE: TAKEOFF",
             "ENGINE FAILURE: RESTART",
-            "POWER OFF LANDING"
+            "FORCED LANDING"
           ],
           [
             "ENGINE FIRE: START",
@@ -562,7 +563,7 @@
           ],
           [
             "CARB ICE",
-            "ALT FAILURE"
+            "ALTERNATOR FAILURE"
           ]
         ],
         "data": "N9658K DATA"
@@ -660,7 +661,8 @@
             "Mixture => Mixture – Lean for Taxi",
             "Brakes => Brakes – Check",
             "Steering => Steering – Check",
-            "Flight Instruments => Flight Instruments – Check"
+            "Flight Instruments => Flight Instruments – Check",
+            "Taxi Briefing => Taxi Briefing – Aloud"
           ]
         },
         "RUN-UP": {
@@ -689,7 +691,7 @@
             "Fuel Selector => Fuel Selector – Fullest Tank",
             "Electric Fuel Pump => Electric Fuel Pump – On",
             "Carburetor Heat => Carburetor Heat – Off",
-            "Mixture => Mixt. – Rich (Best Pwr - Mtn)",
+            "Mixture => Mixt. – Rich (Best Pwr Mtn)",
             "Primer => Primer – Locked",
             "Master Switch => Master Switch – On",
             "Flight Instruments => Flight Instruments – Set",
@@ -768,7 +770,7 @@
             "Electric Fuel Pump => Electric Fuel Pump – On",
             "Carburetor Heat => Carb Heat – As Required",
             "Fuel Selector => Fuel Selector – Fullest Tank",
-            "Mixture => Mixt. – Rich (Best Pwr - Mtn)",
+            "Mixture => Mixt. – Rich (Best Pwr Mtn)",
             "Belts, Harness => Belts, Harness – Fasten"
           ]
         },
@@ -847,7 +849,7 @@
             "No Power => No Power – Power Off Landing"
           ]
         },
-        "POWER OFF LANDING": {
+        "FORCED LANDING": {
           "from": "Power Off Landing",
           "color": "red",
           "lines": [
@@ -949,7 +951,7 @@
             "Oil Pressure => Oil Pressure – Check"
           ]
         },
-        "ALT FAILURE": {
+        "ALTERNATOR FAILURE": {
           "from": "Alternator Failure",
           "color": "orange",
           "lines": [
