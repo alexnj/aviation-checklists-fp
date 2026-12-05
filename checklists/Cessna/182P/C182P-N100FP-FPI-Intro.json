@@ -1281,7 +1281,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Full rich. Lean below 65% power (club). Watch CHT in a slow climb and lower the nose to 90 or more if it rises.",
+              "prompt": "Full rich. Lean below 65% power (FPI). Watch CHT in a slow climb and lower the nose to 90 or more if it rises.",
               "type": "ITEM_NOTE"
             }
           ]
@@ -1350,7 +1350,7 @@
           "title": "Leaning (EDM-700 LeanFind) (FPI)",
           "items": [
             {
-              "prompt": "Buttons: STEP (left), LF (right). Lean only at 55% power or less for peak (club: below 65% power).",
+              "prompt": "Buttons: STEP (left), LF (right). Lean only at 55% power or less for peak (FPI: below 65% power).",
               "type": "ITEM_NOTE"
             },
             {

@@ -570,7 +570,7 @@
           "lines": [
             "Preflight Inspection|Oil (Min 5, Max 8 qt) => Oil: 5 qt min, 8 qt full",
             "!Fuel: 64 gal usable (2 tanks, AFM 2-9)",
-            "!Refuel: 25 gal per side (club policy)",
+            "!Refuel: 25 gal per side (FPI rule)",
             "!Tires: nose 49 psi, mains 30 psi"
           ]
         },

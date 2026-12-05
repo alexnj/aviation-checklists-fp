@@ -220,7 +220,7 @@
           "from": "Normal Takeoff",
           "color": "green",
           "lines": [
-            "Flaps~1 => Flaps – 10° (Club)",
+            "Flaps~1 => Flaps – 10° (FPI)",
             "Power~1 => Power – Full, 2400 RPM",
             "Engine Instruments => Engine – Check, Green",
             "EGT => EGT – Low 1400s °F",

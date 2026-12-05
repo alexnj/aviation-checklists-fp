@@ -723,6 +723,10 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
+              "prompt": "Low suction: the attitude and heading indicators may be unreliable (POH Section 3, amplified procedures).",
+              "type": "ITEM_NOTE"
+            },
+            {
               "prompt": "Throttle",
               "expectation": "IDLE, THEN 1000 RPM",
               "type": "ITEM_CHALLENGE_RESPONSE"
