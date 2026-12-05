@@ -37,6 +37,7 @@
             "BEFORE LANDING",
             "LANDING",
             "SHORT FIELD LANDING",
+            "GO AROUND",
             "AFTER LANDING",
             "SECURING"
           ]
@@ -62,7 +63,6 @@
             "SPIN"
           ],
           [
-            "GO AROUND",
             "CARB ICE",
             "HIGH VOLTAGE",
             "AMMETER DISCHARGE",
@@ -81,7 +81,7 @@
             "AP, Trim Breakers => AP, Trim Breakers – Identify",
             "ELT => ELT – Armed",
             "Alternate Static => Alt Static – Off (In)",
-            "FPI Tach Logbook => FPI Tach Log – Check vs EIS",
+            "FPI: Tach Logbook => FPI Tach Log – Check vs EIS",
             "Baggage Door => Baggage Door – Secure"
           ]
         },
@@ -126,6 +126,7 @@
           "from": "Start",
           "color": "blue",
           "lines": [
+            "Before Start|FPI: Tow Bar => Tow Bar – Stowed",
             "Before Start|Seats, Belts, Harness => Seats · Belts – Adjust",
             "Before Start|Avionics Master => Avionics Master – Off",
             "Before Start|Radios, Autopilot, Elect. => Radios, AP, Elect. – Off",
@@ -211,7 +212,8 @@
             "Parking Brake => Parking Brake – Release",
             "Departure Briefing => Departure Briefing – Aloud",
             "Emergency Briefing => Emergency Briefing – Aloud",
-            "Lights => Lights – On"
+            "Lights => Lights – On",
+            "Lineup => Lineup – Rwy, Hdg, Signs"
           ]
         },
         "TAKEOFF": {

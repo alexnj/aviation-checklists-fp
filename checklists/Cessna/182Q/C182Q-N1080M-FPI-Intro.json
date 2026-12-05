@@ -34,7 +34,27 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "*** marks a memory checklist. FPI items and Technique notes are not from the POH.",
+              "prompt": "*** marks a memory checklist. FPI marks a club item, not from the POH.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "FPI rule: a club document requires it. FPI practice: club convention. Technique: neither POH nor club.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "(FPI) on a title or item: taken from the checkout form.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Placards: an old or incorrect placard may remain while the plane captains replace it.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "If a placard disagrees with this checklist, follow the POH and write up the placard as a squawk.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Lost communications: squawk 7600 and follow 14 CFR 91.185 and AIM 6-4-1.",
               "type": "ITEM_NOTE"
             }
           ]
@@ -43,7 +63,7 @@
           "title": "Read Me First (Checkout Marks)",
           "items": [
             {
-              "prompt": "# reflects an entry on the C182 checkout form or the N1080M familiarization sheet rev. 11/18/2026.",
+              "prompt": "(FPI) on a title or item marks an entry on the C182 checkout form or the N1080M familiarization sheet rev. 11/18/2026.",
               "type": "ITEM_NOTE"
             },
             {
@@ -75,7 +95,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Club limits: hottest CHT below 380°F for extended periods, redline 400°F. Refuel after every flight.",
+              "prompt": "FPI rule: hottest CHT below 380°F for extended periods, redline 400°F. Refuel after every flight.",
               "type": "ITEM_NOTE"
             },
             {
@@ -85,7 +105,7 @@
           ]
         },
         {
-          "title": "V Speeds (KIAS) MGW 2,950 lb #",
+          "title": "V Speeds (KIAS) MGW 2,950 lb (FPI)",
           "items": [
             {
               "prompt": "N1080M reads knots (N100FP MPH).",
@@ -217,7 +237,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "# Avionics Master",
+              "prompt": "Avionics Master (FPI)",
               "expectation": "OFF",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -257,7 +277,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "# AP, Trim Breakers",
+              "prompt": "AP, Trim Breakers (FPI)",
               "expectation": "IDENTIFY",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -280,7 +300,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "# FPI Tach Logbook",
+              "prompt": "FPI: Tach Logbook",
               "expectation": "CHECK VS EIS TACH",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -289,7 +309,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "# Baggage Door",
+              "prompt": "Baggage Door (FPI)",
               "expectation": "SECURE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -452,12 +472,12 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "# Oil Level",
+              "prompt": "Oil Level (FPI)",
               "expectation": "9 QT MIN, 12 FULL",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Club: add 1 qt when the level falls to 9. Keep 2 qt in the baggage area and replace one if you use it.",
+              "prompt": "FPI rule: add 1 qt when the level falls to 9. Keep 2 qt in the baggage area and replace one if you use it.",
               "type": "ITEM_NOTE"
             },
             {
@@ -497,6 +517,15 @@
               "type": "ITEM_NOTE"
             },
             {
+              "prompt": "FPI: Tow Bar",
+              "expectation": "STOWED",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "FPI practice: tow bar off the nose gear and stowed before every start. Stowage location: to be confirmed.",
+              "type": "ITEM_NOTE"
+            },
+            {
               "prompt": "Passenger Briefing",
               "expectation": "GIVEN",
               "type": "ITEM_CHALLENGE_RESPONSE"
@@ -511,7 +540,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "# Avionics Master",
+              "prompt": "Avionics Master (FPI)",
               "expectation": "OFF",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -589,7 +618,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "# EIS Fuel",
+              "prompt": "EIS Fuel (FPI)",
               "expectation": "SET TO PREFLIGHT QTY",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -720,16 +749,16 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Club practice: lean on the ground to avoid plug fouling. Full rich for the runup.",
+              "prompt": "FPI practice: lean on the ground to avoid plug fouling. Full rich for the runup.",
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "# Avionics Master",
+              "prompt": "Avionics Master (FPI)",
               "expectation": "ON",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "# Autopilot PFT",
+              "prompt": "Autopilot PFT (FPI)",
               "expectation": "PASSED",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -778,7 +807,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "# Altimeter (GI 275)",
+              "prompt": "Altimeter (GI 275) (FPI)",
               "expectation": "MATCHES ANALOG",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -874,7 +903,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "# Electric Trim",
+              "prompt": "Electric Trim (FPI)",
               "expectation": "CHECK BOTH WAYS",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -897,7 +926,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "# EIS",
+              "prompt": "EIS (FPI)",
               "expectation": "CHT/EGT PAGE, NORMALIZE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -933,7 +962,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "# Engine Monitor",
+              "prompt": "Engine Monitor (FPI)",
               "expectation": "CHECK, GREEN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -952,7 +981,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "# EIS",
+              "prompt": "EIS (FPI)",
               "expectation": "MONITOR MODE, MAIN PAGE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -1056,7 +1085,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "# CDI Source",
+              "prompt": "CDI Source (FPI)",
               "expectation": "SET (GI 275 HSI)",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -1116,8 +1145,13 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Club practice: strobes on when crossing the hold short line, not before.",
+              "prompt": "FPI practice: strobes on when crossing the hold short line, not before.",
               "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Lineup",
+              "expectation": "CHECK RWY, HDG, SIGNS",
+              "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
               "prompt": "PRE TAKEOFF COMPLETE",
@@ -1129,12 +1163,12 @@
           "title": "Normal Takeoff",
           "items": [
             {
-              "prompt": "# Flaps",
-              "expectation": "10° (CLUB)",
+              "prompt": "Flaps (FPI)",
+              "expectation": "10° (FPI)",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "The POH allows 0° to 20° for a normal takeoff. Club convention is 10°.",
+              "prompt": "The POH allows 0° to 20° for a normal takeoff. FPI practice: 10°.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1161,12 +1195,12 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "# EGT",
+              "prompt": "EGT (FPI)",
               "expectation": "LOW 1400s °F",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Club check: with the mixture set correctly, EGT on the takeoff roll should be in the low 1400s °F.",
+              "prompt": "FPI practice: with the mixture set correctly, EGT on the takeoff roll should be in the low 1400s °F.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1248,7 +1282,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "# Climb (Obstacle)",
+              "prompt": "Climb (Obstacle) (FPI)",
               "expectation": "57 KIAS",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -1317,7 +1351,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "# Engine Instruments",
+              "prompt": "Engine Instruments (FPI)",
               "expectation": "CHECK, CHT <380°F",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -1357,7 +1391,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "# Engine Instruments",
+              "prompt": "Engine Instruments (FPI)",
               "expectation": "CHECK, CHT",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -1399,7 +1433,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Club standard: lean in cruise only below 65% power.",
+              "prompt": "FPI rule: lean in cruise only below 65% power.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1415,7 +1449,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "# Engine Instruments",
+              "prompt": "Engine Instruments (FPI)",
               "expectation": "CHECK, CHT <380°F",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -1428,7 +1462,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "# Fuel Balance",
+              "prompt": "Fuel Balance (FPI)",
               "expectation": "CHECK",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -1637,7 +1671,7 @@
           ]
         },
         {
-          "title": "Short Field Landing #",
+          "title": "Short Field Landing (FPI)",
           "items": [
             {
               "prompt": "Airspeed",
@@ -1737,7 +1771,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "# GO Button",
+              "prompt": "GO Button (FPI)",
               "expectation": "AS REQUIRED",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -1826,7 +1860,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "# Avionics Master",
+              "prompt": "Avionics Master (FPI)",
               "expectation": "OFF",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -1851,7 +1885,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "# FPI: Tach",
+              "prompt": "FPI: Tach",
               "expectation": "RECORD (GI 275 EIS)",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -1875,12 +1909,12 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "FPI Tach Logbook",
+              "prompt": "FPI: Tach Logbook",
               "expectation": "ENTRY MADE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "# Refuel",
+              "prompt": "Refuel (FPI)",
               "expectation": "AFTER EVERY FLIGHT",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -2227,7 +2261,7 @@
           ]
         },
         {
-          "title": "Autopilot PFT Fail #",
+          "title": "Autopilot PFT Fail (FPI)",
           "items": [
             {
               "prompt": "An amber AP with a red X in the autopilot status box after power up (GFC 500 AFMS 3A).",
@@ -2256,7 +2290,7 @@
           ]
         },
         {
-          "title": "ESP Activation #",
+          "title": "ESP Activation (FPI)",
           "items": [
             {
               "prompt": "ESP works only with the autopilot off.",
@@ -2281,7 +2315,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "# ESP Override",
+              "prompt": "ESP Override (FPI)",
               "expectation": "HOLD AP DISC/TRIM INT",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -2729,7 +2763,7 @@
           ]
         },
         {
-          "title": "*** Autopilot Malfunction / Trim Runaway *** #",
+          "title": "*** Autopilot Malfunction / Trim Runaway (FPI) ***",
           "items": [
             {
                           "prompt": "*** marks a memory checklist. Fly the MEMORY ITEMS from memory, then confirm them with the checklist and continue.",
@@ -2745,7 +2779,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "# AP DISC/TRIM INT",
+              "prompt": "AP DISC/TRIM INT (FPI)",
               "expectation": "PRESS AND HOLD",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -2768,7 +2802,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "# AUTOPILOT Breaker",
+              "prompt": "AUTOPILOT Breaker (FPI)",
               "expectation": "PULL",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },

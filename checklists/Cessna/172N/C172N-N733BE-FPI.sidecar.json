@@ -85,7 +85,7 @@
             "Fuel Selector => Fuel Selector – Both",
             "Alternate Static => Alternate Static – In",
             "Spare Oil (2 qt) => Spare Oil – 2 Qt",
-            "FPI Tach Logbook => FPI Tach Log – Check",
+            "FPI: Tach Logbook => FPI Tach Log – Check",
             "Baggage Door => Baggage Door – Secure"
           ]
         },
@@ -131,6 +131,7 @@
           "from": "Start",
           "color": "blue",
           "lines": [
+            "Before Start|FPI: Tow Bar => Tow Bar – Stowed",
             "Before Start|Seats, Belts, Harnesses => Seats · Belts – Adjust, Lock",
             "Before Start|Fuel Selector => Fuel Selector – Both",
             "Before Start|Avionics Master, Electrical => Avionics, Elec. – Off",
@@ -197,7 +198,8 @@
             "Brakes => Brakes – Release",
             "Departure Briefing => Departure Briefing – Aloud",
             "Emergency Briefing => Emergency Briefing – Aloud",
-            "Lights => Lights – On"
+            "Lights => Lights – On",
+            "Lineup => Lineup – Rwy, Hdg, Signs"
           ]
         },
         "TAKEOFF": {

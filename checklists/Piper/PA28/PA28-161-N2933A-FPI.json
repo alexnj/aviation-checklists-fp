@@ -165,11 +165,6 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Tow Bar",
-              "expectation": "STOW",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
               "prompt": "Baggage",
               "expectation": "SECURE, DOOR CLOSED",
               "type": "ITEM_CHALLENGE_RESPONSE"
@@ -180,7 +175,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "FPI Tach Logbook",
+              "prompt": "FPI: Tach Logbook",
               "expectation": "CHECK",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -382,6 +377,11 @@
             {
               "prompt": "When: preflight done, passengers aboard.",
               "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "FPI: Tow Bar",
+              "expectation": "STOWED",
+              "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
               "prompt": "Passenger Briefing",
@@ -764,6 +764,11 @@
             {
               "prompt": "Lights",
               "expectation": "ON",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Lineup",
+              "expectation": "CHECK RWY, HDG, SIGNS",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {"prompt": "PRE TAKEOFF COMPLETE", "type": "ITEM_TITLE"}
@@ -1529,66 +1534,6 @@
             {
               "prompt": "If fitted (TBC). Altimeter error under 50 ft unless placarded (POH 7.21).",
               "type": "ITEM_NOTE"
-            }
-          ]
-        },
-        {
-          "title": "Lost Communications",
-          "items": [
-            {
-              "prompt": "Mic Button",
-              "expectation": "NOT STUCK",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Audio Panel",
-              "expectation": "CORRECT RADIO",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Volume, Squelch",
-              "expectation": "UP, CHECK",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Frequency",
-              "expectation": "CORRECT",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Headset, Mic Jacks",
-              "expectation": "PLUGGED IN",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Circuit Breakers",
-              "expectation": "IN",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Still No Contact: Transponder",
-              "expectation": "7600",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Class D",
-              "expectation": "STAY OUTSIDE",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Traffic Flow",
-              "expectation": "DETERMINE",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Pattern",
-              "expectation": "JOIN, WATCH TOWER",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Light Signals",
-              "expectation": "ACKNOWLEDGE",
-              "type": "ITEM_CHALLENGE_RESPONSE"
             }
           ]
         },

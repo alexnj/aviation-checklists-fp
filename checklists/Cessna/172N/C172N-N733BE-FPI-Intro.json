@@ -34,7 +34,27 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "*** marks a memory checklist. FPI items and Technique notes are not from the POH.",
+              "prompt": "*** marks a memory checklist. FPI marks a club item, not from the POH.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "FPI rule: a club document requires it. FPI practice: club convention. Technique: neither POH nor club.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "(FPI) on a title or item: taken from the checkout form.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Placards: an old or incorrect placard may remain while the plane captains replace it.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "If a placard disagrees with this checklist, follow the POH and write up the placard as a squawk.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Lost communications: squawk 7600 and follow 14 CFR 91.185 and AIM 6-4-1.",
               "type": "ITEM_NOTE"
             }
           ]
@@ -43,7 +63,7 @@
           "title": "Read Me First (Checkout Marks)",
           "items": [
             {
-              "prompt": "# reflects an entry on the C172N checkout form rev. 11/2026.",
+              "prompt": "(FPI) on a title or item marks an entry on the C172N checkout form rev. 11/2026.",
               "type": "ITEM_NOTE"
             },
             {
@@ -61,7 +81,7 @@
           ]
         },
         {
-          "title": "V Speeds (KIAS) MGW 2,400 lb #",
+          "title": "V Speeds (KIAS) MGW 2,400 lb (FPI)",
           "items": [
             {
               "prompt": "VNE 160 (red line)",
@@ -205,7 +225,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "FPI Tach Logbook",
+              "prompt": "FPI: Tach Logbook",
               "expectation": "CHECK",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -275,12 +295,12 @@
               "type": "ITEM_TITLE"
             },
             {
-              "prompt": "# Oil Level",
+              "prompt": "Oil Level (FPI)",
               "expectation": "CHECK, ADD 1 QT AT 5",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Club rule: add one quart when it falls to 5 quarts. POH: never fly below 4 quarts, fill to 6 for extended flights.",
+              "prompt": "FPI rule: add one quart when it falls to 5 quarts. POH: never fly below 4 quarts, fill to 6 for extended flights.",
               "type": "ITEM_NOTE"
             },
             {
@@ -399,6 +419,15 @@
               "type": "ITEM_NOTE"
             },
             {
+              "prompt": "FPI: Tow Bar",
+              "expectation": "STOWED",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "FPI practice: tow bar off the nose gear and stowed before every start. Stowage location: to be confirmed.",
+              "type": "ITEM_NOTE"
+            },
+            {
               "prompt": "Passenger Briefing",
               "expectation": "GIVEN",
               "type": "ITEM_CHALLENGE_RESPONSE"
@@ -457,7 +486,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "# Primer",
+              "prompt": "Primer (FPI)",
               "expectation": "2 TO 6 STROKES, LOCK",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -490,7 +519,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "# Oil Pressure",
+              "prompt": "Oil Pressure (FPI)",
               "expectation": "CHECK IN 30 SEC",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -588,7 +617,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Club practice: lean on the ground to avoid plug fouling. Rich again for the runup.",
+              "prompt": "FPI practice: lean on the ground to avoid plug fouling. Rich again for the runup.",
               "type": "ITEM_NOTE"
             },
             {
@@ -803,8 +832,13 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Club practice: strobes on when crossing the hold short line, not before.",
+              "prompt": "FPI practice: strobes on when crossing the hold short line, not before.",
               "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Lineup",
+              "expectation": "CHECK RWY, HDG, SIGNS",
+              "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
               "prompt": "PRE TAKEOFF COMPLETE",
@@ -1338,7 +1372,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "# Oil Level",
+              "prompt": "Oil Level (FPI)",
               "expectation": "CHECK, 2 QT SPARE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },

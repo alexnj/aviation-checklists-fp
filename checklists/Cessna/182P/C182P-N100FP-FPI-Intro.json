@@ -33,7 +33,27 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "*** marks a memory checklist. FPI items and Technique notes are not from the POH.",
+              "prompt": "*** marks a memory checklist. FPI marks a club item, not from the POH.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "FPI rule: a club document requires it. FPI practice: club convention. Technique: neither POH nor club.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "(FPI) on a title or item: taken from the checkout form.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Placards: an old or incorrect placard may remain while the plane captains replace it.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "If a placard disagrees with this checklist, follow the POH and write up the placard as a squawk.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Lost communications: squawk 7600 and follow 14 CFR 91.185 and AIM 6-4-1.",
               "type": "ITEM_NOTE"
             }
           ]
@@ -42,7 +62,7 @@
           "title": "Read Me First (Checkout Marks)",
           "items": [
             {
-              "prompt": "# reflects an entry on the 182P checkout form rev 11/18/2026",
+              "prompt": "(FPI) on a title or item marks an entry on the 182P checkout form rev 11/18/2026",
               "type": "ITEM_NOTE"
             },
             {
@@ -56,7 +76,7 @@
           ]
         },
         {
-          "title": "V Speeds (MPH IAS) MGW 2,950 lb #",
+          "title": "V Speeds (MPH IAS) MGW 2,950 lb (FPI)",
           "items": [
             {
               "prompt": "N100FP reads MPH, not knots (N1080M reads knots).",
@@ -216,7 +236,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "# Annunciators",
+              "prompt": "Annunciators (FPI)",
               "expectation": "TEST SWITCH",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -239,7 +259,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "FPI Tach Logbook",
+              "prompt": "FPI: Tach Logbook",
               "expectation": "CHECK",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -249,7 +269,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "# Baggage Door",
+              "prompt": "Baggage Door (FPI)",
               "expectation": "SECURE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -416,7 +436,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Club: add 1 qt when the level falls to 9. Keep 2 qt in the baggage area and replace one if you use it.",
+              "prompt": "FPI rule: add 1 qt when the level falls to 9. Keep 2 qt in the baggage area and replace one if you use it.",
               "type": "ITEM_NOTE"
             },
             {
@@ -425,7 +445,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "# Extra Drain (nose gear)",
+              "prompt": "Extra Drain (nose gear) (FPI)",
               "expectation": "DRAIN, CHECK",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -466,6 +486,15 @@
               "type": "ITEM_NOTE"
             },
             {
+              "prompt": "FPI: Tow Bar",
+              "expectation": "STOWED",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "FPI practice: tow bar off the nose gear and stowed before every start. Stowage location: to be confirmed.",
+              "type": "ITEM_NOTE"
+            },
+            {
               "prompt": "Passenger Briefing",
               "expectation": "GIVEN",
               "type": "ITEM_CHALLENGE_RESPONSE"
@@ -480,7 +509,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "# Radio Master",
+              "prompt": "Radio Master (FPI)",
               "expectation": "OFF",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -556,7 +585,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "# Fuel Totalizer (FS-450)",
+              "prompt": "Fuel Totalizer (FS-450) (FPI)",
               "expectation": "ENTER FUEL",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -655,7 +684,7 @@
           ]
         },
         {
-          "title": "FS-450 Fuel Totalizer (Power Up) #",
+          "title": "FS-450 Fuel Totalizer (Power Up) (FPI)",
           "items": [
             {
               "prompt": "The FS-450 only subtracts fuel used from what you enter: check the tanks every flight. Buttons: STEP left, AUTO right.",
@@ -752,10 +781,10 @@
             },
             {
               "type": "ITEM_NOTE",
-              "prompt": "Club practice: lean on the ground to avoid plug fouling. Best power again for the runup."
+              "prompt": "FPI practice: lean on the ground to avoid plug fouling. Best power again for the runup."
             },
             {
-              "prompt": "# Radio Master",
+              "prompt": "Radio Master (FPI)",
               "expectation": "ON",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -855,7 +884,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "# Engine Monitor",
+              "prompt": "Engine Monitor (FPI)",
               "expectation": "HOLD LF 5S",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -906,7 +935,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "# Engine Monitor",
+              "prompt": "Engine Monitor (FPI)",
               "expectation": "HOLD LF, EXIT",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -916,7 +945,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "# Doors, Window",
+              "prompt": "Doors, Window (FPI)",
               "expectation": "CLOSED, LOCKED",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -1039,8 +1068,13 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Club practice: strobes on when crossing the hold short line, not before.",
+              "prompt": "FPI practice: strobes on when crossing the hold short line, not before.",
               "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Lineup",
+              "expectation": "CHECK RWY, HDG, SIGNS",
+              "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
               "prompt": "PRE TAKEOFF COMPLETE",
@@ -1207,7 +1241,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "# Engine Instruments",
+              "prompt": "Engine Instruments (FPI)",
               "expectation": "CHECK, GREEN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             }
@@ -1242,7 +1276,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "# Engine Instruments",
+              "prompt": "Engine Instruments (FPI)",
               "expectation": "CHECK, CHT",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -1276,7 +1310,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "FPI: lean in cruise only below 65% power; peak EGT only at 55% or less; never lean of peak.",
+              "prompt": "FPI rule: lean in cruise only below 65% power; peak EGT only at 55% or less; never lean of peak.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1284,7 +1318,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "# Engine Instruments",
+              "prompt": "Engine Instruments (FPI)",
               "expectation": "CHECK, CHT <380°F",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -1313,7 +1347,7 @@
           ]
         },
         {
-          "title": "Leaning (EDM-700 LeanFind) #",
+          "title": "Leaning (EDM-700 LeanFind) (FPI)",
           "items": [
             {
               "prompt": "Buttons: STEP (left), LF (right). Lean only at 55% power or less for peak (club: below 65% power).",
@@ -1792,7 +1826,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "FPI Tach Logbook",
+              "prompt": "FPI: Tach Logbook",
               "expectation": "ENTRY MADE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -1980,7 +2014,7 @@
           ]
         },
         {
-          "title": "EDM-700 Alarm (Flashing) #",
+          "title": "EDM-700 Alarm (Flashing) (FPI)",
           "items": [
             {
               "prompt": "A flashing value is an alarm: read its label first. Never silence CHT or OIL blind.",
@@ -2079,7 +2113,7 @@
           ]
         },
         {
-          "title": "Alternator and Main Battery Failure #",
+          "title": "Alternator and Main Battery Failure (FPI)",
           "items": [
             {
               "prompt": "*** marks a memory checklist. Fly the MEMORY ITEMS from memory, then confirm them with the checklist and continue.",
@@ -2139,7 +2173,7 @@
           ]
         },
         {
-          "title": "Vacuum Failure #",
+          "title": "Vacuum Failure (FPI)",
           "items": [
             {
               "prompt": "Vacuum gyros run on engine-driven pumps; N100FP adds an electric alternate pump.",
@@ -2194,7 +2228,7 @@
           ]
         },
         {
-          "title": "Autopilot Malfunction #",
+          "title": "Autopilot Malfunction (FPI)",
           "items": [
             {
               "prompt": "S-TEC System 40/50 (handbook on board): ON/OFF, ALT, NAV, APR, HDG/STB knob, no REV.",
@@ -2207,6 +2241,11 @@
             {
               "prompt": "Control Wheel",
               "expectation": "HOLD FIRMLY",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "AP Disconnect (Yoke)",
+              "expectation": "PRESS",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {

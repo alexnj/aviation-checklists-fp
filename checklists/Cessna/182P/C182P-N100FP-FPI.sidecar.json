@@ -13,25 +13,29 @@
         "subtitle": "Memory aid for proficient pilots. Not a substitute for the Owner's Manual or the full checklist. MPH.",
         "columns": [
           [
-            "INITIAL",
-            "EXTERIOR",
-            "START"
+            "COCKPIT",
+            "LEFT WING",
+            "TAIL",
+            "RIGHT WING",
+            "NOSE"
           ],
           [
+            "START",
             "FLOODED START",
             "BEFORE TAXI",
-            "RUN-UP",
-            "PRE-TAKEOFF"
+            "RUN-UP"
           ],
           [
+            "PRE-TAKEOFF",
             "TAKEOFF",
             "SHORT / SOFT TAKEOFF",
             "CLIMB",
             "CRUISE",
-            "DESCENT",
-            "BEFORE LANDING"
+            "DESCENT"
           ],
           [
+            "BEFORE LANDING",
+            "LANDING",
             "SHORT FIELD LANDING",
             "GO AROUND",
             "AFTER LANDING",
@@ -73,53 +77,11 @@
         "data": "N100FP DATA"
       },
       "sections": {
-        "INITIAL": {
-          "from": "Preflight Inspection",
-          "color": "blue",
-          "lines": [
-            "Wx, W&B, Performance => Wx · W&B · Performance",
-            "Documents (ARROW) => Papers – ARROW",
-            "Tach Hours => Tach – Hold L, Read",
-            "Control Lock => Control Lock – Remove",
-            "Master Switch~1 => Master – On",
-            "AUX INST AIR => AUX INST AIR – Off",
-            "EMERG AVIONICS => EMERG AVIONICS – Off",
-            "Flaps => Flaps – Extend",
-            "Lights, Pitot Heat => Lights · Pitot – Test",
-            "Stall Warning => Stall Warning – Test",
-            "Annunciators => Annunciators – Test",
-            "Fuel Quantity~1 => Fuel Gauges – Check",
-            "Master Switch~2 => Master – Off",
-            "Alternate Static => Alt Static – Check",
-            "FPI Tach Logbook => FPI Tach Logbook – Check"
-          ]
-        },
-        "EXTERIOR": {
-          "from": "Preflight Inspection",
-          "color": "blue",
-          "lines": [
-            "Fuel Sump Drain~1 => Sumps – Sample (both)",
-            "Fuel Quantity~2 => Fuel Qty · Caps – Secure",
-            "Fuel Tank Vent~1 => Tank Vents – Clear",
-            "Pitot Tube => Pitot Tube – Clear",
-            "Static Ports (both) => Static Ports – Clear",
-            "Aileron, Flap~1 => Ailerons · Flaps",
-            "Elevator, Rudder, Trim => Elevator · Rudder · Trim",
-            "Main Wheel, Brake, Tire~1 => Gear · Tires · Brakes",
-            "Propeller, Spinner => Prop · Spinner",
-            "Exhaust System => Exhaust System",
-            "Carb Air Filter => Carb Air Filter",
-            "Oil Level => Oil – 9 Qt Min, 12 Full",
-            "Fuel Strainer => Strainer – Drain 4 sec",
-            "Extra Drain (nose gear) => Extra Drain – Check",
-            "Tie-Down, Chocks~1 => Chocks · Ties – Remove",
-            "Final Walkaround => Final Walk Around"
-          ]
-        },
         "START": {
           "from": "Start",
           "color": "blue",
           "lines": [
+            "Before Start|FPI: Tow Bar => Tow Bar – Stowed",
             "Before Start|Seats, Belts, Harness => Seats · Belts – Set",
             "Before Start|Radio Master => Radio Master – Off",
             "Before Start|Radios, Autopilot, Elect. => Radios · A/P · Elect – Off",
@@ -193,7 +155,8 @@
             "Transponder => XPDR – Set",
             "Departure Briefing => Departure Briefing – Aloud",
             "Emergency Briefing => Emergency Briefing – Aloud",
-            "Landing Light, Strobes => Landing Light · Strobes – On"
+            "Landing Light, Strobes => Landing Light · Strobes – On",
+            "Lineup => Lineup – Rwy, Hdg, Signs"
           ]
         },
         "TAKEOFF": {
@@ -317,7 +280,7 @@
             "EMERG AVIONICS => EMERG AVIONICS – Off",
             "ELT => ELT – Verify Silent",
             "Control Lock => Control Lock – Install",
-            "FPI Tach Logbook => FPI Logbook – Complete",
+            "FPI: Tach Logbook => FPI Logbook – Complete",
             "Fuel Selector (Refuel) => Refuel – Selector L or R",
             "Chocks, Tie-Downs => Chocks · Ties",
             "Pitot Cover => Pitot Cover",
@@ -542,6 +505,86 @@
           "lines": [
             "Alternate Static Source => Alt Static – Pull On",
             "!High in Cruise, Low on Approach"
+          ]
+        },
+        "COCKPIT": {
+          "from": "Preflight Inspection",
+          "color": "blue",
+          "lines": [
+            "Wx, W&B, Performance => Wx · W&B · Performance",
+            "Documents (ARROW) => Papers – ARROW",
+            "Tach Hours => Tach – Hold L, Read",
+            "Control Lock => Control Lock – Remove",
+            "Master Switch~1 => Master – On",
+            "AUX INST AIR => AUX INST AIR – Off",
+            "EMERG AVIONICS => EMERG AVIONICS – Off",
+            "Flaps => Flaps – Extend",
+            "Lights, Pitot Heat => Lights · Pitot – Test",
+            "Stall Warning => Stall Warning – Test",
+            "Annunciators => Annunciators – Test",
+            "Fuel Quantity~1 => Fuel Gauges – Check",
+            "Master Switch~2 => Master – Off",
+            "Alternate Static => Alt Static – Check",
+            "FPI: Tach Logbook => FPI Tach Logbook – Check"
+          ]
+        },
+        "LEFT WING": {
+          "from": "Preflight Inspection",
+          "color": "blue",
+          "lines": [
+            "Main Wheel, Brake, Tire~1 => L Main Gear · Tire · Brake",
+            "Fuel Sump Drain~1 => L Sump – Sample",
+            "Fuel Quantity~2 => L Fuel Qty · Cap – Secure",
+            "Fuel Tank Vent~1 => L Vent – Clear",
+            "Pitot Tube => Pitot Tube – Clear",
+            "Aileron, Flap~1 => L Aileron · Flap",
+            "Tie-Down, Chocks~1 => L Chocks · Tie – Remove"
+          ]
+        },
+        "TAIL": {
+          "from": "Preflight Inspection",
+          "color": "blue",
+          "lines": [
+            "Elevator, Rudder, Trim => Elevator · Rudder · Trim",
+            "Tail Tie-Down => Tail Tie-Down – Remove"
+          ]
+        },
+        "RIGHT WING": {
+          "from": "Preflight Inspection",
+          "color": "blue",
+          "lines": [
+            "Aileron, Flap~2 => R Aileron · Flap",
+            "Tie-Down, Chocks~2 => R Chocks · Tie – Remove",
+            "Fuel Tank Vent~2 => R Vent – Clear",
+            "Fuel Quantity~3 => R Fuel Qty · Cap – Secure",
+            "Fuel Sump Drain~2 => R Sump – Sample",
+            "Main Wheel, Brake, Tire~2 => R Main Gear · Tire · Brake"
+          ]
+        },
+        "NOSE": {
+          "from": "Preflight Inspection",
+          "color": "blue",
+          "lines": [
+            "Static Ports (both) => Static Ports – Clear",
+            "Propeller, Spinner => Prop · Spinner",
+            "Exhaust System => Exhaust System",
+            "Carb Air Filter => Carb Air Filter",
+            "Oil Level => Oil – 9 Qt Min, 12 Full",
+            "Fuel Strainer => Strainer – Drain 4 sec",
+            "Extra Drain (nose gear) => Extra Drain – Check",
+            "Final Walkaround => Final Walk Around"
+          ]
+        },
+        "LANDING": {
+          "from": "Normal Landing",
+          "color": "yellow",
+          "lines": [
+            "Flaps => Flaps – As Reqd (<110 MPH)",
+            "Airspeed => Final – 70-80 MPH",
+            "Trim => Trim – Nose-Up",
+            "Touchdown => Touchdown – Mains First",
+            "Nose Wheel => Nose Wheel – Lower Gently",
+            "Brakes => Brakes – Minimum"
           ]
         }
       }

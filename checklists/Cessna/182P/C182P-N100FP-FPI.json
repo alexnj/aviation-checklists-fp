@@ -176,7 +176,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "FPI Tach Logbook",
+              "prompt": "FPI: Tach Logbook",
               "expectation": "CHECK",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -329,7 +329,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Club: add 1 qt at 9. Keep 2 qt in the baggage area.",
+              "prompt": "FPI rule: add 1 qt at 9. Keep 2 qt in the baggage area.",
               "type": "ITEM_NOTE"
             },
             {
@@ -362,6 +362,11 @@
             {
               "prompt": "When: preflight done, passengers aboard.",
               "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "FPI: Tow Bar",
+              "expectation": "STOWED",
+              "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
               "prompt": "Passenger Briefing",
@@ -791,6 +796,11 @@
             {
               "prompt": "Landing Light, Strobes",
               "expectation": "ON",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Lineup",
+              "expectation": "CHECK RWY, HDG, SIGNS",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {"prompt": "PRE TAKEOFF COMPLETE", "type": "ITEM_TITLE"}
@@ -1436,7 +1446,11 @@
               "expectation": "INSTALL",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {"prompt": "FPI Tach Logbook", "expectation": "ENTRY MADE", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {
+              "prompt": "FPI: Tach Logbook",
+              "expectation": "ENTRY MADE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
             {
               "prompt": "Refuel",
               "expectation": "AFTER EVERY FLIGHT",
@@ -1594,7 +1608,7 @@
           "title": "EDM-700 Alarm (Flashing)",
           "items": [
             {
-              "prompt": "Red lines on the EDM and gauge (about 450 to 460°F CHT) are too high to use. Club limit: hottest CHT below 380°F, redline 400°F.",
+              "prompt": "Red lines on the EDM and gauge (about 450 to 460°F CHT) are too high to use. FPI rule: hottest CHT below 380°F, redline 400°F.",
               "type": "ITEM_NOTE"
             },
             {

@@ -34,7 +34,27 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "*** marks a memory checklist. FPI items and Technique notes are not from the POH.",
+              "prompt": "*** marks a memory checklist. FPI marks a club item, not from the POH.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "FPI rule: a club document requires it. FPI practice: club convention. Technique: neither POH nor club.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "(FPI) on a title or item: taken from the checkout form.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Placards: an old or incorrect placard may remain while the plane captains replace it.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "If a placard disagrees with this checklist, follow the POH and write up the placard as a squawk.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Lost communications: squawk 7600 and follow 14 CFR 91.185 and AIM 6-4-1.",
               "type": "ITEM_NOTE"
             }
           ]
@@ -297,7 +317,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "FPI at LVK: refuel to 25 gal per side using the visual fuel gauges on the wing. Do not top off.",
+              "prompt": "FPI rule: at LVK, refuel to 25 gal per side using the visual fuel gauges on the wing. Do not top off.",
               "type": "ITEM_NOTE"
             },
             {
@@ -579,6 +599,15 @@
               "type": "ITEM_NOTE"
             },
             {
+              "prompt": "FPI: Tow Bar",
+              "expectation": "STOWED",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "FPI practice: tow bar off the nose gear and stowed before every start. Stowage location: to be confirmed.",
+              "type": "ITEM_NOTE"
+            },
+            {
               "prompt": "Passenger Briefing",
               "expectation": "GIVEN",
               "type": "ITEM_CHALLENGE_RESPONSE"
@@ -728,7 +757,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "No beacon is fitted. FPI: turn on the wingtip recognition lights before start in place of a beacon.",
+              "prompt": "No beacon is fitted. FPI practice: turn on the wingtip recognition lights before start in place of a beacon.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1424,7 +1453,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Club practice: strobes on when crossing the hold short line, not before.",
+              "prompt": "FPI practice: strobes on when crossing the hold short line, not before.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1705,7 +1734,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "FPI practice descent: 18\" MAP, 2300 to 2400 RPM.",
+              "prompt": "Technique, descent: 18\" MAP, 2300 to 2400 RPM.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1833,7 +1862,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "FPI pattern practice (technique, not POH). Prop full forward and gear down throughout the pattern.",
+              "prompt": "Technique, pattern: prop full forward and gear down throughout the pattern.",
               "type": "ITEM_NOTE"
             },
             {
@@ -2131,7 +2160,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Club rule: refuel after flight if more than 1 tach hour since the last fill (Owner-Operator Information Sheet).",
+              "prompt": "FPI rule: refuel after flight if more than 1 tach hour since the last fill (Owner-Operator Information Sheet).",
               "type": "ITEM_NOTE"
             },
             {

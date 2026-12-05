@@ -13,11 +13,14 @@
         "subtitle": "Memory aid for proficient pilots. Not a substitute for the POH or the full checklist. KIAS.",
         "columns": [
           [
-            "INITIAL",
-            "EXTERIOR",
-            "BEFORE START"
+            "INTERIOR",
+            "LEFT WING / GEAR",
+            "EMPENNAGE",
+            "RIGHT WING / GEAR",
+            "NOSE"
           ],
           [
+            "BEFORE START",
             "COLD START: PRIME",
             "WARM START: NO PRIME",
             "FLOODED START",
@@ -35,6 +38,7 @@
           ],
           [
             "BEFORE LANDING",
+            "LANDING",
             "SHORT FIELD LANDING",
             "GO AROUND",
             "AFTER LANDING",
@@ -76,57 +80,11 @@
         "data": "N5772R DATA"
       },
       "sections": {
-        "INITIAL": {
-          "from": "Preflight Inspection",
-          "color": "blue",
-          "lines": [
-            "Control Wheel Lock => Control Lock – Remove",
-            "Documents (ARROW) => Papers – ARROW",
-            "Tach Hours => Tach – Hold L, Read",
-            "Ignition Switch => Ignition – Off",
-            "Landing Gear Switch => Gear Sw – Down (Pull Out)",
-            "Master Switch~1 => Master – On",
-            "Fuel Quantity Indicators => Fuel Quantity – Check",
-            "Annunciator / Gear Lights => Annunc / Gear Lights – Test",
-            "Lights & Pitot Heat => Lights, Pitot Heat – Test",
-            "Master Switch~2 => Master – Off",
-            "Fuel Selector R, L => Fuel Sel R, L – 5 Sec Ea",
-            "Circuit Breakers => Circuit Breakers – In",
-            "Alternate Static => Alt Static – Off (In)"
-          ]
-        },
-        "EXTERIOR": {
-          "from": "Preflight Inspection",
-          "color": "blue",
-          "lines": [
-            "Main Gear, Tire, Brake~1 => L Main Gear · Tire · Brake",
-            "Wing Fuel Sump Drains~1 => L Sump – Drain",
-            "Fuel Qty & Cap~1 => L Fuel Qty, Cap – Check",
-            "Fuel Tank Vent~1 => L Vent – Clear",
-            "Pitot & Stall Vane => Pitot, Stall Vane – Clear",
-            "Pitot System Drain Valve => Pitot / Static Drains – Press",
-            "Static Ports => Static Ports – Clear",
-            "Elevator, Rudder => Elevator, Rudder – Free",
-            "Dorsal Fin Fresh Air Vent => Dorsal Vent – Clear",
-            "Tailcone Access Door => Tailcone Door – Secure",
-            "Flap, Aileron, Linkage => R Wing Controls – Check",
-            "Fuel Qty & Cap~2 => R Fuel Qty, Cap – Check",
-            "Wing Fuel Sump Drains~2 => R Sump – Drain",
-            "Main Gear, Tire, Brake~2 => R Main Gear · Tire · Brake",
-            "Fuel Drain, Gascolator => Gascolator – Drain",
-            "Oil (Min 5, Max 8 qt) => Oil – 5 Min, 8 Max",
-            "Cowl Fasteners & Flaps => Cowl, Cowl Flaps – Secure",
-            "Prop & Spinner => Prop, Spinner – Check",
-            "Air Inlets & Filter => Air Inlets – Clear, Plugs Out",
-            "Nose Gear, Tire, Linkage => Nose Gear · Tire · Linkage",
-            "Baggage Door => Baggage Door – Secure",
-            "Final Walkaround => Final Walkaround – Done"
-          ]
-        },
         "BEFORE START": {
           "from": "Before Start",
           "color": "blue",
           "lines": [
+            "FPI: Tow Bar => Tow Bar – Stowed",
             "Avionics Master Switch => Avionics Master – Off",
             "ELT => ELT – Arm",
             "Fuel Selector => Fuel Selector – Fuller Tank",
@@ -224,7 +182,8 @@
             "ADS-B (GDL 88) => ADS-B – No Datalink Msg",
             "Departure Briefing => Departure Briefing – Aloud",
             "Emergency Briefing => Emergency Briefing – Aloud",
-            "Landing Light / Strobe Light => Landing Light, Strobe – On"
+            "Landing Light / Strobe Light => Landing Light, Strobe – On",
+            "Lineup => Lineup – Rwy, Hdg, Signs"
           ]
         },
         "TAKEOFF": {
@@ -304,8 +263,7 @@
             "Seat Backs / Belts => Seat Backs, Belts – Secure",
             "Ram Air => Ram Air – Off",
             "Autopilot => Autopilot – Off",
-            "Parking Brake => Park Brake – Off (Recheck)",
-            "Normal Landing|Airspeed => Final – 71 KIAS"
+            "Parking Brake => Park Brake – Off (Recheck)"
           ]
         },
         "SHORT FIELD LANDING": {
@@ -627,6 +585,82 @@
             "Throttle~2 => Throttle – 1200 RPM",
             "Mixture~2 => Mixture – Slowly Rich",
             "Oil Pressure => Oil Press. – Green in 30s"
+          ]
+        },
+        "INTERIOR": {
+          "from": "Preflight Inspection",
+          "color": "blue",
+          "lines": [
+            "Control Wheel Lock => Control Lock – Remove",
+            "Documents (ARROW) => Papers – ARROW",
+            "Tach Hours => Tach – Hold L, Read",
+            "Ignition Switch => Ignition – Off",
+            "Landing Gear Switch => Gear Sw – Down (Pull Out)",
+            "Master Switch~1 => Master – On",
+            "Fuel Quantity Indicators => Fuel Quantity – Check",
+            "Annunciator / Gear Lights => Annunc / Gear Lights – Test",
+            "Lights & Pitot Heat => Lights, Pitot Heat – Test",
+            "Master Switch~2 => Master – Off",
+            "Fuel Selector R, L => Fuel Sel R, L – 5 Sec Ea",
+            "Circuit Breakers => Circuit Breakers – In",
+            "Alternate Static => Alt Static – Off (In)"
+          ]
+        },
+        "LEFT WING / GEAR": {
+          "from": "Preflight Inspection",
+          "color": "blue",
+          "lines": [
+            "Main Gear, Tire, Brake~1 => L Main Gear · Tire · Brake",
+            "Wing Fuel Sump Drains~1 => L Sump – Drain",
+            "Fuel Qty & Cap~1 => L Fuel Qty, Cap – Check",
+            "Fuel Tank Vent~1 => L Vent – Clear",
+            "Pitot & Stall Vane => Pitot, Stall Vane – Clear",
+            "Pitot System Drain Valve => Pitot / Static Drains – Press"
+          ]
+        },
+        "EMPENNAGE": {
+          "from": "Preflight Inspection",
+          "color": "blue",
+          "lines": [
+            "Static Ports => Static Ports – Clear",
+            "Elevator, Rudder => Elevator, Rudder – Free",
+            "Dorsal Fin Fresh Air Vent => Dorsal Vent – Clear",
+            "Tailcone Access Door => Tailcone Door – Secure"
+          ]
+        },
+        "RIGHT WING / GEAR": {
+          "from": "Preflight Inspection",
+          "color": "blue",
+          "lines": [
+            "Flap, Aileron, Linkage => R Wing Controls – Check",
+            "Fuel Qty & Cap~2 => R Fuel Qty, Cap – Check",
+            "Wing Fuel Sump Drains~2 => R Sump – Drain",
+            "Main Gear, Tire, Brake~2 => R Main Gear · Tire · Brake"
+          ]
+        },
+        "NOSE": {
+          "from": "Preflight Inspection",
+          "color": "blue",
+          "lines": [
+            "Fuel Drain, Gascolator => Gascolator – Drain",
+            "Oil (Min 5, Max 8 qt) => Oil – 5 Min, 8 Max",
+            "Cowl Fasteners & Flaps => Cowl, Cowl Flaps – Secure",
+            "Prop & Spinner => Prop, Spinner – Check",
+            "Air Inlets & Filter => Air Inlets – Clear, Plugs Out",
+            "Nose Gear, Tire, Linkage => Nose Gear · Tire · Linkage",
+            "Baggage Door => Baggage Door – Secure",
+            "Final Walkaround => Final Walkaround – Done"
+          ]
+        },
+        "LANDING": {
+          "from": "Normal Landing",
+          "color": "yellow",
+          "lines": [
+            "Landing Gear => Gear – Light + Floor Ind",
+            "Flaps => Flaps – Full Down",
+            "Airspeed => Final – 71 KIAS",
+            "Touchdown => Touchdown – Mains First",
+            "Braking => Braking – Minimum"
           ]
         }
       }

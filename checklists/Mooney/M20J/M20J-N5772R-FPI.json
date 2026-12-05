@@ -149,7 +149,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "FPI at LVK: refuel to 25 gal/side (wing gauges). No top-off.",
+              "prompt": "FPI rule: at LVK, 25 gal/side (wing gauges). No top-off.",
               "type": "ITEM_NOTE"
             },
             {
@@ -358,6 +358,11 @@
             {
               "prompt": "When: preflight done, passengers aboard.",
               "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "FPI: Tow Bar",
+              "expectation": "STOWED",
+              "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
               "prompt": "Passenger Briefing",

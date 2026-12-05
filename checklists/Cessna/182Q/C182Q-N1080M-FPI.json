@@ -173,7 +173,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "FPI Tach Logbook",
+              "prompt": "FPI: Tach Logbook",
               "expectation": "CHECK VS EIS TACH",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -345,6 +345,11 @@
             {
               "prompt": "When: preflight done, passengers aboard.",
               "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "FPI: Tow Bar",
+              "expectation": "STOWED",
+              "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
               "prompt": "Passenger Briefing",
@@ -615,6 +620,11 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
+              "prompt": "Electric Trim",
+              "expectation": "CHECK BOTH WAYS",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
               "prompt": "Cowl Flaps",
               "expectation": "OPEN",
               "type": "ITEM_CHALLENGE_RESPONSE"
@@ -769,6 +779,11 @@
               "expectation": "ON",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {
+              "prompt": "Lineup",
+              "expectation": "CHECK RWY, HDG, SIGNS",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
             {"prompt": "PRE TAKEOFF COMPLETE", "type": "ITEM_TITLE"}
           ]
         },
@@ -777,7 +792,7 @@
           "items": [
             {
               "prompt": "Flaps",
-              "expectation": "10° (CLUB)",
+              "expectation": "10° (FPI)",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -990,7 +1005,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Club standard: lean in cruise only below 65% power.",
+              "prompt": "FPI rule: lean in cruise only below 65% power.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1352,7 +1367,11 @@
               "expectation": "INSTALL",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {"prompt": "FPI Tach Logbook", "expectation": "ENTRY MADE", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {
+              "prompt": "FPI: Tach Logbook",
+              "expectation": "ENTRY MADE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
             {
               "prompt": "Refuel",
               "expectation": "AFTER EVERY FLIGHT",

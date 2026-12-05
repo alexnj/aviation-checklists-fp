@@ -37,6 +37,7 @@
             "BEFORE LANDING",
             "LANDING",
             "SHORT FIELD LANDING",
+            "GO AROUND",
             "AFTER LANDING",
             "SECURING"
           ]
@@ -57,8 +58,7 @@
             "ENGINE FIRE: START",
             "FIRE IN FLIGHT",
             "ELECTRIC TRIM RUNAWAY",
-            "SPIN",
-            "GO AROUND"
+            "SPIN"
           ],
           [
             "CARB ICE",
@@ -82,7 +82,7 @@
             "Flaps, Trim => Flaps · Trim – Check",
             "Pitot, Static Drains => Pitot · Static Drains",
             "Spare Oil (2 qt) => Spare Oil – 2 Qt",
-            "FPI Tach Logbook => FPI Tach Log – Check",
+            "FPI: Tach Logbook => FPI Tach Log – Check",
             "Tach Hours => Tach – Hold L, Read"
           ]
         },
@@ -138,6 +138,7 @@
           "from": "Start (Cold)",
           "color": "blue",
           "lines": [
+            "Before Start|FPI: Tow Bar => Tow Bar – Stowed",
             "Throttle => Throttle – Open 1/4 Inch",
             "Master Switch => Master Switch – On",
             "Electric Fuel Pump => Electric Fuel Pump – On",
@@ -204,7 +205,8 @@
             "ADS-B (GDL 88) => ADS-B – No Datalink Msg",
             "Departure Briefing => Departure Briefing – Aloud",
             "Emergency Briefing => Emergency Briefing – Aloud",
-            "Lights => Lights – On"
+            "Lights => Lights – On",
+            "Lineup => Lineup – Rwy, Hdg, Signs"
           ]
         },
         "TAKEOFF": {
@@ -538,6 +540,7 @@
             "BEFORE LANDING",
             "LANDING",
             "SHORT FIELD LANDING",
+            "GO AROUND",
             "AFTER LANDING",
             "SECURING"
           ]
@@ -558,8 +561,7 @@
             "ENGINE FIRE: START",
             "FIRE IN FLIGHT",
             "ELECTRIC TRIM RUNAWAY",
-            "SPIN",
-            "GO AROUND"
+            "SPIN"
           ],
           [
             "CARB ICE",
@@ -582,7 +584,7 @@
             "Flaps, Trim => Flaps · Trim – Check",
             "Pitot, Static Drains => Pitot · Static Drains",
             "Spare Oil (2 qt) => Spare Oil – 2 Qt",
-            "FPI Tach Logbook => FPI Tach Log – Check"
+            "FPI: Tach Logbook => FPI Tach Log – Check"
           ]
         },
         "RIGHT WING": {
@@ -637,6 +639,7 @@
           "from": "Start (Cold)",
           "color": "blue",
           "lines": [
+            "Before Start|FPI: Tow Bar => Tow Bar – Stowed",
             "Throttle => Throttle – Open 1/4 Inch",
             "Master Switch => Master Switch – On",
             "Electric Fuel Pump => Electric Fuel Pump – On",
@@ -702,7 +705,8 @@
             "ADS-B (GDL 88) => ADS-B – No Datalink Msg",
             "Departure Briefing => Departure Briefing – Aloud",
             "Emergency Briefing => Emergency Briefing – Aloud",
-            "Lights => Lights – On"
+            "Lights => Lights – On",
+            "Lineup => Lineup – Rwy, Hdg, Signs"
           ]
         },
         "TAKEOFF": {
