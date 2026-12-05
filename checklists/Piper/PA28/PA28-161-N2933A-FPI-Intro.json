@@ -1608,7 +1608,7 @@
             },
             {
               "prompt": "FPI: Cabin, Windshield",
-              "expectation": "CLEAN, TRASH OUT",
+              "expectation": "CLEAN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -1645,7 +1645,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "FPI practice: fit the Piper lock strap from wheel to throttle quadrant. No strap: seat belt through the wheel, snug (POH 4.35).",
+              "prompt": "FPI practice: Piper lock strap from wheel to throttle quadrant. No strap: seat belt through the wheel, snug (POH 4.35).",
               "type": "ITEM_NOTE"
             },
             {

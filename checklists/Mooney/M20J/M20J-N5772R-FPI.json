@@ -1395,7 +1395,7 @@
             },
             {
               "prompt": "Throttle",
-              "expectation": "1000-1200 RPM UNTIL CHT DROPS",
+              "expectation": "1000-1200 RPM TO COOL",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -1454,7 +1454,7 @@
             },
             {
               "prompt": "FPI: Cabin, Windshield",
-              "expectation": "CLEAN, TRASH OUT",
+              "expectation": "CLEAN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -2301,12 +2301,12 @@
             },
             {
               "prompt": "Mixture",
-              "expectation": "ADVANCE SLOWLY TOWARD RICH UNTIL ENGINE STARTS",
+              "expectation": "ADVANCE SLOWLY TO RICH",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
               "prompt": "Throttle",
-              "expectation": "RETARD TO DESIRED POWER (ON RESTART)",
+              "expectation": "SET DESIRED POWER",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {

@@ -1422,7 +1422,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "MSG flashing on the GTN: touch it and read the DATALINK message. Normal at power-up until GPS is acquired (GDL 88 AFMS 4.1).",
+              "prompt": "MSG flashing on the GTN: touch it, read the DATALINK message. Normal until GPS is acquired (GDL 88 AFMS 4.1).",
               "type": "ITEM_NOTE"
             },
             {
@@ -1815,7 +1815,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "The floor gear indicator is mechanical, independent of the gear lights. Check it every time: it cannot fail the same way.",
+              "prompt": "The floor gear indicator is mechanical, independent of the gear lights, so it cannot fail the same way. Check it.",
               "type": "ITEM_NOTE"
             },
             {
@@ -2079,7 +2079,7 @@
             },
             {
               "prompt": "Throttle",
-              "expectation": "1000-1200 RPM UNTIL CHT DROPS",
+              "expectation": "1000-1200 RPM TO COOL",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -2158,7 +2158,7 @@
             },
             {
               "prompt": "FPI: Cabin, Windshield",
-              "expectation": "CLEAN, TRASH OUT",
+              "expectation": "CLEAN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -2434,7 +2434,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "If above procedures do not initiate retraction process, check emergency manual extension lever on floor for proper position.",
+              "prompt": "If the gear still will not retract, check the manual extension lever on the floor is in its normal position.",
               "type": "ITEM_NOTE"
             }
           ]
@@ -3172,12 +3172,12 @@
             },
             {
               "prompt": "Mixture",
-              "expectation": "ADVANCE SLOWLY TOWARD RICH UNTIL ENGINE STARTS",
+              "expectation": "ADVANCE SLOWLY TO RICH",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
               "prompt": "Throttle",
-              "expectation": "RETARD TO DESIRED POWER (ON RESTART)",
+              "expectation": "SET DESIRED POWER",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -3633,7 +3633,7 @@
               "type": "ITEM_WARNING"
             },
             {
-              "prompt": "Maximum altitude loss from an autopilot malfunction: cruise, climb or descent 400 ft; maneuvering 90 ft; approach 90 ft.",
+              "prompt": "Max altitude loss from an autopilot malfunction: cruise, climb or descent 400 ft; maneuvering or approach 90 ft.",
               "type": "ITEM_NOTE"
             }
           ]

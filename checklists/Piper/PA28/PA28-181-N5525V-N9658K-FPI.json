@@ -1274,7 +1274,7 @@
             },
             {
               "prompt": "FPI: Cabin, Windshield",
-              "expectation": "CLEAN, TRASH OUT",
+              "expectation": "CLEAN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {

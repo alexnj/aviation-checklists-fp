@@ -17,10 +17,10 @@
             "LEFT WING / GEAR",
             "EMPENNAGE",
             "RIGHT WING / GEAR",
-            "NOSE"
+            "NOSE",
+            "BEFORE START"
           ],
           [
-            "BEFORE START",
             "COLD START: PRIME",
             "WARM START: NO PRIME",
             "FLOODED START",
@@ -39,7 +39,6 @@
           [
             "BEFORE LANDING",
             "LANDING",
-            "SHORT FIELD LANDING",
             "GO AROUND",
             "AFTER LANDING",
             "SECURING"
@@ -266,13 +265,6 @@
             "Parking Brake => Park Brake – Off (Recheck)"
           ]
         },
-        "SHORT FIELD LANDING": {
-          "from": "Normal Landing",
-          "color": "yellow",
-          "lines": [
-            "Max performance: 65 KIAS final, full flaps, brake max without locking. => Max Perf Final – 65, Full Flaps"
-          ]
-        },
         "GO AROUND": {
           "from": "Go Around / Balked Landing",
           "color": "yellow",
@@ -310,8 +302,7 @@
           "lines": [
             "Parking Brake => Parking Brake – Set",
             "ELT => ELT – Verify Silent (121.5)",
-            "Avionics Master => Avionics Master – Off",
-            "Electrical Switches => Electrical Switches – Off",
+            "Avionics Master => Avionics, Elec. Switches – Off",
             "Throttle => Throttle – 1000-1200 to Cool",
             "Ignition Switch~1 => Mag Grounding Check",
             "Mixture => Mixture – Idle Cutoff",
@@ -663,7 +654,8 @@
             "Flaps => Flaps – Full Down",
             "Airspeed => Final – 71 KIAS",
             "Touchdown => Touchdown – Mains First",
-            "Braking => Braking – Minimum"
+            "Braking => Braking – Minimum",
+            "!Max Perf: 65 Final, Full Flaps"
           ]
         }
       }

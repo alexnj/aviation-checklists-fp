@@ -799,7 +799,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "MSG flashing on the GTN: touch it and read the DATALINK message. Normal at power-up until GPS is acquired (GDL 88 AFMS 4.1).",
+              "prompt": "MSG flashing on the GTN: touch it, read the DATALINK message. Normal until GPS is acquired (GDL 88 AFMS 4.1).",
               "type": "ITEM_NOTE"
             },
             {
@@ -1104,7 +1104,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "BCCGUMPFS: carb heat ON, gas BOTH, mixture RICH, flaps as needed, belts, switches. No boost, cowl flaps, gear or prop.",
+              "prompt": "BCCGUMPFS: carb heat ON, gas BOTH, mixture RICH, flaps, belts, switches. No boost, cowl flaps, gear or prop.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1387,7 +1387,7 @@
             },
             {
               "prompt": "FPI: Cabin, Windshield",
-              "expectation": "CLEAN, TRASH OUT",
+              "expectation": "CLEAN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {

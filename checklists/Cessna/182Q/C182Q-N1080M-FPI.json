@@ -995,7 +995,7 @@
             },
             {
               "prompt": "Elevator, Rudder Trim",
-              "expectation": "TRIMMED, NO PRESSURE",
+              "expectation": "TRIMMED, NO FORCE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -1393,7 +1393,7 @@
             },
             {
               "prompt": "FPI: Cabin, Windshield",
-              "expectation": "CLEAN, TRASH OUT",
+              "expectation": "CLEAN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -1716,7 +1716,7 @@
             },
             {
               "prompt": "ESP Override",
-              "expectation": "HOLD AP DISC/TRIM INT",
+              "expectation": "HOLD AP DISC",
               "type": "ITEM_CHALLENGE_RESPONSE"
             }
           ]

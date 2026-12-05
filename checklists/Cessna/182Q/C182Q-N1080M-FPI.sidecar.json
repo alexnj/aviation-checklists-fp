@@ -23,17 +23,17 @@
           ],
           [
             "BEFORE TAXI",
-            "RUN-UP"
+            "RUN-UP",
+            "PRE-TAKEOFF"
           ],
           [
-            "PRE-TAKEOFF",
             "TAKEOFF",
             "SHORT / SOFT TAKEOFF",
-            "CLIMB"
+            "CLIMB",
+            "CRUISE",
+            "DESCENT"
           ],
           [
-            "CRUISE",
-            "DESCENT",
             "BEFORE LANDING",
             "LANDING",
             "SHORT FIELD LANDING",

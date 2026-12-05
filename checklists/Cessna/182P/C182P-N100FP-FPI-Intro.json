@@ -115,7 +115,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "At the stall the needle reads far below the arc: the arc bottom is not the stall speed. The horn sounds 5 to 10 MPH above.",
+              "prompt": "At the stall the needle reads far below the arc bottom, which is not the stall speed. Horn: 5 to 10 MPH above.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1232,7 +1232,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Lean for power, temperature and smoothness (OM). Hottest CHT below 380°F (FPI). Hot: nose down, cowl flaps open, enrich.",
+              "prompt": "Lean for power and smoothness (OM). Keep hottest CHT under 380°F (FPI): nose down, cowl flaps open, enrich.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1296,7 +1296,7 @@
             },
             {
               "prompt": "Elevator, Rudder Trim",
-              "expectation": "TRIMMED, NO PRESSURE",
+              "expectation": "TRIMMED, NO FORCE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -1404,7 +1404,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "OM enrichen from peak EGT: best power 125°F, range 75°F, economy at peak (55% or less). Rough before peak: use roughness.",
+              "prompt": "From peak EGT (OM): best power 125°F rich, range 75°F rich, economy at peak (55% or less). Rough first: use that.",
               "type": "ITEM_NOTE"
             }
           ]
@@ -1502,7 +1502,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "BCCGUMPFS: cowl flaps CLOSED, carb heat ON before power off, gas BOTH, mixture, prop HIGH RPM, flaps, belts, switches.",
+              "prompt": "BCCGUMPFS: cowl flaps CLOSED, carb heat ON, gas BOTH, mixture, prop HIGH RPM, flaps, belts, switches.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1868,7 +1868,7 @@
             },
             {
               "prompt": "FPI: Cabin, Windshield",
-              "expectation": "CLEAN, TRASH OUT",
+              "expectation": "CLEAN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -2016,7 +2016,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Low pressure with normal temperature may be a gauge or relief valve problem. Land at the nearest airport to inspect.",
+              "prompt": "Low pressure, normal temperature: may be the gauge or relief valve. Land at the nearest airport to inspect.",
               "type": "ITEM_NOTE"
             },
             {
@@ -2232,7 +2232,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Until suction is normal, distrust attitude and heading. Fly the other instruments; land at the nearest suitable airport.",
+              "prompt": "Suction low: distrust attitude and heading. Fly the other instruments and land at the nearest suitable airport.",
               "type": "ITEM_NOTE"
             }
           ]

@@ -1004,7 +1004,7 @@
             },
             {
               "prompt": "Elevator, Rudder Trim",
-              "expectation": "TRIMMED, NO PRESSURE",
+              "expectation": "TRIMMED, NO FORCE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -1096,7 +1096,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Enrichen from peak: best power 125°F, extended range 75°F, best economy at peak (55% or less). Rough before peak: use onset of roughness.",
+              "prompt": "From peak EGT (OM): best power 125°F rich, range 75°F rich, economy at peak (55% or less). Rough first: use that.",
               "type": "ITEM_NOTE"
             }
           ]
@@ -1477,7 +1477,7 @@
             },
             {
               "prompt": "FPI: Cabin, Windshield",
-              "expectation": "CLEAN, TRASH OUT",
+              "expectation": "CLEAN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -1643,7 +1643,7 @@
           "title": "EDM-700 Alarm (Flashing)",
           "items": [
             {
-              "prompt": "Red lines on the EDM and gauge (about 450 to 460°F CHT) are too high to use. FPI rule: hottest CHT below 380°F, redline 400°F.",
+              "prompt": "EDM and gauge red lines (CHT about 450°F) are too high. FPI rule: hottest CHT below 380°F, redline 400°F.",
               "type": "ITEM_NOTE"
             },
             {

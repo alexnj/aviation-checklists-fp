@@ -63,7 +63,7 @@
           "title": "Read Me First (Checkout Marks)",
           "items": [
             {
-              "prompt": "(FPI) on a title or item marks an entry on the C182 checkout form or the N1080M familiarization sheet rev. 11/18/2026.",
+              "prompt": "(FPI) marks an entry on the C182 checkout form or N1080M familiarization sheet (rev. 11/18/2026).",
               "type": "ITEM_NOTE"
             },
             {
@@ -335,7 +335,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "No tire gauge on board. POH pressures (8-11): nose 49 psi (5.00-5), mains 42 psi (6.00-6). Ask line service to top off.",
+              "prompt": "No tire gauge on board: ask line service. POH 8-11: nose 49 psi (5.00-5), mains 42 psi (6.00-6).",
               "type": "ITEM_NOTE"
             },
             {
@@ -1093,7 +1093,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "MSG flashing on the GTN: touch it and read the DATALINK message. Normal at power-up until GPS is acquired (GDL 88 AFMS 4.1).",
+              "prompt": "MSG flashing on the GTN: touch it, read the DATALINK message. Normal until GPS is acquired (GDL 88 AFMS 4.1).",
               "type": "ITEM_NOTE"
             },
             {
@@ -1435,7 +1435,7 @@
             },
             {
               "prompt": "Elevator, Rudder Trim",
-              "expectation": "TRIMMED, NO PRESSURE",
+              "expectation": "TRIMMED, NO FORCE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -1569,7 +1569,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "BCCGUMPFS: cowl flaps CLOSED, carb heat ON before power off, gas BOTH, mixture, prop HIGH RPM, flaps, belts, switches.",
+              "prompt": "BCCGUMPFS: cowl flaps CLOSED, carb heat ON, gas BOTH, mixture, prop HIGH RPM, flaps, belts, switches.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1954,7 +1954,7 @@
             },
             {
               "prompt": "FPI: Cabin, Windshield",
-              "expectation": "CLEAN, TRASH OUT",
+              "expectation": "CLEAN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -2360,7 +2360,7 @@
             },
             {
               "prompt": "ESP Override (FPI)",
-              "expectation": "HOLD AP DISC/TRIM INT",
+              "expectation": "HOLD AP DISC",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -2368,7 +2368,11 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Steep turns or stall training (familiarization sheet, checkout): disable ESP. GI 275 knob press and hold, Options, ESP, Back (AFMS 4).",
+              "prompt": "Steep turns or stall training (familiarization sheet, checkout): disable ESP first.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "GI 275 knob press and hold, Options, ESP, Back (AFMS 4).",
               "type": "ITEM_NOTE"
             },
             {
@@ -2381,7 +2385,7 @@
           "title": "Elevator Mistrim",
           "items": [
             {
-              "prompt": "TRIM UP or TRIM DOWN: the autopilot is holding a trim force. Expect a strong force that way when it disconnects (GFC 500 AFMS 3A).",
+              "prompt": "TRIM UP or DOWN: the autopilot is holding a trim force. Expect a strong push that way at disconnect (AFMS 3A).",
               "type": "ITEM_NOTE"
             },
             {
