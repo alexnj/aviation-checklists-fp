@@ -26,7 +26,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Start each checklist at its trigger, the \"When\" line at its top. Each normal checklist ends with a COMPLETE line: say it aloud.",
+              "prompt": "Start each checklist when the \"When:\" line under its title is met. Normal checklists end with COMPLETE: say it aloud.",
               "type": "ITEM_NOTE"
             },
             {
@@ -34,7 +34,27 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "*** around a title marks a memory checklist. Items marked FPI are club practice, and technique notes say so: neither is from the POH.",
+              "prompt": "*** marks a memory checklist. FPI marks a club item, not from the POH.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "FPI rule: a club document requires it. FPI practice: club convention. Technique: neither POH nor club.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "(FPI) on a title or item: taken from the checkout form.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Placards: an old or incorrect placard may remain while the plane captains replace it.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "If a placard disagrees with this checklist, follow the POH and write up the placard as a squawk.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Lost communications: squawk 7600 and follow 14 CFR 91.185 and AIM 6-4-1.",
               "type": "ITEM_NOTE"
             }
           ]
@@ -43,7 +63,7 @@
           "title": "Read Me First (Checkout Marks)",
           "items": [
             {
-              "prompt": "# reflects an entry on the C172N checkout form rev. 11/2026.",
+              "prompt": "(FPI) on a title or item marks an entry on the C172N checkout form rev. 11/2026.",
               "type": "ITEM_NOTE"
             },
             {
@@ -61,7 +81,7 @@
           ]
         },
         {
-          "title": "V Speeds (KIAS) MGW 2,400 lb #",
+          "title": "V Speeds (KIAS) MGW 2,400 lb (FPI)",
           "items": [
             {
               "prompt": "VNE 160 (red line)",
@@ -205,7 +225,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "FPI Tach Logbook",
+              "prompt": "FPI: Tach Logbook",
               "expectation": "CHECK",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -253,7 +273,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "No tire gauge on board. POH pressures (Section 8): mains 29 psi; nose 31 psi on a 5.00-5 tire, 26 psi on a 6.00-6. Ask line service to top off.",
+              "prompt": "No tire gauge on board: ask line service. POH (Section 8): mains 29 psi; nose 31 psi (5.00-5) or 26 psi (6.00-6).",
               "type": "ITEM_NOTE"
             },
             {
@@ -275,12 +295,12 @@
               "type": "ITEM_TITLE"
             },
             {
-              "prompt": "# Oil Level",
+              "prompt": "Oil Level (FPI)",
               "expectation": "CHECK, ADD 1 QT AT 5",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Club rule: add one quart when it falls to 5 quarts. POH: never fly below 4 quarts, fill to 6 for extended flights.",
+              "prompt": "FPI rule: add one quart when it falls to 5 quarts. POH: never fly below 4 quarts, fill to 6 for extended flights.",
               "type": "ITEM_NOTE"
             },
             {
@@ -395,7 +415,25 @@
           "title": "Before Start",
           "items": [
             {
-              "prompt": "When: preflight done, passengers aboard and briefed.",
+              "prompt": "When: preflight done, passengers aboard.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "FPI: Tow Bar",
+              "expectation": "STOWED",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "FPI practice: tow bar off the nose gear and stowed before every start. Stowage location: to be confirmed.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Passenger Briefing",
+              "expectation": "GIVEN",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Brief belts and harnesses (14 CFR 91.107), doors and exits, and the fire extinguisher.",
               "type": "ITEM_NOTE"
             },
             {
@@ -448,7 +486,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "# Primer",
+              "prompt": "Primer (FPI)",
               "expectation": "2 TO 6 STROKES, LOCK",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -481,7 +519,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "# Oil Pressure",
+              "prompt": "Oil Pressure (FPI)",
               "expectation": "CHECK IN 30 SEC",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -579,7 +617,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Club practice: lean on the ground to avoid plug fouling. Rich again for the runup.",
+              "prompt": "FPI practice: lean on the ground to avoid plug fouling. Rich again for the runup.",
               "type": "ITEM_NOTE"
             },
             {
@@ -602,9 +640,22 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
+              "prompt": "Transponder",
+              "expectation": "ALT",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Set ALT before moving: altitude reporting and ADS-B Out on the airport surface (AIM 4-1-20).",
+              "type": "ITEM_NOTE"
+            },
+            {
               "prompt": "Taxi Briefing",
               "expectation": "BRIEFED ALOUD",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Brief aloud: taxi route, hot spots, hold short points and any runway crossings.",
+              "type": "ITEM_NOTE"
             },
             {
               "prompt": "BEFORE TAXI COMPLETE",
@@ -616,7 +667,7 @@
           "title": "Runup",
           "items": [
             {
-              "prompt": "When: in the run-up area, into wind, brakes held.",
+              "prompt": "When: in the run-up area, into wind.",
               "type": "ITEM_NOTE"
             },
             {
@@ -631,7 +682,7 @@
             },
             {
               "prompt": "Mixture",
-              "expectation": "RICH",
+              "expectation": "RICH (BEST PWR MTN)",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -672,6 +723,10 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
+              "prompt": "Low suction: the attitude and heading indicators may be unreliable (POH Section 3, amplified procedures).",
+              "type": "ITEM_NOTE"
+            },
+            {
               "prompt": "Throttle",
               "expectation": "IDLE, THEN 1000 RPM",
               "type": "ITEM_CHALLENGE_RESPONSE"
@@ -695,7 +750,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "CRITICAL ITEMS FIRST: trim, flaps, fuel, mixture and carb heat come first because a miss there hurts most on the takeoff roll. Then doors, instruments, briefings; lights last.",
+              "prompt": "CRITICAL ITEMS FIRST: trim, flaps, fuel, mixture, carb heat.",
               "type": "ITEM_NOTE"
             },
             {
@@ -715,7 +770,7 @@
             },
             {
               "prompt": "Mixture",
-              "expectation": "RICH (LEAN ABOVE 3000 FT)",
+              "expectation": "RICH (BEST PWR MTN)",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -744,7 +799,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "The GDL 88 reports through the GTN. An internal failure, antenna fault or missing input (GPS, pressure altitude or transponder squawk) makes MSG flash on the GTN touchscreen; touch it to read the DATALINK message. Messages can be normal at power-up until GPS position is acquired, so check here (GDL 88 AFMS 4.1, 4.2).",
+              "prompt": "MSG flashing on the GTN: touch it, read the DATALINK message. Normal until GPS is acquired (GDL 88 AFMS 4.1).",
               "type": "ITEM_NOTE"
             },
             {
@@ -781,8 +836,13 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Club practice: strobes on when crossing the hold short line, not before.",
+              "prompt": "FPI practice: strobes on when crossing the hold short line, not before.",
               "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Lineup",
+              "expectation": "CHECK RWY, HDG, SIGNS",
+              "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
               "prompt": "PRE TAKEOFF COMPLETE",
@@ -1044,7 +1104,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "FLOW BY BCCGUMPFS: Boost pump (none), Cowl flaps (none), Carb heat ON, Gas (BOTH), Undercarriage (fixed), Mixture RICH, Prop (fixed pitch), Flaps as needed, Seat belts and Switches (lights).",
+              "prompt": "BCCGUMPFS: carb heat ON, gas BOTH, mixture RICH, flaps, belts, switches. No boost, cowl flaps, gear or prop.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1063,7 +1123,7 @@
             },
             {
               "prompt": "Mixture",
-              "expectation": "RICH",
+              "expectation": "RICH (BEST PWR MTN)",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -1226,9 +1286,18 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Lights, Transponder",
-              "expectation": "OFF, STBY",
+              "prompt": "Strobes, Landing Light",
+              "expectation": "OFF",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Transponder",
+              "expectation": "VFR",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Leave the transponder in ALT until parked: VFR just sets 1200 (AIM 4-1-20).",
+              "type": "ITEM_NOTE"
             },
             {
               "prompt": "Mixture",
@@ -1251,6 +1320,11 @@
             {
               "prompt": "Parking Brake",
               "expectation": "SET",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "ELT",
+              "expectation": "VERIFY SILENT (121.5)",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -1288,12 +1362,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Control Lock",
-              "expectation": "INSTALL",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Refuel If Required",
+              "prompt": "FPI: Refuel",
               "expectation": "SELECTOR L OR R",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -1302,23 +1371,56 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "# Oil Level",
+              "prompt": "FPI: Oil Level",
               "expectation": "CHECK, 2 QT SPARE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Tach Logbook",
+              "prompt": "FPI: Tach Logbook",
               "expectation": "ENTRY MADE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Squawks",
+              "prompt": "FPI: Squawks",
               "expectation": "SCHEDULEMASTER",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Cabin",
-              "expectation": "CLEAN, NO TRASH",
+              "prompt": "FPI: Cabin, Windshield",
+              "expectation": "CLEAN",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Shelter, Ramp, Away or Overnight",
+              "type": "ITEM_TITLE"
+            },
+            {
+              "prompt": "The shelter is open to the wind: fit everything below every time, as on the ramp.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Chocks",
+              "expectation": "IN",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Tie-Downs",
+              "expectation": "WING, TAIL",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Pitot Cover",
+              "expectation": "INSTALL",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Cowl Plugs",
+              "expectation": "INSTALL",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Control Lock",
+              "expectation": "INSTALL",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -1327,18 +1429,19 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Doors, Hangar",
+              "prompt": "Cabin Vents",
+              "expectation": "CLOSED",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Doors",
               "expectation": "LOCK",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Airplane",
-              "expectation": "TIED DOWN",
+              "prompt": "FPI: Lockbox",
+              "expectation": "LOCK",
               "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "FPI: leave the airplane better than you found it. Cabin clean, trash out, and any squawk written up.",
-              "type": "ITEM_NOTE"
             },
             {
               "prompt": "SECURING COMPLETE",
@@ -1525,12 +1628,61 @@
       "category": "emergency",
       "checklists": [
         {
-          "title": "*** Engine Failure During Takeoff Roll ***",
+          "title": "*** Engine Fire During Start ***",
           "items": [
             {
-                          "prompt": "*** marks a memory checklist. Fly the MEMORY ITEMS from memory, then confirm them with the checklist and continue.",
-                          "type": "ITEM_NOTE"
-                        },
+              "prompt": "MEMORY ITEMS",
+              "type": "ITEM_TITLE"
+            },
+            {
+              "prompt": "Cranking",
+              "expectation": "CONTINUE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "If It Starts",
+              "expectation": "1700 RPM, FEW MIN",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "If Not Started",
+              "expectation": "THROTTLE FULL OPEN",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Mixture",
+              "expectation": "IDLE CUTOFF",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Cranking",
+              "expectation": "CONTINUE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Fire Extinguisher",
+              "expectation": "OBTAIN",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Master, Ignition, Fuel",
+              "expectation": "OFF",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Airplane",
+              "expectation": "EVACUATE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "The aim is to draw flames and fuel into the engine.",
+              "type": "ITEM_NOTE"
+            }
+          ]
+        },
+        {
+          "title": "*** Engine Failure During Takeoff Roll ***",
+          "items": [
             {
               "prompt": "MEMORY ITEMS",
               "type": "ITEM_TITLE"
@@ -1786,59 +1938,6 @@
           ]
         },
         {
-          "title": "*** Engine Fire During Start ***",
-          "items": [
-            {
-              "prompt": "MEMORY ITEMS",
-              "type": "ITEM_TITLE"
-            },
-            {
-              "prompt": "Cranking",
-              "expectation": "CONTINUE",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "If It Starts",
-              "expectation": "1700 RPM, FEW MIN",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "If Not Started",
-              "expectation": "THROTTLE FULL OPEN",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Mixture",
-              "expectation": "IDLE CUTOFF",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Cranking",
-              "expectation": "CONTINUE",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Fire Extinguisher",
-              "expectation": "OBTAIN",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Master, Ignition, Fuel",
-              "expectation": "OFF",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Airplane",
-              "expectation": "EVACUATE",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "The aim is to draw flames and fuel into the engine.",
-              "type": "ITEM_NOTE"
-            }
-          ]
-        },
-        {
           "title": "*** Engine Fire In Flight ***",
           "items": [
             {
@@ -1911,6 +2010,43 @@
             {
               "prompt": "Power needed: master ON, check breakers (do not reset), switch equipment on one at a time.",
               "type": "ITEM_NOTE"
+            }
+          ]
+        },
+        {
+          "title": "*** Cabin Fire ***",
+          "items": [
+            {
+              "prompt": "MEMORY ITEMS",
+              "type": "ITEM_TITLE"
+            },
+            {
+              "prompt": "Master Switch",
+              "expectation": "OFF",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Vents, Cabin Air, Heat",
+              "expectation": "CLOSED",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Fire Extinguisher",
+              "expectation": "ACTIVATE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "CONFIRM, THEN CONTINUE",
+              "type": "ITEM_TITLE"
+            },
+            {
+              "prompt": "After discharging an extinguisher in a closed cabin, ventilate the cabin (POH).",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Landing",
+              "expectation": "AS SOON AS POSSIBLE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
             }
           ]
         },

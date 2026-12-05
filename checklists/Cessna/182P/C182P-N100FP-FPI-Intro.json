@@ -25,7 +25,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Start each checklist at its trigger, the \"When\" line at its top. Each normal checklist ends with a COMPLETE line: say it aloud.",
+              "prompt": "Start each checklist when the \"When:\" line under its title is met. Normal checklists end with COMPLETE: say it aloud.",
               "type": "ITEM_NOTE"
             },
             {
@@ -33,7 +33,27 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "*** around a title marks a memory checklist. Items marked FPI are club practice, and technique notes say so: neither is from the POH.",
+              "prompt": "*** marks a memory checklist. FPI marks a club item, not from the POH.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "FPI rule: a club document requires it. FPI practice: club convention. Technique: neither POH nor club.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "(FPI) on a title or item: taken from the checkout form.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Placards: an old or incorrect placard may remain while the plane captains replace it.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "If a placard disagrees with this checklist, follow the POH and write up the placard as a squawk.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Lost communications: squawk 7600 and follow 14 CFR 91.185 and AIM 6-4-1.",
               "type": "ITEM_NOTE"
             }
           ]
@@ -42,17 +62,21 @@
           "title": "Read Me First (Checkout Marks)",
           "items": [
             {
-              "prompt": "# reflects an entry on the 182P checkout form rev 11/18/2026",
+              "prompt": "(FPI) on a title or item marks an entry on the 182P checkout form rev 11/18/2026",
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "All speeds on N100FP are MPH. Operating limits: hottest CHT below 380°F for extended periods, redline 400°F. Red lines on the engine monitor and gauge are too high to be useful.",
+              "prompt": "All N100FP speeds are MPH.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Hottest CHT below 380°F for extended periods, redline 400°F. The gauge red lines are too high to use.",
               "type": "ITEM_NOTE"
             }
           ]
         },
         {
-          "title": "V Speeds (MPH IAS) MGW 2,950 lb #",
+          "title": "V Speeds (MPH IAS) MGW 2,950 lb (FPI)",
           "items": [
             {
               "prompt": "N100FP reads MPH, not knots (N1080M reads knots).",
@@ -91,7 +115,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "The needle reads far below the arc at the stall. Do not use the arc bottom as the stall speed. The horn sounds 5 to 10 MPH above the stall.",
+              "prompt": "At the stall the needle reads far below the arc bottom, which is not the stall speed. Horn: 5 to 10 MPH above.",
               "type": "ITEM_NOTE"
             },
             {
@@ -131,7 +155,7 @@
               "type": "ITEM_PLAINTEXT"
             },
             {
-              "prompt": "VX 70, VA 104 at 2,000 lb and crosswind 17 come from the FPI checkout sheet (rev. 11/18/2026), not from the 1975 owner's manual.",
+              "prompt": "VX 70, VA 104 at 2,000 lb and crosswind 17 are from the FPI checkout sheet, not the 1975 manual.",
               "type": "ITEM_NOTE"
             }
           ]
@@ -140,7 +164,7 @@
           "title": "Preflight Inspection",
           "items": [
             {
-              "prompt": "FLOW: cockpit first, then walk the airplane left wing, tail, right wing, nose, then a final look. Fuel and oil are checked every flight.",
+              "prompt": "FLOW: cockpit, then left wing, tail, right wing, nose, final look. Check fuel and oil every flight.",
               "type": "ITEM_NOTE"
             },
             {
@@ -212,12 +236,16 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "# Annunciators",
+              "prompt": "Annunciators (FPI)",
               "expectation": "TEST SWITCH",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "The far-left column (TEST, OIL, CHT, VACUUM, STARTER, LOW VOLTAGE, OVER VOLTAGE) is aftermarket. The 1975 manual describes only the over-voltage light (it calls it HIGH VOLTAGE). The others are not described in the manuals on hand.",
+              "prompt": "The far-left column (TEST, OIL, CHT, VACUUM, STARTER, LOW and OVER VOLTAGE) is aftermarket.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "The 1975 manual covers only the over-voltage light (as HIGH VOLTAGE).",
               "type": "ITEM_NOTE"
             },
             {
@@ -231,7 +259,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "FPI Tach Logbook",
+              "prompt": "FPI: Tach Logbook",
               "expectation": "CHECK",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -241,7 +269,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "# Baggage Door",
+              "prompt": "Baggage Door (FPI)",
               "expectation": "SECURE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -259,7 +287,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "No tire gauge on board. Owner's Manual servicing page: nose 49 psi (5.00-5), mains 42 psi (6.00-6). Ask line service to top off.",
+              "prompt": "No tire gauge on board: ask line service. Owner's Manual: nose 49 psi (5.00-5), mains 42 psi (6.00-6).",
               "type": "ITEM_NOTE"
             },
             {
@@ -273,7 +301,11 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Look in the tank. A panel caution says the fuel caps can cause fuel loss and erroneously high quantity indications, so seat them firmly. N100FP carries 75 gal usable when full (80 total). The FS-450 totalizer does not measure the tanks.",
+              "prompt": "Look in the tanks and seat the caps firmly: a panel caution says loose caps lose fuel and read high.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "75 gal usable (80 total). The FS-450 does not measure the tanks.",
               "type": "ITEM_NOTE"
             },
             {
@@ -404,7 +436,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Club: add 1 qt when the level falls to 9. Keep 2 qt in the baggage area and replace one if you use it.",
+              "prompt": "FPI rule: add 1 qt when the level falls to 9. Keep 2 qt in the baggage area and replace one if you use it.",
               "type": "ITEM_NOTE"
             },
             {
@@ -413,12 +445,12 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "# Extra Drain (nose gear)",
+              "prompt": "Extra Drain (nose gear) (FPI)",
               "expectation": "DRAIN, CHECK",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "N100FP has an additional fuel quick drain behind the nose wheel (familiarization sheet). A fairing runs about a foot behind the nose wheel opening under the cowling. The drain is a small fitting 2 to 3 inches behind the rear of that fairing.",
+              "prompt": "Extra fuel drain behind the nose wheel: a small fitting 2 to 3 in behind the rear of the fairing under the cowling.",
               "type": "ITEM_NOTE"
             },
             {
@@ -446,11 +478,29 @@
           "title": "Before Start",
           "items": [
             {
-              "prompt": "When: preflight done, passengers aboard and briefed.",
+              "prompt": "When: preflight done, passengers aboard.",
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "FLOW BY ZONE: grouped by where your hand goes. Cabin (seat, belts), left switch panel (avionics, ignition), floor and pedestal (brakes, cowl flaps, fuel selector), engine controls (mixture, propeller, carb heat, throttle), then master and start. Do the flow, then confirm with the checklist.",
+              "prompt": "FLOW BY ZONE: cabin, left switch panel, floor and pedestal, engine controls, then master and start.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "FPI: Tow Bar",
+              "expectation": "STOWED",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "FPI practice: tow bar off the nose gear and stowed before every start. Stowage location: to be confirmed.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Passenger Briefing",
+              "expectation": "GIVEN",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Brief belts and harnesses (14 CFR 91.107), doors and exits, and the fire extinguisher.",
               "type": "ITEM_NOTE"
             },
             {
@@ -459,7 +509,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "# Radio Master",
+              "prompt": "Radio Master (FPI)",
               "expectation": "OFF",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -503,7 +553,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Start with the propeller full in so it is already set for takeoff. A constant-speed propeller needs high RPM for takeoff, climb and any go-around.",
+              "prompt": "Start with the prop full in, already set for takeoff, climb and any go-around.",
               "type": "ITEM_NOTE"
             },
             {
@@ -522,7 +572,11 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "N100FP club cold start: try with no prime, one or two pumps of the throttle, throttle open about ¼ in. If it will not start, prime 2 or 3 strokes. The owner's manual says 1 to 6 strokes by temperature, throttle ½ in. Lock the primer IN after priming.",
+              "prompt": "FPI practice, cold start: no prime, 1 or 2 throttle pumps, throttle open about 1/4 in.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "No start: prime 2 or 3 strokes (OM: 1 to 6 by temperature, throttle 1/2 in). Lock the primer IN.",
               "type": "ITEM_NOTE"
             },
             {
@@ -531,7 +585,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "# Fuel Totalizer (FS-450)",
+              "prompt": "Fuel Totalizer (FS-450) (FPI)",
               "expectation": "ENTER FUEL",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -565,7 +619,11 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "If no oil pressure within 30 seconds (about 60 in very cold weather), shut down and investigate (OM). Avoid carb heat after start unless icing conditions exist; it is unfiltered air.",
+              "prompt": "No oil pressure in 30 seconds (60 if very cold): shut down (OM).",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Avoid carb heat after start unless icing: it is unfiltered air.",
               "type": "ITEM_NOTE"
             },
             {
@@ -616,7 +674,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Allow the starter to cool between long cranking attempts. If the engine fires, open the throttle slightly to keep it running.",
+              "prompt": "Cool the starter between long attempts. If the engine fires, open the throttle slightly.",
               "type": "ITEM_NOTE"
             },
             {
@@ -626,10 +684,10 @@
           ]
         },
         {
-          "title": "FS-450 Fuel Totalizer (Power Up) #",
+          "title": "FS-450 Fuel Totalizer (Power Up) (FPI)",
           "items": [
             {
-              "prompt": "It only knows what it is told. The FS-450 starts from the fuel you enter and subtracts what the engine uses. Check the tanks visually every flight. Buttons: STEP (left), AUTO (right).",
+              "prompt": "The FS-450 only subtracts fuel used from what you enter: check the tanks every flight. Buttons: STEP left, AUTO right.",
               "type": "ITEM_NOTE"
             },
             {
@@ -682,7 +740,11 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Missed the prompt or REM is wrong: hold STEP and AUTO together for 5 seconds, then make the fuel entry. In flight, correct REM only to a figure you can support; otherwise treat it as unknown and plan on time and gauges.",
+              "prompt": "Missed the prompt or REM wrong: hold STEP and AUTO 5 seconds, then enter fuel.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "In flight, correct REM only to a figure you can support; else plan on time and gauges.",
               "type": "ITEM_NOTE"
             },
             {
@@ -696,7 +758,11 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Tap STEP to silence a fuel alarm for 10 minutes. Hold STEP until OFF to silence it for the rest of the flight (FS-450 AFMS). The FS-450 may not replace the fuel gauges or any required instrument. REQ and RES need the GPS.",
+              "prompt": "Tap STEP: alarm silenced 10 min. Hold STEP to OFF: silenced for the flight (FS-450 AFMS).",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "The FS-450 does not replace the fuel gauges. REQ and RES need the GPS.",
               "type": "ITEM_NOTE"
             }
           ]
@@ -715,10 +781,10 @@
             },
             {
               "type": "ITEM_NOTE",
-              "prompt": "Club practice: lean on the ground to avoid plug fouling. Best power again for the runup."
+              "prompt": "FPI practice: lean on the ground to avoid plug fouling. Best power again for the runup."
             },
             {
-              "prompt": "# Radio Master",
+              "prompt": "Radio Master (FPI)",
               "expectation": "ON",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -761,6 +827,15 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
+              "prompt": "Taxi Briefing",
+              "expectation": "BRIEFED ALOUD",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Brief aloud: taxi route, hot spots, hold short points and any runway crossings.",
+              "type": "ITEM_NOTE"
+            },
+            {
               "prompt": "BEFORE TAXI COMPLETE",
               "type": "ITEM_TITLE"
             }
@@ -770,7 +845,7 @@
           "title": "Runup",
           "items": [
             {
-              "prompt": "When: in the run-up area, into wind, brakes held.",
+              "prompt": "When: in the run-up area, into wind.",
               "type": "ITEM_NOTE"
             },
             {
@@ -800,7 +875,7 @@
             },
             {
               "prompt": "Mixture",
-              "expectation": "BEST POWER",
+              "expectation": "RICH (BEST PWR MTN)",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -809,12 +884,12 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "# Engine Monitor",
+              "prompt": "Engine Monitor (FPI)",
               "expectation": "HOLD LF 5S",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Hold LF about 5 seconds until Normalize shows. Tap STEP to stop the scan if needed. Hold LF again to return to percentage view before you change power.",
+              "prompt": "Hold LF about 5 s for Normalize; tap STEP to stop the scan. Hold LF again for percentage view before changing power.",
               "type": "ITEM_NOTE"
             },
             {
@@ -832,7 +907,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Move the propeller back, watch RPM fall and manifold pressure rise, then return it full in. This proves the governor works before you need it.",
+              "prompt": "Prop back: RPM falls, MP rises. Then full in. This proves the governor before you need it.",
               "type": "ITEM_NOTE"
             },
             {
@@ -856,11 +931,11 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "For night or instrument flights, load the system with the landing light for 3 to 5 seconds at 1700 RPM. The ammeter should stay within a needle width of zero (OM).",
+              "prompt": "Night or IFR: landing light ON 3 to 5 s at 1700 RPM. Ammeter within a needle width of zero (OM).",
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "# Engine Monitor",
+              "prompt": "Engine Monitor (FPI)",
               "expectation": "HOLD LF, EXIT",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -870,7 +945,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "# Doors, Window",
+              "prompt": "Doors, Window (FPI)",
               "expectation": "CLOSED, LOCKED",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -897,7 +972,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "CRITICAL ITEMS FIRST: trim, flaps, fuel, cowl flaps, carb heat, mixture and prop come first because a miss there hurts most on the takeoff roll. Then doors, autopilot OFF, switches, radios and briefings.",
+              "prompt": "CRITICAL ITEMS FIRST: trim, flaps, fuel, cowl flaps, carb heat, mixture, prop.",
               "type": "ITEM_NOTE"
             },
             {
@@ -931,7 +1006,7 @@
             },
             {
               "prompt": "Mixture",
-              "expectation": "BEST POWER",
+              "expectation": "RICH (BEST PWR MTN)",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -993,8 +1068,13 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Club practice: strobes on when crossing the hold short line, not before.",
+              "prompt": "FPI practice: strobes on when crossing the hold short line, not before.",
               "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Lineup",
+              "expectation": "CHECK RWY, HDG, SIGNS",
+              "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
               "prompt": "PRE TAKEOFF COMPLETE",
@@ -1055,7 +1135,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Reduce to climb power as soon as practical (OM). Throttle sets manifold pressure; the propeller sets RPM. Reduce throttle first, then propeller.",
+              "prompt": "Climb power as soon as practical (OM). Throttle sets MP, prop sets RPM: reduce throttle first, then prop.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1109,7 +1189,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Soft field: lift off as soon as practical, tail low, then level off to accelerate. Flaps above 20° are never recommended for takeoff (OM).",
+              "prompt": "Soft field: lift off early, tail low, then level off to accelerate. Never more than 20° flaps for takeoff (OM).",
               "type": "ITEM_NOTE"
             },
             {
@@ -1152,7 +1232,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Lean as required for power, temperature and smoothness (OM). Keep the hottest CHT below 380°F (club). If CHT climbs, lower the nose, open cowl flaps and enrichen.",
+              "prompt": "Lean for power and smoothness (OM). Keep hottest CHT under 380°F (FPI): nose down, cowl flaps open, enrich.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1161,7 +1241,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "# Engine Instruments",
+              "prompt": "Engine Instruments (FPI)",
               "expectation": "CHECK, GREEN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             }
@@ -1196,12 +1276,12 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "# Engine Instruments",
+              "prompt": "Engine Instruments (FPI)",
               "expectation": "CHECK, CHT",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Full rich. Lean below 65% power (club). Watch CHT in a slow climb and lower the nose to 90 or more if it rises.",
+              "prompt": "Full rich. Lean below 65% power (FPI). Watch CHT in a slow climb and lower the nose to 90 or more if it rises.",
               "type": "ITEM_NOTE"
             }
           ]
@@ -1216,7 +1296,7 @@
             },
             {
               "prompt": "Elevator, Rudder Trim",
-              "expectation": "TRIMMED, NO PRESSURE",
+              "expectation": "TRIMMED, NO FORCE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -1230,16 +1310,20 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Club standard: lean in cruise only below 65% power. Peak EGT is authorized only at 55% power or less. Operation lean of peak is not approved. Re-lean after any change of altitude, power or carb heat.",
+              "prompt": "FPI rule: lean in cruise only below 65% power; peak EGT only at 55% or less; never lean of peak.",
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "# Engine Instruments",
+              "prompt": "Re-lean after any change of altitude, power or carb heat.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Engine Instruments (FPI)",
               "expectation": "CHECK, CHT <380°F",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Choose the lowest smooth RPM in the green arc for the power you want (OM). Keep CHT near two-thirds of the green arc by opening cowl flaps.",
+              "prompt": "Lowest smooth RPM in the green for the power wanted (OM). Hold CHT near two-thirds of the green with cowl flaps.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1248,7 +1332,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "With BOTH selected, unequal feed can occur if the wings are not level. Turning to the tank in the heavy wing corrects it (OM).",
+              "prompt": "On BOTH, wings not level can feed unevenly. Select the tank in the heavy wing to correct it (OM).",
               "type": "ITEM_NOTE"
             },
             {
@@ -1257,16 +1341,16 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Scan manifold pressure for carb ice. With a constant-speed propeller, ice shows as a manifold pressure drop, not an RPM drop. Use full heat to clear it, then the least heat that keeps ice away.",
+              "prompt": "Carb ice shows as an MP drop, not an RPM drop. Full heat to clear it, then the least heat that keeps it away.",
               "type": "ITEM_NOTE"
             }
           ]
         },
         {
-          "title": "Leaning (EDM-700 LeanFind) #",
+          "title": "Leaning (EDM-700 LeanFind) (FPI)",
           "items": [
             {
-              "prompt": "Buttons: STEP (left), LF (right). Lean only at 55% power or less for peak (club: below 65% power).",
+              "prompt": "Buttons: STEP (left), LF (right). Lean only at 55% power or less for peak (FPI: below 65% power).",
               "type": "ITEM_NOTE"
             },
             {
@@ -1320,7 +1404,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "The manual's enrichen table from peak EGT: best power 125°F, extended range 75°F, best economy at peak (55% power or less). If the engine runs rough before peak, use the onset of roughness as the reference.",
+              "prompt": "From peak EGT (OM): best power 125°F rich, range 75°F rich, economy at peak (55% or less). Rough first: use that.",
               "type": "ITEM_NOTE"
             }
           ]
@@ -1371,7 +1455,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Plan the descent early. Slow down before the pattern, not in it. Reduce manifold pressure in steps instead of chopping the throttle.",
+              "prompt": "Plan the descent early and slow down before the pattern. Reduce MP in steps; do not chop the throttle.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1418,7 +1502,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "FLOW BY BCCGUMPFS: Boost pump (none), Cowl flaps CLOSED, Carb heat ON before closing the throttle, Gas (BOTH), Undercarriage (fixed), Mixture, Prop HIGH RPM, Flaps by speed, Seat belts and Switches (landing light, autopilot OFF).",
+              "prompt": "BCCGUMPFS: cowl flaps CLOSED, carb heat ON, gas BOTH, mixture, prop HIGH RPM, flaps, belts, switches.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1438,7 +1522,7 @@
             },
             {
               "prompt": "Mixture",
-              "expectation": "BEST POWER",
+              "expectation": "RICH (BEST PWR MTN)",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -1482,7 +1566,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Pitch forces are heavier than in a C172 or PA-28. Trim nose-up on final so you can hold the nose off and land on the main wheels.",
+              "prompt": "Pitch forces are heavier than a C172 or PA-28. Trim nose-up on final to hold the nose off and land on the mains.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1525,7 +1609,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Hold the nose off and never accept a nose-low touchdown. A bounce means go around. In a strong crosswind use the least flaps needed for the field length (OM).",
+              "prompt": "Hold the nose off; never land nose-low. A bounce means go around. Strong crosswind: least flaps for the field (OM).",
               "type": "ITEM_NOTE"
             }
           ]
@@ -1564,7 +1648,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "After all three wheels are down, retract the flaps, hold full up elevator and brake as hard as possible without sliding the tires (OM).",
+              "prompt": "On all three wheels: flaps up, full up elevator, brake hard without sliding the tires (OM).",
               "type": "ITEM_NOTE"
             }
           ]
@@ -1573,7 +1657,7 @@
           "title": "Go Around",
           "items": [
             {
-              "prompt": "At landing trim and full flaps, go-around power pitches the nose up hard and yaws it left. Unchecked, this is the elevator trim stall. Feed power in smoothly, push, right rudder, trim at once.",
+              "prompt": "Go-around power at landing trim and full flaps pitches up hard and yaws left. Power smoothly, push, right rudder, trim.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1737,21 +1821,12 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Control Lock",
-              "expectation": "INSTALL",
+              "prompt": "Flight Plan",
+              "expectation": "CLOSE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "FPI Tach Logbook",
-              "expectation": "ENTRY MADE",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Write clearly: name, refueling tach time, final tach time, oil level and oil added (club information sheet). For a split flight, give each pilot a line with that pilot's tach time and bracket both names.",
-              "type": "ITEM_NOTE"
-            },
-            {
-              "prompt": "Refuel",
+              "prompt": "FPI: Refuel",
               "expectation": "AFTER EVERY FLIGHT",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -1761,12 +1836,66 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Club practice for a C182. LEFT or RIGHT prevents cross-feeding during refueling and lets you fill the tanks fully (OM, Checkmate). Return it to BOTH at the next preflight. Use self-service fuel when available. The logbook has two credit cards: one for Five Rivers FBO at Livermore and one for fueling away from Livermore. Mark the card you used.",
+              "prompt": "FPI: Oil Level",
+              "expectation": "CHECK, 2 QT SPARE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "FPI practice (C182): selector LEFT or RIGHT to refuel, so tanks fill fully without cross-feeding (OM). BOTH at preflight.",
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Chocks, Tie-Downs",
-              "expectation": "INSTALL",
+              "prompt": "Self-service fuel when available. Logbook cards: Five Rivers at LVK, another away. Mark the one used.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "FPI: Tach Logbook",
+              "expectation": "ENTRY MADE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Write clearly: name, refuel tach, final tach, oil level and oil added (FPI rule).",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Split flight: one line per pilot with their tach time, names bracketed.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "FPI: Squawks",
+              "expectation": "SCHEDULEMASTER",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "FPI: Cabin, Windshield",
+              "expectation": "CLEAN",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "FPI: In LVK Hangar",
+              "type": "ITEM_TITLE"
+            },
+            {
+              "prompt": "FPI: Hangar Doors",
+              "expectation": "LOCK",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Ramp, Away or Overnight",
+              "type": "ITEM_TITLE"
+            },
+            {
+              "prompt": "Control and throttle locks are not normally fitted in the hangar. Fit them on the ramp, away and overnight.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Chocks",
+              "expectation": "IN",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Tie-Downs",
+              "expectation": "WING, TAIL",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -1775,28 +1904,24 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Clean Aircraft",
-              "expectation": "TRASH, WINDSHIELD",
+              "prompt": "Cowl Plugs",
+              "expectation": "INSTALL",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Squawks",
-              "expectation": "SCHEDULEMASTER",
+              "prompt": "Control Lock",
+              "expectation": "INSTALL",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Doors, Baggage Door",
+              "prompt": "Cabin Vents",
+              "expectation": "CLOSED",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Doors",
               "expectation": "LOCK",
               "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Flight Plan",
-              "expectation": "CLOSE",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "FPI: leave the airplane better than you found it. Cabin clean, trash out, and any squawk written up.",
-              "type": "ITEM_NOTE"
             },
             {
               "prompt": "SECURING COMPLETE",
@@ -1814,7 +1939,7 @@
           "title": "Carburetor Icing",
           "items": [
             {
-              "prompt": "The carb temperature gauge has an ICE ZONE light. Treat the light and a manifold pressure drop as carb ice. Signs: an unexplained drop in manifold pressure, then roughness. The propeller governor holds RPM, so RPM does not drop.",
+              "prompt": "Carb ice: the ICE ZONE light, or an unexplained MP drop then roughness. The governor holds RPM, so RPM does not drop.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1891,7 +2016,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Low pressure with normal temperature may be a gauge or relief valve problem. Land at the nearest airport to inspect.",
+              "prompt": "Low pressure, normal temperature: may be the gauge or relief valve. Land at the nearest airport to inspect.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1917,10 +2042,14 @@
           ]
         },
         {
-          "title": "EDM-700 Alarm (Flashing) #",
+          "title": "EDM-700 Alarm (Flashing) (FPI)",
           "items": [
             {
-              "prompt": "A flashing value with its label is an alarm. Read the label first. The EDM-700 and gauge red lines (about 450 to 460°F for CHT) are too high to be useful. Fly to the club operating limit: hottest CHT below 380°F for extended periods, redline 400°F (Checkout Form). Never silence CHT or OIL blind.",
+              "prompt": "A flashing value is an alarm: read its label first. Never silence CHT or OIL blind.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Red lines (CHT about 450°F) are too high: fly hottest CHT below 380°F, redline 400°F (Checkout Form).",
               "type": "ITEM_NOTE"
             },
             {
@@ -1964,7 +2093,11 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Do not silence an alarm until you know its cause. Holding both buttons opens programming, so avoid that in flight. Report any repeat alarm as a squawk. N100FP's programmed limits are not yet confirmed.",
+              "prompt": "Know the cause before silencing. Holding both buttons opens programming: avoid in flight. Write up repeat alarms.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "N100FP's programmed limits are not yet confirmed.",
               "type": "ITEM_NOTE"
             }
           ]
@@ -1973,7 +2106,11 @@
           "title": "Excessive Charge (High Voltage)",
           "items": [
             {
-              "prompt": "After 30 minutes of cruise the ammeter should show less than two needle widths of charge. The over-voltage sensor shuts the alternator down at about 16 volts and the red light comes on (labeled OVER VOLTAGE here, HIGH VOLTAGE in the manual).",
+              "prompt": "After 30 min of cruise, charge under two needle widths.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Over-voltage near 16 V shuts the alternator down and lights OVER VOLTAGE (manual: HIGH VOLTAGE).",
               "type": "ITEM_NOTE"
             },
             {
@@ -2004,92 +2141,10 @@
           ]
         },
         {
-          "title": "Autopilot Malfunction #",
+          "title": "Alternator and Main Battery Failure (FPI)",
           "items": [
             {
-              "prompt": "The autopilot is an S-TEC System 40/50 family unit (handbook on board). Its controller has ON/OFF, ALT, NAV and APR buttons and the HDG/STB knob, with no REV button. The panel also has an AP toggle (with a test position) at the far left. The red button on the left side of the pilot's yoke is the autopilot disconnect.",
-              "type": "ITEM_NOTE"
-            },
-            {
-              "prompt": "Control Wheel",
-              "expectation": "HOLD FIRMLY",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Controller",
-              "expectation": "ON/OFF BUTTON",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Panel AP Switch",
-              "expectation": "OFF",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "If Still Engaged",
-              "expectation": "A/P BREAKER OUT",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Trim",
-              "expectation": "CHECK, RETRIM",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Hand Fly",
-              "expectation": "CONTINUE",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            }
-          ]
-        },
-        {
-          "title": "Vacuum Failure #",
-          "items": [
-            {
-              "prompt": "Engine-driven vacuum pumps feed the six-pack gyros. N100FP has an electric alternate vacuum pump. Its switch is the AUX INST AIR toggle (ON/OFF) on the panel, just below and left of the pilot's yoke panel entry. A VACUUM light is also on the far-left annunciator column, but its trigger is not described in the manuals on hand.",
-              "type": "ITEM_NOTE"
-            },
-            {
-              "prompt": "Suction Gauge",
-              "expectation": "LOW OR ZERO",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "AUX INST AIR Switch",
-              "expectation": "ON",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Suction Gauge",
-              "expectation": "CHECK 4.6-5.4",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Attitude, Heading",
-              "expectation": "CROSS-CHECK",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Until suction reads normal, treat the attitude indicator and heading indicator as unreliable. Fly by the other instruments and the horizon, and land at the nearest suitable airport if suction does not recover.",
-              "type": "ITEM_NOTE"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "title": "Emergency Procedures",
-      "category": "emergency",
-      "checklists": [
-        {
-          "title": "Alternator and Main Battery Failure #",
-          "items": [
-            {
-              "prompt": "*** marks a memory checklist. Fly the MEMORY ITEMS from memory, then confirm them with the checklist and continue.",
-              "type": "ITEM_NOTE"
-            },
-            {
-              "prompt": "Signs: the ammeter shows a continuous discharge, or the LOW VOLTAGE light comes on (the 1975 manual does not describe that light). The battery can supply the system for a limited time only.",
+              "prompt": "Signs: steady ammeter discharge or the LOW VOLTAGE light (not in the 1975 manual). The battery lasts a limited time.",
               "type": "ITEM_NOTE"
             },
             {
@@ -2108,7 +2163,11 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "N100FP has a second battery that powers the main bus for about 30 minutes of essential equipment (maintenance team briefing). The switch is labeled EMERGENCY AVIONICS, with a guard cover, on the center console next to the A/P and FAN breakers. Leave the normal battery switch ON.",
+              "prompt": "Second battery: about 30 min of essential equipment (maintenance briefing). Leave the battery switch ON.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "EMERGENCY AVIONICS switch, guarded, center console next to the A/P and FAN breakers.",
               "type": "ITEM_NOTE"
             },
             {
@@ -2138,51 +2197,154 @@
           ]
         },
         {
-          "title": "Inadvertent Icing",
+          "title": "Vacuum Failure (FPI)",
           "items": [
             {
-              "prompt": "Pitot Heat",
+              "prompt": "Vacuum gyros run on engine-driven pumps; N100FP adds an electric alternate pump.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "AUX INST AIR toggle: below and left of the pilot's yoke entry. The VACUUM light's trigger is undocumented.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Suction Gauge",
+              "expectation": "LOW OR ZERO",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "AUX INST AIR Switch",
               "expectation": "ON",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Alt or Heading",
-              "expectation": "WARMER AIR",
+              "prompt": "Suction Gauge",
+              "expectation": "CHECK 4.6-5.4",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Cabin Heat, Defroster",
-              "expectation": "MAX",
+              "prompt": "Attitude, Heading",
+              "expectation": "CROSS-CHECK",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Propeller RPM",
-              "expectation": "INCREASE",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Carb Heat",
-              "expectation": "AS REQUIRED",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Flaps",
-              "expectation": "RETRACTED",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Nearest Airport",
-              "expectation": "LAND",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Approach",
-              "expectation": "90-100 MPH",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Expect a higher stall speed with 1/4 in or more of ice on the leading edges. Flap extension can reduce elevator effectiveness with tail ice (OM).",
+              "prompt": "Suction low: distrust attitude and heading. Fly the other instruments and land at the nearest suitable airport.",
               "type": "ITEM_NOTE"
+            }
+          ]
+        },
+        {
+          "title": "Static Source Blocked",
+          "items": [
+            {
+              "prompt": "Alternate Static Source",
+              "expectation": "PULL ON",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Reads high in climb and cruise, low on approach: at most 6 MPH and 50 ft (Owner's Manual 7-2).",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Fly the normal approach speeds: the low reading gives a little extra margin.",
+              "type": "ITEM_NOTE"
+            }
+          ]
+        },
+        {
+          "title": "Autopilot Malfunction (FPI)",
+          "items": [
+            {
+              "prompt": "S-TEC System 40/50 (handbook on board): ON/OFF, ALT, NAV, APR, HDG/STB knob, no REV.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "AP toggle with test position far left. Red button, left side of the pilot's yoke: AP disconnect.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Control Wheel",
+              "expectation": "HOLD FIRMLY",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "AP Disconnect (Yoke)",
+              "expectation": "PRESS",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Controller",
+              "expectation": "ON/OFF BUTTON",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Panel AP Switch",
+              "expectation": "OFF",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "If Still Engaged",
+              "expectation": "A/P BREAKER OUT",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Trim",
+              "expectation": "CHECK, RETRIM",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Hand Fly",
+              "expectation": "CONTINUE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Emergency Procedures",
+      "category": "emergency",
+      "checklists": [
+        {
+          "title": "*** Engine Fire During Start ***",
+          "items": [
+            {
+              "prompt": "MEMORY ITEMS",
+              "type": "ITEM_TITLE"
+            },
+            {
+              "prompt": "Cranking",
+              "expectation": "CONTINUE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "The goal is to suck the flames and fuel through the carburetor into the engine (OM).",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "If It Starts",
+              "expectation": "RUN 1700 RPM, FEW MIN",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "If Not Started",
+              "expectation": "KEEP CRANKING",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "To Extinguish: Cranking",
+              "expectation": "STOP",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Master, Ignition, Fuel",
+              "expectation": "OFF",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Flames",
+              "expectation": "SMOTHER, EXTINGUISHER",
+              "type": "ITEM_CHALLENGE_RESPONSE"
             }
           ]
         },
@@ -2233,7 +2395,7 @@
           "title": "*** Engine Failure After Takeoff ***",
           "items": [
             {
-              "prompt": "Lower the nose first and hold the glide. Plan straight ahead with small turns only. There is seldom enough altitude to return to the runway.",
+              "prompt": "Nose down first and hold the glide. Land ahead with small turns: there is seldom height to return to the runway.",
               "type": "ITEM_NOTE"
             },
             {
@@ -2483,49 +2645,6 @@
           ]
         },
         {
-          "title": "*** Engine Fire During Start ***",
-          "items": [
-            {
-              "prompt": "MEMORY ITEMS",
-              "type": "ITEM_TITLE"
-            },
-            {
-              "prompt": "Cranking",
-              "expectation": "CONTINUE",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "The goal is to suck the flames and fuel through the carburetor into the engine (OM).",
-              "type": "ITEM_NOTE"
-            },
-            {
-              "prompt": "If It Starts",
-              "expectation": "RUN 1700 RPM, FEW MIN",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "If Not Started",
-              "expectation": "KEEP CRANKING",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "To Extinguish: Cranking",
-              "expectation": "STOP",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Master, Ignition, Fuel",
-              "expectation": "OFF",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Flames",
-              "expectation": "SMOTHER, EXTINGUISHER",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            }
-          ]
-        },
-        {
           "title": "*** Electrical Fire In Flight ***",
           "items": [
             {
@@ -2553,7 +2672,60 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "If the fire is out and you need power: master ON, check for the faulty circuit breaker (do not reset), then switch radios and equipment on one at a time with a pause after each. Open the vents only when the fire is certainly out.",
+              "prompt": "Fire out and power needed: master ON, find the faulty breaker (no reset), then equipment on one at a time.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Open the vents only when the fire is certainly out.",
+              "type": "ITEM_NOTE"
+            }
+          ]
+        },
+        {
+          "title": "Inadvertent Icing",
+          "items": [
+            {
+              "prompt": "Pitot Heat",
+              "expectation": "ON",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Alt or Heading",
+              "expectation": "WARMER AIR",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Cabin Heat, Defroster",
+              "expectation": "MAX",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Propeller RPM",
+              "expectation": "INCREASE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Carb Heat",
+              "expectation": "AS REQUIRED",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Flaps",
+              "expectation": "RETRACTED",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Nearest Airport",
+              "expectation": "LAND",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Approach",
+              "expectation": "90-100 MPH",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "1/4 in of ice raises the stall speed. With tail ice, flaps can reduce elevator effectiveness (OM).",
               "type": "ITEM_NOTE"
             }
           ]
