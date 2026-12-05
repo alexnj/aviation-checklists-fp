@@ -29,8 +29,10 @@ jobs:
       - name: Stamp copyright, revision and build into each checklist
         run: |
           for f in $(find checklists -name '*.json' ! -name '*.sidecar.json'); do
-            d=$(git log -1 --format=%cs -- "$f")
-            n=$(git rev-list --count HEAD -- "$f")
+            # A sidecar's change is printed too, so it raises the Rev and date as well.
+            p=("$f"); sc="${f%.json}.sidecar.json"; [ -f "$sc" ] && p+=("$sc")
+            d=$(git log -1 --format=%cs -- "${p[@]}")
+            n=$(git rev-list --count HEAD -- "${p[@]}")
             jq --arg d "$d" --arg n "$n" --arg s "$BUILD_STAMP" --arg dr "$DRAFT_LABEL" '
               .metadata.makeAndModel = ((.metadata.makeAndModel // "") + (if $dr != "" then " " + $dr else "" end))
               | .metadata.aircraftInfo = ((.metadata.aircraftInfo // "") + " · Rev " + $n + " (" + $d + ") · " + $s)
@@ -42,7 +44,7 @@ jobs:
         run: sudo apt-get update -q && sudo apt-get install -y -q protobuf-compiler libprotobuf-dev && protoc --version
 
       - name: Compile checklists
-        uses: alexnj/aviation-checklist-compiler-action@main
+        uses: alexnj/aviation-checklist-compiler-action@5d8c3d110aea58c0cda5d610421cf95761bc34bf # v1.1.0
         with:
           create_release: false
           formats: 4col,csv,ace,gplt,fmd,card
