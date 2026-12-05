@@ -1244,17 +1244,12 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Control Lock",
-              "expectation": "BELT (POH)",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
               "prompt": "Parking Brake",
               "expectation": "SET",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Refuel If Required",
+              "prompt": "FPI: Refuel",
               "expectation": "SELECTOR L OR R",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -1263,24 +1258,65 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Oil Level",
+              "prompt": "FPI: Oil Level",
               "expectation": "CHECK, 2 QT SPARE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {"prompt": "Tach Logbook", "expectation": "ENTRY MADE", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
-              "prompt": "Squawks",
+              "prompt": "FPI: Tach Logbook",
+              "expectation": "ENTRY MADE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "FPI: Squawks",
               "expectation": "SCHEDULEMASTER",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Cabin",
-              "expectation": "CLEAN, NO TRASH",
+              "prompt": "FPI: Cabin, Windshield",
+              "expectation": "CLEAN, TRASH OUT",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Chocks, Tie-Downs",
-              "expectation": "IN PLACE",
+              "prompt": "FPI: In LVK Hangar",
+              "type": "ITEM_TITLE"
+            },
+            {
+              "prompt": "FPI: Hangar Doors",
+              "expectation": "LOCK",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Ramp, Away or Overnight",
+              "type": "ITEM_TITLE"
+            },
+            {
+              "prompt": "Locks: ramp, away and overnight.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Chocks",
+              "expectation": "IN",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Tie-Downs",
+              "expectation": "WING, TAIL",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Pitot Cover",
+              "expectation": "INSTALL",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Cowl Plugs",
+              "expectation": "INSTALL",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Control Lock",
+              "expectation": "BELT (POH)",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -1289,11 +1325,15 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Doors, Hangar",
+              "prompt": "Cabin Vents",
+              "expectation": "CLOSED",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Doors",
               "expectation": "LOCK",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {"prompt": "FPI: cabin clean, trash out, and any squawk written up.", "type": "ITEM_NOTE"},
             {"prompt": "SECURING COMPLETE", "type": "ITEM_TITLE"}
           ]
         }
@@ -1491,7 +1531,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Per 58K placard. Expect small airspeed and altitude errors.",
+              "prompt": "Steps per the 58K placard. No POH correction: expect small airspeed and altitude errors.",
               "type": "ITEM_NOTE"
             }
           ]

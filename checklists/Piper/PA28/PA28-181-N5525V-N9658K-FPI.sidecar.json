@@ -319,8 +319,11 @@
             "FPI: Keys => FPI: Keys – On Dash",
             "FPI: Tach => FPI: Tach – Hold L, Record",
             "Master Switch => Master – Off",
-            "Control Lock => Control Lock – Belt (POH)",
-            "Oil Level => Oil Level – Check, 2 Qt Spare"
+            "FPI: Oil Level => Oil Level – Check, 2 Qt Spare",
+            "FPI: Tach Logbook => Tach Logbook – Entry",
+            "FPI: Squawks => Squawks – ScheduleMaster",
+            "FPI: Hangar Doors => Hangar Doors – Lock",
+            "!Ramp, Away: Chocks, Ties, Pitot, Plugs, Locks"
           ]
         },
         "ENGINE FAILURE: TAKEOFF": {
@@ -817,8 +820,11 @@
             "FPI: Keys => FPI: Keys – On Dash",
             "FPI: Tach => FPI: Tach – Record",
             "Master Switch => Master – Off",
-            "Control Lock => Control Lock – Belt (POH)",
-            "Oil Level => Oil Level – Check, 2 Qt Spare"
+            "FPI: Oil Level => Oil Level – Check, 2 Qt Spare",
+            "FPI: Tach Logbook => Tach Logbook – Entry",
+            "FPI: Squawks => Squawks – ScheduleMaster",
+            "FPI: Hangar Doors => Hangar Doors – Lock",
+            "!Ramp, Away: Chocks, Ties, Pitot, Plugs, Locks"
           ]
         },
         "ENGINE FAILURE: TAKEOFF": {

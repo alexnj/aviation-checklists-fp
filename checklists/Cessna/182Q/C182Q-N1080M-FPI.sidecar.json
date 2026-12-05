@@ -66,7 +66,8 @@
             "CARB ICE",
             "HIGH VOLTAGE",
             "AMMETER DISCHARGE",
-            "STATIC BLOCKED"
+            "STATIC BLOCKED",
+            "ELEVATOR MISTRIM"
           ]
         ],
         "data": "N1080M DATA"
@@ -207,7 +208,7 @@
             "ADS-B (GDL 88) => ADS-B – No Datalink Msg",
             "CDI Source => CDI Source – Set (HSI)",
             "Altitude Preselect => Alt Preselect – Set",
-            "GA Button => GA – Press (TO)",
+            "Go Around Button => Go Around Btn – Press (TO)",
             "FD Lateral Mode => FD – HDG or NAV",
             "Parking Brake => Parking Brake – Release",
             "Departure Briefing => Departure Briefing – Aloud",
@@ -335,7 +336,11 @@
             "FPI: Tach => FPI: Tach – Record (EIS)",
             "Master Switch => Master – Off",
             "ELT => ELT – Verify Silent",
-            "Control Lock => Control Lock – Install"
+            "FPI: Oil Level => Oil – Check, 2 Qt Spare",
+            "FPI: Tach Logbook => Tach Logbook – Entry",
+            "FPI: Squawks => Squawks – ScheduleMaster",
+            "FPI: Hangar Doors => Hangar Doors – Lock",
+            "!Ramp, Away: Chocks, Ties, Pitot, Plugs, Locks"
           ]
         },
         "ENGINE FAILURE: TAKEOFF ROLL": {
@@ -459,7 +464,7 @@
             "Trim => Trim – Adjust",
             "Flaps~2 => Flaps – Up Slowly Above 70",
             "Cowl Flaps => Cowl Flaps – Open",
-            "GO Button => GO Button – As Required"
+            "Go Around Button => Go Around Btn – As Req"
           ]
         },
         "CARB ICE": {
@@ -545,6 +550,15 @@
             "Mixture~2 => Mixture – Rich",
             "Throttle~2 => Throttle – Open ¼ to ½ In",
             "Start => Restart – No Priming"
+          ]
+        },
+        "ELEVATOR MISTRIM": {
+          "from": "Elevator Mistrim",
+          "color": "yellow",
+          "lines": [
+            "Control Wheel => Control Wheel – Grip Firmly",
+            "AP DISC/TRIM INT => AP DISC – Press",
+            "Elevator Trim => Trim – Re-trim By Wheel"
           ]
         }
       }

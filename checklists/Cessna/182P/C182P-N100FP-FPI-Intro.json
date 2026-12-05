@@ -1821,9 +1821,32 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Control Lock",
-              "expectation": "INSTALL",
+              "prompt": "Flight Plan",
+              "expectation": "CLOSE",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "FPI: Refuel",
+              "expectation": "AFTER EVERY FLIGHT",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Fuel Selector (Refuel)",
+              "expectation": "LEFT OR RIGHT",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "FPI: Oil Level",
+              "expectation": "CHECK, 2 QT SPARE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "FPI practice (C182): selector LEFT or RIGHT to refuel, so tanks fill fully without cross-feeding (OM). BOTH at preflight.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Self-service fuel when available. Logbook cards: Five Rivers at LVK, another away. Mark the one used.",
+              "type": "ITEM_NOTE"
             },
             {
               "prompt": "FPI: Tach Logbook",
@@ -1839,31 +1862,40 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Refuel",
-              "expectation": "AFTER EVERY FLIGHT",
+              "prompt": "FPI: Squawks",
+              "expectation": "SCHEDULEMASTER",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Fuel Selector (Refuel)",
-              "expectation": "LEFT OR RIGHT",
+              "prompt": "FPI: Cabin, Windshield",
+              "expectation": "CLEAN, TRASH OUT",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Oil Level",
-              "expectation": "CHECK, 2 QT SPARE",
+              "prompt": "FPI: In LVK Hangar",
+              "type": "ITEM_TITLE"
+            },
+            {
+              "prompt": "FPI: Hangar Doors",
+              "expectation": "LOCK",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "FPI practice (C182): selector LEFT or RIGHT to refuel, so tanks fill fully without cross-feeding (OM). BOTH at preflight.",
+              "prompt": "Ramp, Away or Overnight",
+              "type": "ITEM_TITLE"
+            },
+            {
+              "prompt": "Control and throttle locks are not normally fitted in the hangar. Fit them on the ramp, away and overnight.",
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Self-service fuel when available. Logbook cards: Five Rivers at LVK, another away. Mark the one used.",
-              "type": "ITEM_NOTE"
+              "prompt": "Chocks",
+              "expectation": "IN",
+              "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Chocks, Tie-Downs",
-              "expectation": "INSTALL",
+              "prompt": "Tie-Downs",
+              "expectation": "WING, TAIL",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -1872,28 +1904,24 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Clean Aircraft",
-              "expectation": "TRASH, WINDSHIELD",
+              "prompt": "Cowl Plugs",
+              "expectation": "INSTALL",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Squawks",
-              "expectation": "SCHEDULEMASTER",
+              "prompt": "Control Lock",
+              "expectation": "INSTALL",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Doors, Baggage Door",
+              "prompt": "Cabin Vents",
+              "expectation": "CLOSED",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Doors",
               "expectation": "LOCK",
               "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Flight Plan",
-              "expectation": "CLOSE",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "FPI: leave the airplane better than you found it. Cabin clean, trash out, and any squawk written up.",
-              "type": "ITEM_NOTE"
             },
             {
               "prompt": "SECURING COMPLETE",

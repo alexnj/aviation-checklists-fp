@@ -87,6 +87,10 @@
               "type": "ITEM_NOTE"
             },
             {
+              "prompt": "VNAV is installed and working. No yaw damper is fitted.",
+              "type": "ITEM_NOTE"
+            },
+            {
               "prompt": "The analog altimeter is the primary altimeter: set it with every altimeter setting.",
               "type": "ITEM_NOTE"
             },
@@ -225,6 +229,10 @@
               "prompt": "Documents (ARROW)",
               "expectation": "ON BOARD",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "GFC 500 AFMS limitation: the GI 275 Pilot's Guide (190-02246-01 Rev B) must be on board.",
+              "type": "ITEM_NOTE"
             },
             {
               "prompt": "Control Lock",
@@ -767,6 +775,10 @@
               "type": "ITEM_NOTE"
             },
             {
+              "prompt": "AFMS limitation: a pilot in the left seat, belt fastened, for all autopilot use.",
+              "type": "ITEM_NOTE"
+            },
+            {
               "prompt": "An amber AP with a red X means it failed (GFC 500 AFMS).",
               "type": "ITEM_NOTE"
             },
@@ -1095,7 +1107,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "GA Button",
+              "prompt": "Go Around Button",
               "expectation": "PRESS (TO MODE)",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -1105,7 +1117,11 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "On the ground the GA button gives the flight director Takeoff (TO) mode (GFC 500 AFMS mode table).",
+              "prompt": "Go Around button: on the panel between the carb heat and the throttle.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "On the ground the Go Around button gives the flight director Takeoff (TO) mode (GFC 500 AFMS mode table).",
               "type": "ITEM_NOTE"
             },
             {
@@ -1771,12 +1787,12 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "GO Button (FPI)",
+              "prompt": "Go Around Button (FPI)",
               "expectation": "AS REQUIRED",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "The GO button sets go-around command bars and wings level.",
+              "prompt": "The Go Around button sets go-around command bars and wings level.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1904,17 +1920,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Control Lock",
-              "expectation": "INSTALL",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "FPI: Tach Logbook",
-              "expectation": "ENTRY MADE",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Refuel (FPI)",
+              "prompt": "FPI: Refuel",
               "expectation": "AFTER EVERY FLIGHT",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -1924,7 +1930,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Oil Level",
+              "prompt": "FPI: Oil Level",
               "expectation": "CHECK, 2 QT SPARE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -1937,8 +1943,45 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Chocks, Tie-Downs",
-              "expectation": "INSTALL",
+              "prompt": "FPI: Tach Logbook",
+              "expectation": "ENTRY MADE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "FPI: Squawks",
+              "expectation": "SCHEDULEMASTER",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "FPI: Cabin, Windshield",
+              "expectation": "CLEAN, TRASH OUT",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "FPI: In LVK Hangar",
+              "type": "ITEM_TITLE"
+            },
+            {
+              "prompt": "FPI: Hangar Doors",
+              "expectation": "LOCK",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Ramp, Away or Overnight",
+              "type": "ITEM_TITLE"
+            },
+            {
+              "prompt": "Control and throttle locks are not normally fitted in the hangar. Fit them on the ramp, away and overnight.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Chocks",
+              "expectation": "IN",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Tie-Downs",
+              "expectation": "WING, TAIL",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -1947,23 +1990,24 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Clean Aircraft",
-              "expectation": "TRASH, WINDSHIELD",
+              "prompt": "Cowl Plugs",
+              "expectation": "INSTALL",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Squawks",
-              "expectation": "SCHEDULEMASTER",
+              "prompt": "Control Lock",
+              "expectation": "INSTALL",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Doors, Baggage Door",
+              "prompt": "Cabin Vents",
+              "expectation": "CLOSED",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Doors",
               "expectation": "LOCK",
               "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "FPI: leave the airplane better than you found it. Cabin clean, trash out, and any squawk written up.",
-              "type": "ITEM_NOTE"
             },
             {
               "prompt": "SECURING COMPLETE",
@@ -2324,8 +2368,36 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "For steep turns or stall training, disable ESP through the GI 275 ADI (familiarization sheet).",
+              "prompt": "Steep turns or stall training (familiarization sheet, checkout): disable ESP. GI 275 knob press and hold, Options, ESP, Back (AFMS 4).",
               "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "ESP is back on at the next power-up (AFMS 4).",
+              "type": "ITEM_NOTE"
+            }
+          ]
+        },
+        {
+          "title": "Elevator Mistrim",
+          "items": [
+            {
+              "prompt": "TRIM UP or TRIM DOWN: the autopilot is holding a trim force. Expect a strong force that way when it disconnects (GFC 500 AFMS 3A).",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Control Wheel",
+              "expectation": "GRIP FIRMLY",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "AP DISC/TRIM INT",
+              "expectation": "PRESS",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Elevator Trim",
+              "expectation": "RE-TRIM BY WHEEL",
+              "type": "ITEM_CHALLENGE_RESPONSE"
             }
           ]
         }
@@ -2817,6 +2889,26 @@
             },
             {
               "prompt": "Do not overpower the autopilot in flight: the trim runs against you (GFC 500 AFMS).",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Do not re-engage the autopilot or use electric trim until the cause is fixed (AFMS Section 3).",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Red AP and a continuous tone: abnormal disconnect. Hand fly (GFC 500 AFMS 3A).",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Red PTRIM: pitch trim failure. Hand fly and re-trim by the wheel (AFMS 3A).",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "MAXSPD: reduce power. MINSPD (65 KIAS): add power (AFMS 3A).",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Loss of air data, attitude, heading, GPS or nav data drops the autopilot to ROL or PIT (AFMS 3A).",
               "type": "ITEM_NOTE"
             }
           ]

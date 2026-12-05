@@ -326,15 +326,12 @@
             "FPI: Keys => FPI: Keys – On Dash",
             "FPI: Tach => FPI: Tach – Record",
             "Master Switch => Master – Off",
-            "Control Lock => Control Lock – Install",
-            "Refuel If Required => Refuel – Selector L or R",
-            "Oil Level => Oil Level – Check, 2 Qt Spare",
-            "Tach Logbook => Tach Logbook – Complete",
-            "Squawks => Squawks – ScheduleMaster",
-            "Cabin => Cabin – Clean, No Trash",
-            "Throttle Lock => Throttle Lock – Install",
-            "Doors, Hangar => Doors, Hangar – Lock",
-            "Airplane => Airplane – Tied Down"
+            "FPI: Refuel => Refuel – Selector L or R",
+            "FPI: Oil Level => Oil Level – Check, 2 Qt Spare",
+            "FPI: Tach Logbook => Tach Logbook – Complete",
+            "FPI: Squawks => Squawks – ScheduleMaster",
+            "FPI: Lockbox => Lockbox – Lock",
+            "!Every Time: Chocks, Ties, Pitot, Plugs, Locks"
           ]
         },
         "ENGINE FAILURE: TAKEOFF ROLL": {

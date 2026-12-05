@@ -1395,8 +1395,12 @@
             },
             {
               "prompt": "Throttle",
-              "expectation": "1100 RPM UNTIL CHT DROPS",
+              "expectation": "1000-1200 RPM UNTIL CHT DROPS",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Warm start expected: shut down from 1100 RPM, leave the throttle.",
+              "type": "ITEM_NOTE"
             },
             {
               "prompt": "Ignition Switch",
@@ -1429,49 +1433,64 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Control Lock",
-              "expectation": "INSTALL",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Cabin Door",
-              "expectation": "LOCK",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Refuel If Required",
+              "prompt": "FPI: Refuel",
               "expectation": "IF OVER 1 TACH HR",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Oil Level",
+              "prompt": "FPI: Oil Level",
               "expectation": "CHECK, 2 QT SPARE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "FPI: In LVK Hangar - Nothing Further",
-              "type": "ITEM_TITLE"
-            },
-            {
-              "prompt": "FPI: Shelter, Ramp, Cross-Country",
-              "type": "ITEM_TITLE"
-            },
-            {
-              "prompt": "Wheel Chocks",
-              "expectation": "IN, RELEASE P-BRAKE",
+              "prompt": "FPI: Tach Logbook",
+              "expectation": "ENTRY MADE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Tie-Downs (Wing & Tail)",
+              "prompt": "FPI: Squawks",
+              "expectation": "SCHEDULEMASTER",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "FPI: Cabin, Windshield",
+              "expectation": "CLEAN, TRASH OUT",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "FPI: In LVK Hangar",
+              "type": "ITEM_TITLE"
+            },
+            {
+              "prompt": "FPI: Hangar Doors",
+              "expectation": "LOCK",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Ramp, Away or Overnight",
+              "type": "ITEM_TITLE"
+            },
+            {
+              "prompt": "Locks: ramp, away and overnight.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Chocks",
+              "expectation": "IN, BRAKE RELEASED",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Tie-Downs",
+              "expectation": "WING, TAIL",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Pitot Cover",
               "expectation": "INSTALL",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "FPI: Overnight Away From Hangar",
-              "type": "ITEM_TITLE"
-            },
-            {
-              "prompt": "Pitot Cover & Inlet Plugs",
+              "prompt": "Cowl Plugs",
               "expectation": "INSTALL",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -1485,7 +1504,11 @@
               "expectation": "CLOSED",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {"prompt": "FPI: cabin clean, trash out, and any squawk written up.", "type": "ITEM_NOTE"},
+            {
+              "prompt": "Doors",
+              "expectation": "LOCK",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
             {"prompt": "SECURING COMPLETE", "type": "ITEM_TITLE"}
           ]
         },

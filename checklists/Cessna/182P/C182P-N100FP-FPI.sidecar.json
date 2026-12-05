@@ -279,12 +279,13 @@
             "Master Switch => Master – Off",
             "EMERG AVIONICS => EMERG AVIONICS – Off",
             "ELT => ELT – Verify Silent",
-            "Control Lock => Control Lock – Install",
             "FPI: Tach Logbook => FPI Logbook – Complete",
             "Fuel Selector (Refuel) => Refuel – Selector L or R",
-            "Chocks, Tie-Downs => Chocks · Ties",
             "Pitot Cover => Pitot Cover",
-            "Squawks => Squawks – ScheduleMaster"
+            "FPI: Squawks => Squawks – ScheduleMaster",
+            "FPI: Oil Level => Oil – Check, 2 Qt Spare",
+            "FPI: Hangar Doors => Hangar Doors – Lock",
+            "!Ramp, Away: Chocks, Ties, Pitot, Plugs, Locks"
           ]
         },
         "ENGINE FAILURE: TAKEOFF ROLL": {

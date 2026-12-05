@@ -340,7 +340,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Check, remove all ice, snow & frost.",
+              "prompt": "Check; remove all ice, snow and frost.",
               "type": "ITEM_NOTE"
             },
             {
@@ -363,7 +363,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Check movements & hinges.",
+              "prompt": "Check movement and hinges.",
               "type": "ITEM_NOTE"
             },
             {
@@ -399,7 +399,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Check freedom & security.",
+              "prompt": "Check free movement and security.",
               "type": "ITEM_NOTE"
             },
             {
@@ -413,7 +413,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Check, remove all ice, snow & frost.",
+              "prompt": "Check; remove all ice, snow and frost.",
               "type": "ITEM_NOTE"
             },
             {
@@ -441,7 +441,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Check movements & hinges.",
+              "prompt": "Check movement and hinges.",
               "type": "ITEM_NOTE"
             },
             {
@@ -450,7 +450,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Check, remove all ice, snow & frost.",
+              "prompt": "Check; remove all ice, snow and frost.",
               "type": "ITEM_NOTE"
             },
             {
@@ -497,7 +497,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Drain & check, valve closed (no drips).",
+              "prompt": "Drain and check; valve closed, no drips.",
               "type": "ITEM_NOTE"
             },
             {
@@ -715,7 +715,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Test (gear down & L/R fuel low on, volts flashing; ignore VAC light).",
+              "prompt": "Test: GEAR DOWN and L/R FUEL LOW on, VOLTS flashing. Ignore the VAC light.",
               "type": "ITEM_NOTE"
             },
             {
@@ -830,7 +830,7 @@
           "title": "Start (Warm)",
           "items": [
             {
-              "prompt": "Shutdown should have left Throttle for 1100RPM (< ¼ inch), do not touch throttle",
+              "prompt": "If the last shutdown was for a warm start, the throttle is already set for 1100 RPM (under 1/4 in): leave it.",
               "type": "ITEM_NOTE"
             },
             {"prompt": "Recog Lights", "expectation": "ON", "type": "ITEM_CHALLENGE_RESPONSE"},
@@ -995,7 +995,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Check aligned (GI 275 ADI & HSI).",
+              "prompt": "Check aligned on the GI 275 ADI and HSI.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1074,10 +1074,6 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Fuel Selector - do not switch tank",
-              "type": "ITEM_NOTE"
-            },
-            {
               "prompt": "POH selects the fullest tank before takeoff. FPI practice: choose it before taxi and do not switch again before takeoff.",
               "type": "ITEM_NOTE"
             },
@@ -1135,7 +1131,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Press & hold LF (3S).",
+              "prompt": "Hold LF about 3 seconds until the JPI shows Normalize.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1190,7 +1186,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Press & hold LF (3S).",
+              "prompt": "Hold LF about 3 seconds to leave Normalize.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1213,7 +1209,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Press and hold test - 5 beeps, verify all annunciators flash & turn off.",
+              "prompt": "Press and hold TEST: 5 beeps, all annunciators flash, then go out.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1235,7 +1231,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Forward & aft - verify no trim movement.",
+              "prompt": "Forward and aft: the trim must not move.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1244,7 +1240,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Forward & aft - verify no trim movement.",
+              "prompt": "Forward and aft: the trim must not move.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1271,7 +1267,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Hold DISC & actuate MET - verify no movement.",
+              "prompt": "Hold DISC and work the trim switch: the trim must not move.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1316,7 +1312,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Rotate left & right - verify yoke follows bug.",
+              "prompt": "Rotate left and right: the yoke follows the bug.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1325,7 +1321,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Press & hold - verify servos release, release to re-engage.",
+              "prompt": "Press and hold: the servos release. Let go to re-engage.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1334,7 +1330,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Hold pitch up/down - verify trim wheel runs after 3 sec.",
+              "prompt": "Hold pitch up or down: the trim wheel runs after 3 seconds.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1343,7 +1339,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Press - verify AP disengages & tone sounds.",
+              "prompt": "Press: the autopilot disengages and the tone sounds.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1523,7 +1519,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Preferred to Vy for heat management",
+              "prompt": "FPI practice: preferred over VY for engine cooling.",
               "type": "ITEM_NOTE"
             }
           ]
@@ -1815,7 +1811,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Check gear down light & visual floor indicator.",
+              "prompt": "Check the gear down light and the floor indicator.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1896,7 +1892,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Check gear down light & visual floor indicator.",
+              "prompt": "Check the gear down light and the floor indicator.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1908,10 +1904,6 @@
               "prompt": "Airspeed",
               "expectation": "71 KIAS",
               "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Excess airspeed on final is the #1 cause of long/hard landings in this type",
-              "type": "ITEM_NOTE"
             },
             {
               "prompt": "Touchdown",
@@ -2087,15 +2079,15 @@
             },
             {
               "prompt": "Throttle",
-              "expectation": "1100 RPM UNTIL CHT DROPS",
+              "expectation": "1000-1200 RPM UNTIL CHT DROPS",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Set for 1100 RPM (until CHT starts to drop).",
+              "prompt": "POH: idle at 1000 to 1200 RPM until CHT starts to drop.",
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "1100 RPM leaves the throttle at a good setting for a warm start",
+              "prompt": "Expecting a warm start (for example at the fuel pumps): shut down from 1100 RPM and leave the throttle there.",
               "type": "ITEM_NOTE"
             },
             {
@@ -2128,10 +2120,6 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Record tach hrs.",
-              "type": "ITEM_NOTE"
-            },
-            {
               "prompt": "Tach: hold Hours (L) to see whole hours. On release the fraction shows for 5 seconds (P-1000 manual).",
               "type": "ITEM_NOTE"
             },
@@ -2145,17 +2133,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Control Lock",
-              "expectation": "INSTALL",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Cabin Door",
-              "expectation": "LOCK",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Refuel If Required",
+              "prompt": "FPI: Refuel",
               "expectation": "IF OVER 1 TACH HR",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -2164,38 +2142,59 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Oil Level",
+              "prompt": "FPI: Oil Level",
               "expectation": "CHECK, 2 QT SPARE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "FPI: In LVK Hangar - Nothing Further",
-              "type": "ITEM_TITLE"
-            },
-            {
-              "prompt": "FPI: Shelter, Ramp, Cross-Country",
-              "type": "ITEM_TITLE"
-            },
-            {
-              "prompt": "Wheel Chocks",
-              "expectation": "IN, RELEASE P-BRAKE",
+              "prompt": "FPI: Tach Logbook",
+              "expectation": "ENTRY MADE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Install, then release parking brake.",
+              "prompt": "FPI: Squawks",
+              "expectation": "SCHEDULEMASTER",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "FPI: Cabin, Windshield",
+              "expectation": "CLEAN, TRASH OUT",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "FPI: In LVK Hangar",
+              "type": "ITEM_TITLE"
+            },
+            {
+              "prompt": "FPI: Hangar Doors",
+              "expectation": "LOCK",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Ramp, Away or Overnight",
+              "type": "ITEM_TITLE"
+            },
+            {
+              "prompt": "Control and throttle locks are not normally fitted in the hangar. Fit them on the ramp, away and overnight.",
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Tie-Downs (Wing & Tail)",
+              "prompt": "Chocks",
+              "expectation": "IN, BRAKE RELEASED",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Tie-Downs",
+              "expectation": "WING, TAIL",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Pitot Cover",
               "expectation": "INSTALL",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "FPI: Overnight Away From Hangar",
-              "type": "ITEM_TITLE"
-            },
-            {
-              "prompt": "Pitot Cover & Inlet Plugs",
+              "prompt": "Cowl Plugs",
               "expectation": "INSTALL",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -2210,8 +2209,9 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "FPI: leave the airplane better than you found it. Cabin clean, trash out, and any squawk written up.",
-              "type": "ITEM_NOTE"
+              "prompt": "Doors",
+              "expectation": "LOCK",
+              "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
               "prompt": "SECURING COMPLETE",
@@ -2856,7 +2856,7 @@
               "type": "ITEM_WARNING"
             },
             {
-              "prompt": "Slowly pull T-Handle 1-2 inches to rotate clutch mechanism and allow it to engage drive shaft",
+              "prompt": "Slowly pull the T-handle 1 to 2 in so the clutch engages the drive shaft.",
               "type": "ITEM_NOTE"
             },
             {
@@ -2892,7 +2892,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Return to normal position & secure with latch.",
+              "prompt": "Return the handle to normal and latch it.",
               "type": "ITEM_NOTE"
             },
             {
@@ -3066,7 +3066,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Gear DOWN for paved runway or smooth surface; Gear UP for rough fields, soft ground, or trees",
+              "prompt": "Gear DOWN on a runway or smooth surface. Gear UP on rough fields, soft ground or trees.",
               "type": "ITEM_NOTE"
             },
             {
@@ -3320,7 +3320,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Gear DOWN for paved runway or smooth surface; Gear UP for rough fields, soft ground, or trees",
+              "prompt": "Gear DOWN on a runway or smooth surface. Gear UP on rough fields, soft ground or trees.",
               "type": "ITEM_NOTE"
             },
             {
@@ -3575,7 +3575,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Grasp firmly & regain aircraft control.",
+              "prompt": "Grip the wheel firmly and regain control.",
               "type": "ITEM_NOTE"
             },
             {
@@ -3615,7 +3615,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Press & hold throughout recovery.",
+              "prompt": "Press and hold throughout the recovery.",
               "type": "ITEM_NOTE"
             },
             {
@@ -3651,7 +3651,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Off (do not turn on again in clear air until all ice & snow has melted).",
+              "prompt": "OFF. Do not turn it back on in clear air until all ice and snow has melted.",
               "type": "ITEM_NOTE"
             },
             {

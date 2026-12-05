@@ -312,15 +312,18 @@
             "ELT => ELT – Verify Silent (121.5)",
             "Avionics Master => Avionics Master – Off",
             "Electrical Switches => Electrical Switches – Off",
-            "Throttle => Throttle – 1100 to Cool",
+            "Throttle => Throttle – 1000-1200 to Cool",
             "Ignition Switch~1 => Mag Grounding Check",
             "Mixture => Mixture – Idle Cutoff",
             "Ignition Switch~2 => Ignition – Off, Key Out",
             "FPI: Keys => FPI: Keys – On Dash",
             "FPI: Tach (Hold L Button) => FPI: Tach – Hold L, Record",
             "Master Switch => Master – Off",
-            "Control Lock => Control Lock – Install",
-            "Cabin Door => Cabin Door – Lock"
+            "FPI: Oil Level => Oil – Check, 2 Qt Spare",
+            "FPI: Tach Logbook => Tach Logbook – Entry",
+            "FPI: Squawks => Squawks – ScheduleMaster",
+            "FPI: Hangar Doors => Hangar Doors – Lock",
+            "!Ramp, Away: Chocks, Ties, Pitot, Plugs, Locks"
           ]
         },
         "ENGINE FAILURE: TAKEOFF ROLL": {

@@ -314,8 +314,11 @@
             "FPI: Keys => FPI: Keys – On Dash",
             "FPI: Tach => FPI: Tach – Record",
             "Master Switch => Master – Off",
-            "Control Lock => Control Lock – Strap",
-            "Oil Level => Oil Level – Check, 2 Qt Spare"
+            "FPI: Oil Level => Oil Level – Check, 2 Qt Spare",
+            "FPI: Tach Logbook => Tach Logbook – Entry",
+            "FPI: Squawks => Squawks – ScheduleMaster",
+            "FPI: Lockbox => Lockbox – Lock",
+            "!Every Time: Chocks, Ties, Pitot, Plugs, Locks"
           ]
         },
         "ENGINE FAILURE: TAKEOFF": {
