@@ -845,7 +845,7 @@
           "title": "Runup",
           "items": [
             {
-              "prompt": "When: in the run-up area, into wind, brakes held.",
+              "prompt": "When: in the run-up area, into wind.",
               "type": "ITEM_NOTE"
             },
             {
@@ -2143,10 +2143,6 @@
         {
           "title": "Alternator and Main Battery Failure (FPI)",
           "items": [
-            {
-              "prompt": "*** marks a memory checklist. Fly the MEMORY ITEMS from memory, then confirm them with the checklist and continue.",
-              "type": "ITEM_NOTE"
-            },
             {
               "prompt": "Signs: steady ammeter discharge or the LOW VOLTAGE light (not in the 1975 manual). The battery lasts a limited time.",
               "type": "ITEM_NOTE"

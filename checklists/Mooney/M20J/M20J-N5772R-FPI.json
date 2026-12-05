@@ -86,7 +86,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Horizon digital tach, not the JPI: hold Hours (L).",
+              "prompt": "Horizon digital tach: hold Hours (L).",
               "type": "ITEM_NOTE"
             },
             {"prompt": "Fuel Quantity Indicators", "expectation": "MATCH VISUAL", "type": "ITEM_CHALLENGE_RESPONSE"},
@@ -704,7 +704,10 @@
         {
           "title": "Runup",
           "items": [
-            {"prompt": "When: in the run-up area, into wind, brakes held.", "type": "ITEM_NOTE"},
+            {
+              "prompt": "When: in the run-up area, into wind.",
+              "type": "ITEM_NOTE"
+            },
             {
               "prompt": "Brakes",
               "expectation": "HOLD",
@@ -1424,7 +1427,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Horizon digital tach, not the JPI: hold Hours (L).",
+              "prompt": "Horizon digital tach: hold Hours (L).",
               "type": "ITEM_NOTE"
             },
             {
@@ -1587,7 +1590,7 @@
           "type": "ITEM_CHALLENGE_RESPONSE"
         },
             {
-              "prompt": "NAV 2 GS INOP (placard): fly an ILS on the GTN (NAV 1).",
+              "prompt": "NAV 2 GS INOP (placard).",
               "type": "ITEM_NOTE"
             },
             {
@@ -2098,10 +2101,6 @@
         {
           "title": "*** Engine Failure During Takeoff Roll ***",
           "items": [
-            {
-                          "prompt": "*** around a title marks memory items: fly them from memory, then confirm with the checklist.",
-                          "type": "ITEM_NOTE"
-                        },
             {
               "prompt": "MEMORY ITEMS",
               "type": "ITEM_TITLE"

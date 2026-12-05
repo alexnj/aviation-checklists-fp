@@ -498,7 +498,10 @@
         {
           "title": "Runup",
           "items": [
-            {"prompt": "When: in the run-up area, into wind, brakes held.", "type": "ITEM_NOTE"},
+            {
+              "prompt": "When: in the run-up area, into wind.",
+              "type": "ITEM_NOTE"
+            },
             {
               "prompt": "Parking Brake",
               "expectation": "SET",
@@ -1391,10 +1394,6 @@
         {
           "title": "*** Engine Failure During Takeoff Roll ***",
           "items": [
-            {
-                          "prompt": "*** around a title marks memory items: fly them from memory, then confirm with the checklist.",
-                          "type": "ITEM_NOTE"
-                        },
             {
               "prompt": "MEMORY ITEMS",
               "type": "ITEM_TITLE"

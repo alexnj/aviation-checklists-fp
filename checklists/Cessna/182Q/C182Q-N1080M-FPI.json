@@ -587,7 +587,10 @@
         {
           "title": "Runup",
           "items": [
-            {"prompt": "When: in the run-up area, into wind, brakes held.", "type": "ITEM_NOTE"},
+            {
+              "prompt": "When: in the run-up area, into wind.",
+              "type": "ITEM_NOTE"
+            },
             {
               "prompt": "Brakes",
               "expectation": "HOLD, SET",
@@ -1353,7 +1356,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Tach time: EIS outer knob to the Summary page, Timers, TACH (GI 275 AFMS 7.16.9).",
+              "prompt": "Tach time: EIS outer knob to the Summary page, Timers, TACH.",
               "type": "ITEM_NOTE"
             },
             {
@@ -2145,10 +2148,6 @@
         {
           "title": "*** Autopilot Malfunction / Trim Runaway ***",
           "items": [
-            {
-                          "prompt": "*** around a title marks memory items: fly them from memory, then confirm with the checklist.",
-                          "type": "ITEM_NOTE"
-                        },
             {
               "prompt": "MEMORY ITEMS",
               "type": "ITEM_TITLE"
