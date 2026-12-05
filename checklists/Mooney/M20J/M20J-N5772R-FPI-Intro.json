@@ -26,7 +26,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Start each checklist at its trigger, the \"When\" line at its top. Each normal checklist ends with a COMPLETE line: say it aloud.",
+              "prompt": "Start each checklist when the \"When:\" line under its title is met. Normal checklists end with COMPLETE: say it aloud.",
               "type": "ITEM_NOTE"
             },
             {
@@ -34,7 +34,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "*** around a title marks a memory checklist. Items marked FPI are club practice, and technique notes say so: neither is from the POH.",
+              "prompt": "*** marks a memory checklist. FPI items and Technique notes are not from the POH.",
               "type": "ITEM_NOTE"
             }
           ]
@@ -159,8 +159,12 @@
               "prompt": "Rev Switch (top left of panel): OFF is normal (auto). ON forces the PFD page onto the second GI 275 and holds it there.",
               "type": "ITEM_NOTE"
             },
-            { 
-              "prompt": "GEAR SAFETY OVERRIDE SWITCH. This electrically bypasses the airspeed safety switch. In the event the gear control switch is inadvertently placed in the gear-up position, the gear airspeed safety switch prevents the gear being retracted before approximately 65 KTS airspeed is reached. Should it be necessary-to retract at lower airspeed the gear safety override switch may be pressed allowing the gear to retract.",
+            {
+              "prompt": "GEAR SAFETY OVERRIDE switch: bypasses the airspeed safety switch, which stops gear retraction below about 65 KTS.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Press it only to retract the gear below that speed (POH).",
               "type": "ITEM_NOTE"
             },
             {
@@ -216,7 +220,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "New to complex aircraft: the Annunciator/Gear Lights test and the panel of caution lights above are critical information. Get in the habit of reading this panel every time, not just glancing at it.",
+              "prompt": "Read the annunciator and gear lights every time, not at a glance: in a complex airplane they are critical.",
               "type": "ITEM_NOTE"
             },
             {
@@ -265,7 +269,7 @@
               "type": "ITEM_TITLE"
             },
             {
-              "prompt": "The landing gear is electrically actuated (motor under the rear seat driving a mechanical linkage). Debris/bird nests, a bent door or damaged linkage here can prevent gear extension and retraction — this is a safety-critical inspection point.",
+              "prompt": "Gear is electric: a motor under the rear seat drives the linkage. Debris, a nest or a bent door here can stop it.",
               "type": "ITEM_NOTE"
             },
             {
@@ -325,7 +329,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "A pitot system drain valve is located on the forward bottom skin of the left wing just outboard of the wing root. The static system also has a drain just rearward of the left wing.",
+              "prompt": "Pitot drain: bottom of the left wing, just outboard of the root. Static drain: just aft of the left wing.",
               "type": "ITEM_NOTE"
             },
             {
@@ -343,7 +347,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "The M20J wing is a laminar-flow airfoil, and noticeably more sensitive to leading-edge contamination — bugs, frost, even paint chips can measurably raise stall speed and degrade handling.",
+              "prompt": "Laminar-flow wing: bugs, frost or chipped paint on the leading edge raise the stall speed. Keep it clean.",
               "type": "ITEM_NOTE"
             },
             {
@@ -356,7 +360,7 @@
               "type": "ITEM_TITLE"
             },
             {
-              "prompt": "This aircraft has NO elevator trim tab. Pitch trim is achieved by moving the entire horizontal stabilizer, controlled by the console trim wheel.",
+              "prompt": "No elevator trim tab: the console wheel trims the whole horizontal stabilizer.",
               "type": "ITEM_NOTE"
             },
             {
@@ -482,7 +486,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Checkout sheet and POH Section I (1-5): 5 qt minimum for flight. The POH preflight (4-5) says 6 qt minimum and full for extended flight.",
+              "prompt": "Oil: 5 qt minimum for flight (checkout sheet, POH 1-5). POH preflight (4-5): 6 qt minimum, full for long flights.",
               "type": "ITEM_NOTE"
             },
             {
@@ -515,7 +519,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "The constant-speed prop's pitch-change mechanism is oil-actuated through the hub. Check the spinner and hub area for oil staining/leaks, not just nicks on the blades; a leak here is a governor-system problem, not just cosmetic.",
+              "prompt": "Pitch change is oil-driven through the hub. Oil on the spinner or hub is a governor problem: write it up.",
               "type": "ITEM_NOTE"
             },
             {
@@ -571,7 +575,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "FLOW BY ZONE: items are grouped by where your hand goes: cabin and seats, left panel switches (ignition, lights, avionics, breakers, ELT), the floor (fuel selector), the center console (flaps, cowl flaps, ram air, gear, brakes), then the power quadrant. Learn it as a flow; in the airplane, read and do from the Standard checklist, or do the flow and confirm with the card.",
+              "prompt": "FLOW BY ZONE: cabin, left panel switches, floor (fuel), center console, then the power quadrant.",
               "type": "ITEM_NOTE"
             },
             {
@@ -751,7 +755,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Sky-Tec starter placard: crank no more than 10 seconds, allow 20 seconds to cool between attempts, up to 6 attempts, then let the starter cool for 30 minutes.",
+              "prompt": "Sky-Tec placard: crank 10 seconds max, cool 20 seconds between tries, up to 6 tries, then cool 30 minutes.",
               "type": "ITEM_NOTE"
             },
             {
@@ -821,7 +825,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Sky-Tec starter placard: crank no more than 10 seconds, allow 20 seconds to cool between attempts, up to 6 attempts, then let the starter cool for 30 minutes.",
+              "prompt": "Sky-Tec placard: crank 10 seconds max, cool 20 seconds between tries, up to 6 tries, then cool 30 minutes.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1045,7 +1049,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "The POH Before Takeoff check selects the fullest tank, and the POH Before Taxi check switches tanks to verify the engine runs on each. FPI procedure checks both tanks during Before Taxi and does not switch tanks at the run-up: we view it as adding the risk of introducing a fuel problem just before takeoff.",
+              "prompt": "POH selects the fullest tank before takeoff. FPI practice: choose it before taxi and do not switch again before takeoff.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1054,7 +1058,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Because there's no trim tab, the wheel is geared low, so it takes more turns and more deliberate motion than trim wheels on the club's other aircraft — don't let a student assume a quick flick is enough.",
+              "prompt": "No trim tab, so the wheel is geared low: it takes more turns than on the club's other airplanes.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1327,7 +1331,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "CRITICAL ITEMS FIRST: trim, flaps, fuel and boost pump, prop, then doors and the red emergency gear handle. Then autopilot, pitot heat, briefings; lights last.",
+              "prompt": "CRITICAL ITEMS FIRST: trim, flaps, fuel, boost pump, prop, doors, red gear handle.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1350,7 +1354,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "FPI procedure: no tank switching just before takeoff. Confirm the selector is on the fuller tank chosen earlier (see the Runup note).",
+              "prompt": "FPI practice: no tank switch before takeoff. Confirm the fuller tank chosen before taxi.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1393,7 +1397,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "The GDL 88 reports through the GTN. An internal failure, antenna fault or missing input (GPS, pressure altitude or transponder squawk) makes MSG flash on the GTN touchscreen; touch it to read the DATALINK message. Messages can be normal at power-up until GPS position is acquired, so check here (GDL 88 AFMS 4.1, 4.2).",
+              "prompt": "MSG flashing on the GTN: touch it and read the DATALINK message. Normal at power-up until GPS is acquired (GDL 88 AFMS 4.1).",
               "type": "ITEM_NOTE"
             },
             {
@@ -1472,7 +1476,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Positive rate first, THEN gear up — resist retracting early.",
+              "prompt": "Positive rate first, THEN gear up: do not retract early.",
               "type": "ITEM_WARNING"
             },
             {
@@ -1543,7 +1547,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "This airplane is sluggish in the climb if the nose comes up before reaching Vy. Hold the correct attitude and let the airspeed build to the target before demanding more climb.",
+              "prompt": "Let the airspeed reach VY before raising the nose: early rotation leaves this airplane sluggish in the climb.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1655,7 +1659,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "The JPI EDM-830 engine monitor gives per-cylinder EGT/CHT. Teach students to lean off the *first* cylinder to peak, not an average — leaning to an average EGT can leave the actual leanest cylinder dangerously lean of peak.",
+              "prompt": "Lean on the EDM-830 to the first cylinder to peak, not an average EGT: an average can leave one cylinder too lean.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1745,7 +1749,11 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "FLOW BY BCCGUMPFS: Boost pump ON, Cowl flaps CLOSED, Carb heat (none: fuel injected), Gas (fuller tank), Undercarriage (gear down, then check the light and floor indicator), Mixture rich, Prop forward, Flaps, Seat belts and switches. Gear comes early on purpose, so a distraction cannot push it to the end.",
+              "prompt": "BCCGUMPFS: boost ON, cowl flaps CLOSED, gas fuller tank, gear DOWN (light, floor), mixture, prop forward, flaps, belts.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Gear comes early so a distraction cannot push it to the end.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1769,7 +1777,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Tie gear extension into the broader early-deceleration habit from the Before Approach/Descent note rather than treating it as a last-second box to check.",
+              "prompt": "Lower the gear early as part of slowing down, not as a last-second item.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1782,7 +1790,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "The floor-mounted visual gear indicator (mechanical alignment marks, independent of the electrical gear-down lights) is a Mooney-specific backup. Teach students to actually check it, not just glance past it — it's there specifically because it can't fail the same way an electrical indication can.",
+              "prompt": "The floor gear indicator is mechanical, independent of the gear lights. Check it every time: it cannot fail the same way.",
               "type": "ITEM_NOTE"
             },
             {
@@ -2067,7 +2075,11 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Grounding check: with the engine idling, briefly turn the ignition switch to OFF and immediately back to BOTH. The engine should falter or stop firing while the switch is OFF, which shows the magnetos are grounded when the key is off. If the engine keeps running with the switch OFF, a magneto is not grounding: treat the propeller as live and report it to maintenance.",
+              "prompt": "Grounding check: at idle, ignition OFF briefly, then BOTH. The engine should falter.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "If it keeps running, a magneto is not grounded: treat the prop as live and write it up.",
               "type": "ITEM_NOTE"
             },
             {
@@ -2522,7 +2534,7 @@
           "title": "High Oil Temperature",
           "items": [
             {
-              "prompt": "Prolonged high oil temperature is usually accompanied by a drop in oil pressure. If oil pressure remains normal, a high temperature indication may be caused by a faulty gauge or thermocouple.",
+              "prompt": "High oil temperature usually comes with falling oil pressure. If pressure stays normal, suspect the gauge or sensor.",
               "type": "ITEM_NOTE"
             },
             {
@@ -2555,7 +2567,7 @@
           "title": "Engine Driven Fuel Pump Failure",
           "items": [
             {
-              "prompt": "Probable when the engine only operates with the boost pump ON. Operate the engine controls smoothly: lean the mixture when retarding the throttle or reducing engine speed, enrich it when opening the throttle or increasing engine speed. Always lean to obtain a smooth running engine.",
+              "prompt": "Likely if the engine runs only with the boost pump ON. Move controls smoothly and set the mixture for smooth running.",
               "type": "ITEM_NOTE"
             },
             {
@@ -2698,7 +2710,11 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "A tripped main alternator circuit breaker can only be caused by a shorted alternator circuit and cannot be corrected by resetting the breaker. Verify by attempting to reset it no more than once. If that fails, pull the alternator field breaker, turn off all non-essential electrical equipment and terminate the flight as soon as practical.",
+              "prompt": "A tripped main alternator breaker means a short: reset it once only. If it trips again, pull the alternator field breaker.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Shed non-essential loads and land as soon as practical.",
               "type": "ITEM_NOTE"
             },
             {
@@ -2711,7 +2727,7 @@
           "title": "Static Source Blocked",
           "items": [
             {
-              "prompt": "Use whenever the normal static sources are suspected to be blocked. The airspeed indicator, altimeter and rate-of-climb then sense cabin interior pressure.",
+              "prompt": "Alternate static senses cabin pressure for the airspeed, altimeter and VSI.",
               "type": "ITEM_NOTE"
             },
             {
@@ -2788,7 +2804,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "An electric gear failure is a real, not-uncommon Mooney event, and the manual extension sequence (12-20 inch pulls, repeated) is physical and can be fumbled under stress. Mentally prepare.",
+              "prompt": "Electric gear failures do happen in Mooneys. The manual extension is physical and easy to fumble: rehearse it.",
               "type": "ITEM_NOTE"
             },
             {
@@ -3094,7 +3110,7 @@
             },
             {
               "prompt": "Fuel Pressure",
-              "expectation": "IN GREEN, ELSE BOOST",
+              "expectation": "IN GREEN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -3419,7 +3435,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "If the fire is not extinguished, attempt to increase airflow over the engine by increasing glide speed and opening the cowl flaps. Plan a power-off landing. Do not attempt an engine restart.",
+              "prompt": "Fire still burning: increase glide speed and open cowl flaps for airflow. Plan a power-off landing. Do not restart.",
               "type": "ITEM_NOTE"
             },
             {
@@ -3672,7 +3688,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "About 2,000 fpm or more is achievable either gear and flaps up at 195 KIAS or gear down at 132 KIAS. At 132 KIAS the descent angle is steeper (less distance covered), the ride is smoother and pilot workload is lower.",
+              "prompt": "2,000 fpm or more: clean at 195 KIAS, or gear down at 132 KIAS. At 132 the path is steeper, smoother and easier.",
               "type": "ITEM_NOTE"
             }
           ]

@@ -2244,7 +2244,7 @@
             },
             {
               "prompt": "Fuel Pressure",
-              "expectation": "IN GREEN, ELSE BOOST",
+              "expectation": "IN GREEN",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {

@@ -26,7 +26,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Start each checklist at its trigger, the \"When\" line at its top. Each normal checklist ends with a COMPLETE line: say it aloud.",
+              "prompt": "Start each checklist when the \"When:\" line under its title is met. Normal checklists end with COMPLETE: say it aloud.",
               "type": "ITEM_NOTE"
             },
             {
@@ -34,7 +34,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "*** around a title marks a memory checklist. Items marked FPI are club practice, and technique notes say so: neither is from the POH.",
+              "prompt": "*** marks a memory checklist. FPI items and Technique notes are not from the POH.",
               "type": "ITEM_NOTE"
             }
           ]
@@ -253,7 +253,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "No tire gauge on board. POH pressures (Section 8): mains 29 psi; nose 31 psi on a 5.00-5 tire, 26 psi on a 6.00-6. Ask line service to top off.",
+              "prompt": "No tire gauge on board: ask line service. POH (Section 8): mains 29 psi; nose 31 psi (5.00-5) or 26 psi (6.00-6).",
               "type": "ITEM_NOTE"
             },
             {
@@ -717,7 +717,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "CRITICAL ITEMS FIRST: trim, flaps, fuel, mixture and carb heat come first because a miss there hurts most on the takeoff roll. Then doors, instruments, briefings; lights last.",
+              "prompt": "CRITICAL ITEMS FIRST: trim, flaps, fuel, mixture, carb heat.",
               "type": "ITEM_NOTE"
             },
             {
@@ -766,7 +766,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "The GDL 88 reports through the GTN. An internal failure, antenna fault or missing input (GPS, pressure altitude or transponder squawk) makes MSG flash on the GTN touchscreen; touch it to read the DATALINK message. Messages can be normal at power-up until GPS position is acquired, so check here (GDL 88 AFMS 4.1, 4.2).",
+              "prompt": "MSG flashing on the GTN: touch it and read the DATALINK message. Normal at power-up until GPS is acquired (GDL 88 AFMS 4.1).",
               "type": "ITEM_NOTE"
             },
             {
@@ -1066,7 +1066,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "FLOW BY BCCGUMPFS: Boost pump (none), Cowl flaps (none), Carb heat ON, Gas (BOTH), Undercarriage (fixed), Mixture RICH, Prop (fixed pitch), Flaps as needed, Seat belts and Switches (lights).",
+              "prompt": "BCCGUMPFS: carb heat ON, gas BOTH, mixture RICH, flaps as needed, belts, switches. No boost, cowl flaps, gear or prop.",
               "type": "ITEM_NOTE"
             },
             {

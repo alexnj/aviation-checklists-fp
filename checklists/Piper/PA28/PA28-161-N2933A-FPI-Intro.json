@@ -26,7 +26,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Start each checklist at its trigger, the \"When\" line at its top. Each normal checklist ends with a COMPLETE line: say it aloud.",
+              "prompt": "Start each checklist when the \"When:\" line under its title is met. Normal checklists end with COMPLETE: say it aloud.",
               "type": "ITEM_NOTE"
             },
             {
@@ -34,7 +34,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "*** around a title marks a memory checklist. Items marked FPI are club practice, and technique notes say so: neither is from the POH.",
+              "prompt": "*** marks a memory checklist. FPI items and Technique notes are not from the POH.",
               "type": "ITEM_NOTE"
             }
           ]
@@ -894,7 +894,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "CRITICAL ITEMS FIRST: trim, flaps, fuel and fuel pump, carb heat, mixture and primer come first because a miss there hurts most on the takeoff roll. Then gauges, instruments, seats, belts, controls and doors.",
+              "prompt": "CRITICAL ITEMS FIRST: trim, flaps, fuel, fuel pump, carb heat, mixture, primer.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1272,7 +1272,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "FLOW BY BCCGUMPFS: Boost (electric fuel pump ON), Cowl flaps (none), Carb heat if required, Gas (fullest tank), Undercarriage (fixed), Mixture, Prop (fixed pitch), Flaps (Normal Landing), Seat backs and belts.",
+              "prompt": "BCCGUMPFS: electric fuel pump ON, carb heat as required, gas fullest tank, mixture, flaps, seat backs and belts.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1554,7 +1554,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "FPI: fit the Piper control lock strap between the control wheel and the throttle quadrant. Without it, loop a seat belt through the control wheel and pull it snug (POH 4.35).",
+              "prompt": "FPI: fit the Piper lock strap from wheel to throttle quadrant. No strap: seat belt through the wheel, snug (POH 4.35).",
               "type": "ITEM_NOTE"
             },
             {
@@ -2358,11 +2358,15 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Pitch trim ON/OFF switch: POH Supplement 1 puts it above the ignition switch. The plane captain reports a white push button under the left side of the panel. To be confirmed.",
+              "prompt": "Trim ON/OFF switch: POH Supplement 1 puts it above the ignition switch.",
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "A runaway can be overpowered with the manual trim wheel. Expect about 10° of pitch and 200 ft in cruise, 5° and 50 ft on approach (Supplement 1).",
+              "prompt": "The plane captain reports a white push button under the left side of the panel. To be confirmed.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "A runaway can be overpowered by the trim wheel. Expect about 10° and 200 ft in cruise, 5° and 50 ft on approach (Supp. 1).",
               "type": "ITEM_NOTE"
             }
           ]

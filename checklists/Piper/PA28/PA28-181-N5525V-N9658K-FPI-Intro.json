@@ -26,7 +26,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Start each checklist at its trigger, the \"When\" line at its top. Each normal checklist ends with a COMPLETE line: say it aloud.",
+              "prompt": "Start each checklist when the \"When:\" line under its title is met. Normal checklists end with COMPLETE: say it aloud.",
               "type": "ITEM_NOTE"
             },
             {
@@ -34,7 +34,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "*** around a title marks a memory checklist. Items marked FPI are club practice, and technique notes say so: neither is from the POH.",
+              "prompt": "*** marks a memory checklist. FPI items and Technique notes are not from the POH.",
               "type": "ITEM_NOTE"
             }
           ]
@@ -935,7 +935,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "CRITICAL ITEMS FIRST: trim, flaps, fuel and fuel pump, carb heat, mixture and primer come first because a miss there hurts most on the takeoff roll. Then gauges, instruments, seats, belts, controls and doors.",
+              "prompt": "CRITICAL ITEMS FIRST: trim, flaps, fuel, fuel pump, carb heat, mixture, primer.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1036,7 +1036,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "The GDL 88 reports through the GTN. An internal failure, antenna fault or missing input (GPS, pressure altitude or transponder squawk) makes MSG flash on the GTN touchscreen; touch it to read the DATALINK message. Messages can be normal at power-up until GPS position is acquired, so check here (GDL 88 AFMS 4.1, 4.2).",
+              "prompt": "MSG flashing on the GTN: touch it and read the DATALINK message. Normal at power-up until GPS is acquired (GDL 88 AFMS 4.1).",
               "type": "ITEM_NOTE"
             },
             {
@@ -1252,7 +1252,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Lean above 5,000 ft, or lower at 75% power or less. Lean until rough, then enrich until smooth. In doubt below 5,000 ft: full rich.",
+              "prompt": "Lean above 5,000 ft, or lower at 75% power or less: rough, then enrich until smooth. In doubt below 5,000 ft: full rich.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1330,7 +1330,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "FLOW BY BCCGUMPFS: Boost (electric fuel pump ON), Cowl flaps (none), Carb heat if required, Gas (fullest tank), Undercarriage (fixed), Mixture, Prop (fixed pitch), Flaps (Normal Landing), Seat backs and belts, Switches (autopilot OFF on 25V).",
+              "prompt": "BCCGUMPFS: electric fuel pump ON, carb heat as required, gas fullest tank, mixture, flaps, belts, 25V autopilot OFF.",
               "type": "ITEM_NOTE"
             },
             {

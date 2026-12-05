@@ -26,7 +26,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "Start each checklist at its trigger, the \"When\" line at its top. Each normal checklist ends with a COMPLETE line: say it aloud.",
+              "prompt": "Start each checklist when the \"When:\" line under its title is met. Normal checklists end with COMPLETE: say it aloud.",
               "type": "ITEM_NOTE"
             },
             {
@@ -34,7 +34,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "*** around a title marks a memory checklist. Items marked FPI are club practice, and technique notes say so: neither is from the POH.",
+              "prompt": "*** marks a memory checklist. FPI items and Technique notes are not from the POH.",
               "type": "ITEM_NOTE"
             }
           ]
@@ -489,7 +489,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "FLOW BY ZONE: cabin (seat, belts), left panel (avionics, autopilot), floor (brakes, cowl flaps, fuel). Then engine controls (mixture, propeller, carb heat, throttle), then master and start.",
+              "prompt": "FLOW BY ZONE: cabin, left panel, floor, engine controls, then master and start.",
               "type": "ITEM_NOTE"
             },
             {
@@ -734,7 +734,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "PFT shows in the autopilot status box on the GI 275 ADI during the preflight test. It must pass before you use the autopilot, flight director or electric trim.",
+              "prompt": "PFT shows in the GI 275 ADI status box during the test. It must pass before autopilot, flight director or electric trim.",
               "type": "ITEM_NOTE"
             },
             {
@@ -902,7 +902,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Outer knob to the CHT/EGT page, then inner knob to Normalized mode (GI 275 AFMS).This zooms the EGT and CHT bars so small changes show. On one magneto every EGT should rise.",
+              "prompt": "EIS: outer knob CHT/EGT, inner knob Normalized (GI 275 AFMS). On one magneto, every EGT should rise.",
               "type": "ITEM_NOTE"
             },
             {
@@ -943,7 +943,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "For night or instrument flights, load the system with the landing light for 3 to 5 seconds at 1700 RPM. The ammeter should stay within a needle width of the first reading (POH).",
+              "prompt": "Night or IFR: landing light ON 3 to 5 s at 1700 RPM. Ammeter within a needle width of the first reading (POH).",
               "type": "ITEM_NOTE"
             },
             {
@@ -989,7 +989,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "CRITICAL ITEMS FIRST: trim, flaps, fuel, cowl flaps, carb heat, mixture and prop come first because a miss there hurts most on the takeoff roll. Then autopilot OFF, switches, flight director setup and briefings.",
+              "prompt": "CRITICAL ITEMS FIRST: trim, flaps, fuel, cowl flaps, carb heat, mixture, prop.",
               "type": "ITEM_NOTE"
             },
             {
@@ -1052,7 +1052,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "The GDL 88 reports through the GTN. An internal failure, antenna fault or missing input (GPS, pressure altitude or transponder squawk) makes MSG flash on the GTN touchscreen; touch it to read the DATALINK message. Messages can be normal at power-up until GPS position is acquired, so check here (GDL 88 AFMS 4.1, 4.2).",
+              "prompt": "MSG flashing on the GTN: touch it and read the DATALINK message. Normal at power-up until GPS is acquired (GDL 88 AFMS 4.1).",
               "type": "ITEM_NOTE"
             },
             {
@@ -1084,7 +1084,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "The GI 275 HSI selects its own CDI source. The autopilot follows the source shown on the HSI, not the GTN (GI 275 AFMS 4.2.2).",
+              "prompt": "The autopilot follows the CDI source on the GI 275 HSI, not the GTN (GI 275 AFMS 4.2.2).",
               "type": "ITEM_NOTE"
             },
             {
@@ -1519,7 +1519,7 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "FLOW BY BCCGUMPFS: Boost pump (none), Cowl flaps CLOSED, Carb heat ON before closing the throttle, Gas (BOTH), Undercarriage (fixed), Mixture, Prop HIGH RPM, Flaps (Normal Landing), Seat belts and Switches (landing light, autopilot OFF).",
+              "prompt": "BCCGUMPFS: cowl flaps CLOSED, carb heat ON before power off, gas BOTH, mixture, prop HIGH RPM, flaps, belts, switches.",
               "type": "ITEM_NOTE"
             },
             {
