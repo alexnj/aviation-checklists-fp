@@ -523,11 +523,6 @@
               "expectation": "AUTO",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {
-              "prompt": "ADS-B",
-              "expectation": "NO FAIL ANNUNCIATION",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
             {"prompt": "Altimeter (Analog)", "expectation": "SET, FIELD ELEV ±75 FT", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "The analog altimeter is the primary altimeter.",
@@ -724,13 +719,13 @@
             },
             {"prompt": "Pitot Heat", "expectation": "ON IF VISIBLE MOISTURE", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
-              "prompt": "Lights",
-              "expectation": "ON",
+              "prompt": "Transponder",
+              "expectation": "ALT",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Transponder",
-              "expectation": "ALT",
+              "prompt": "ADS-B (GDL 88)",
+              "expectation": "NO DATALINK MSG",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -749,16 +744,16 @@
               "expectation": "HDG OR NAV",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {"prompt": "Departure Briefing", "expectation": "BRIEFED ALOUD", "type": "ITEM_CHALLENGE_RESPONSE"},
-            {"prompt": "Emergency Briefing", "expectation": "BRIEFED ALOUD", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
               "prompt": "Parking Brake",
               "expectation": "RELEASE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
+            {"prompt": "Departure Briefing", "expectation": "BRIEFED ALOUD", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {"prompt": "Emergency Briefing", "expectation": "BRIEFED ALOUD", "type": "ITEM_CHALLENGE_RESPONSE"},
             {
-              "prompt": "Abort Plan",
-              "expectation": "READY",
+              "prompt": "Lights",
+              "expectation": "ON",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {"prompt": "PRE TAKEOFF COMPLETE", "type": "ITEM_TITLE"}
@@ -1798,11 +1793,6 @@
             {
               "prompt": "Master Switch",
               "expectation": "OFF",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Tower / CTAF",
-              "expectation": "ADVISE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             }
           ]

@@ -160,7 +160,7 @@
             },
             {
               "prompt": "Control Wheel",
-              "expectation": "RELEASE BELTS",
+              "expectation": "CONTROL LOCK OFF",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -230,6 +230,10 @@
               "prompt": "Pitot, Static Drains",
               "expectation": "DRAIN, CLOSE",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Both drain valves are on the left lower side of the cabin, next to the pilot's seat (POH 7.21).",
+              "type": "ITEM_NOTE"
             },
             {
               "prompt": "Tow Bar",
@@ -937,7 +941,7 @@
             },
             {
               "prompt": "Controls",
-              "expectation": "FREE",
+              "expectation": "FREE, CORRECT",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -946,9 +950,27 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
+              "prompt": "Transponder",
+              "expectation": "ALT",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
               "prompt": "Departure Briefing",
               "expectation": "BRIEFED ALOUD",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Departure: the runway and its heading, initial heading and altitude, first frequency, and any terrain or traffic.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Emergency Briefing",
+              "expectation": "BRIEFED ALOUD",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Emergency: abort point. Failure on the roll: IDLE, brakes. After liftoff: 73 KIAS, land ahead, shallow turns.",
+              "type": "ITEM_NOTE"
             },
             {
               "prompt": "Lights",
@@ -958,11 +980,6 @@
             {
               "prompt": "Club practice: strobes on when crossing the hold short line, not before.",
               "type": "ITEM_NOTE"
-            },
-            {
-              "prompt": "Transponder",
-              "expectation": "ALT",
-              "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
               "prompt": "Lineup: confirm the runway. The heading matches and the signs and markings agree.",
@@ -1501,11 +1518,11 @@
             },
             {
               "prompt": "Control Lock",
-              "expectation": "BELT (POH)",
+              "expectation": "STRAP FITTED",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Loop the seat belt through the control wheel and pull it snug (POH).",
+              "prompt": "FPI: fit the Piper control lock strap between the control wheel and the throttle quadrant. Without it, loop a seat belt through the control wheel and pull it snug (POH 4.35).",
               "type": "ITEM_NOTE"
             },
             {
@@ -2273,6 +2290,47 @@
             },
             {
               "prompt": "Wing fire, not POH: nav, strobe and pitot heat OFF. Slip to keep flames away from the cabin. Land ASAP.",
+              "type": "ITEM_NOTE"
+            }
+          ]
+        },
+        {
+          "title": "*** Electric Trim Runaway ***",
+          "items": [
+            {
+              "prompt": "MEMORY ITEMS",
+              "type": "ITEM_TITLE"
+            },
+            {
+              "prompt": "Control Wheel",
+              "expectation": "HOLD FIRMLY",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Pitch Trim Switch",
+              "expectation": "OFF",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "CONFIRM, THEN CONTINUE",
+              "type": "ITEM_TITLE"
+            },
+            {
+              "prompt": "Trim",
+              "expectation": "RESET MANUALLY",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Electric Trim",
+              "expectation": "LEAVE OFF",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Pitch trim ON/OFF switch: POH Supplement 1 puts it above the ignition switch. The plane captain reports a white push button under the left side of the panel. To be confirmed.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "A runaway can be overpowered with the manual trim wheel. Expect about 10° of pitch and 200 ft in cruise, 5° and 50 ft on approach (Supplement 1).",
               "type": "ITEM_NOTE"
             }
           ]

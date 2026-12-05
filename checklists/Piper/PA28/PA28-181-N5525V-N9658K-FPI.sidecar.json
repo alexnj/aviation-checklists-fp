@@ -21,6 +21,7 @@
           ],
           [
             "START",
+            "FLOODED START",
             "BEFORE TAXI",
             "RUN-UP"
           ],
@@ -61,7 +62,6 @@
           ],
           [
             "CARB ICE",
-            "FLOODED START",
             "ALT FAILURE",
             "AUTOPILOT MALFUNCTION"
           ]
@@ -136,7 +136,7 @@
         },
         "START": {
           "from": "Start (Cold)",
-          "color": "green",
+          "color": "blue",
           "lines": [
             "Throttle => Throttle – Open 1/4 Inch",
             "Master Switch => Master Switch – On",
@@ -151,13 +151,12 @@
             "Oil Pressure => Oil Press. – Check in 30s",
             "Electric Fuel Pump~2 => Electric Fuel Pump – Off",
             "Fuel Pressure => Fuel Pressure – Check",
-            "Radio Master => Radio Master – On, Set",
-            "ADS-B (GDL 88) => ADS-B – No Fail Annunc."
+            "Radio Master => Radio Master – On, Set"
           ]
         },
         "BEFORE TAXI": {
           "from": "Before Taxi",
-          "color": "green",
+          "color": "blue",
           "lines": [
             "Warm-Up => Warm-Up – 1000-1200 RPM",
             "Mixture => Mixture – Lean for Taxi",
@@ -185,7 +184,7 @@
         },
         "PRE-TAKEOFF": {
           "from": "Pre Takeoff",
-          "color": "orange",
+          "color": "green",
           "lines": [
             "Trim => Trim – Takeoff",
             "Flaps => Flaps – Up (25° Short/Soft)",
@@ -197,17 +196,19 @@
             "Master Switch => Master Switch – On",
             "Flight Instruments => Flight Instruments – Set",
             "Belts (Empty Seats Too) => Belts – Fastened (All Seats)",
-            "Controls => Controls – Free",
+            "Controls => Controls – Free, Correct",
             "Doors => Doors – Latched",
             "Autopilot (25V) => Autopilot – Off",
-            "Departure Briefing => Departure Briefing – Done",
-            "Lights => Lights – On",
-            "Transponder => Transponder – Alt"
+            "Transponder => Transponder – Alt",
+            "ADS-B (GDL 88) => ADS-B – No Datalink Msg",
+            "Departure Briefing => Departure Briefing – Aloud",
+            "Emergency Briefing => Emergency Briefing – Aloud",
+            "Lights => Lights – On"
           ]
         },
         "TAKEOFF": {
           "from": "Normal Takeoff",
-          "color": "orange",
+          "color": "green",
           "lines": [
             "Flaps => Flaps – Up",
             "Throttle => Throttle – Full Open",
@@ -219,7 +220,7 @@
         },
         "SHORT / SOFT TAKEOFF": {
           "from": "Short Field Takeoff",
-          "color": "yellow",
+          "color": "green",
           "lines": [
             "Flaps~1 => Flaps – 25°",
             "Brakes => Brakes – Hold",
@@ -233,7 +234,7 @@
         },
         "CLIMB": {
           "from": "Climb",
-          "color": "orange",
+          "color": "green",
           "lines": [
             "Best Rate (Vy) => Vy – 76 KIAS",
             "Best Angle (Vx) => Vx – 64 KIAS",
@@ -244,7 +245,7 @@
         },
         "CRUISE": {
           "from": "Cruise",
-          "color": "purple",
+          "color": "yellow",
           "lines": [
             "Power => Power – Set Per Table",
             "Mixture => Mixture – Lean",
@@ -253,7 +254,7 @@
         },
         "DESCENT": {
           "from": "Descent",
-          "color": "purple",
+          "color": "yellow",
           "lines": [
             "Throttle => Throttle – 2500 RPM",
             "Airspeed => Airspeed – Below Yellow Arc",
@@ -264,7 +265,7 @@
         },
         "BEFORE LANDING": {
           "from": "Before Landing",
-          "color": "red",
+          "color": "yellow",
           "lines": [
             "Electric Fuel Pump => Electric Fuel Pump – On",
             "Carburetor Heat => Carb Heat – As Required",
@@ -276,7 +277,7 @@
         },
         "LANDING": {
           "from": "Normal Landing",
-          "color": "red",
+          "color": "yellow",
           "lines": [
             "Flaps => Flaps – Set (102 KIAS Max)",
             "Trim => Trim – 75 KIAS",
@@ -293,7 +294,7 @@
         },
         "AFTER LANDING": {
           "from": "After Landing",
-          "color": "green",
+          "color": "blue",
           "lines": [
             "Flaps => Flaps – Up",
             "Electric Fuel Pump => Electric Fuel Pump – Off",
@@ -304,7 +305,7 @@
         },
         "SECURING": {
           "from": "Securing Airplane",
-          "color": "green",
+          "color": "blue",
           "lines": [
             "Electric Fuel Pump => Elec. Fuel Pump – Off",
             "ELT => ELT – Verify Silent (121.5)",
@@ -399,7 +400,7 @@
         },
         "ELECTRIC TRIM RUNAWAY": {
           "from": "Electric Trim Runaway",
-          "color": "orange",
+          "color": "red",
           "lines": [
             "*Control Wheel => Control Wheel – Hold Firmly",
             "*Elec Pitch Trim Switch => Elec Trim – Push Off",
@@ -408,7 +409,7 @@
         },
         "SPIN": {
           "from": "Spin Recovery",
-          "color": "orange",
+          "color": "red",
           "lines": [
             "*Throttle => Throttle – Idle",
             "*Ailerons => Ailerons – Neutral",
@@ -420,7 +421,7 @@
         },
         "GO AROUND": {
           "from": "Go Around",
-          "color": "red",
+          "color": "yellow",
           "lines": [
             "Throttle => Throttle – Full Open",
             "Carburetor Heat => Carburetor Heat – Off",
@@ -431,7 +432,7 @@
         },
         "CARB ICE": {
           "from": "Carburetor Icing",
-          "color": "orange",
+          "color": "blue",
           "lines": [
             "Carburetor Heat => Carburetor Heat – Full on",
             "Mixture => Mixture – Adjust for Smooth"
@@ -439,7 +440,7 @@
         },
         "FLOODED START": {
           "from": "Start (Flooded)",
-          "color": "orange",
+          "color": "blue",
           "lines": [
             "Throttle => Throttle – Full Open",
             "Master Switch => Master Switch – On",
@@ -466,7 +467,7 @@
         },
         "AUTOPILOT MALFUNCTION": {
           "from": "Autopilot Malfunction (25V)",
-          "color": "orange",
+          "color": "yellow",
           "lines": [
             "Control Wheel => Control Wheel – Hold, Overpower",
             "Autopilot Rocker => AP Rocker – Off",
@@ -518,6 +519,7 @@
           ],
           [
             "START",
+            "FLOODED START",
             "BEFORE TAXI",
             "RUN-UP"
           ],
@@ -558,7 +560,6 @@
           ],
           [
             "CARB ICE",
-            "FLOODED START",
             "ALT FAILURE"
           ]
         ],
@@ -631,7 +632,7 @@
         },
         "START": {
           "from": "Start (Cold)",
-          "color": "green",
+          "color": "blue",
           "lines": [
             "Throttle => Throttle – Open 1/4 Inch",
             "Master Switch => Master Switch – On",
@@ -646,13 +647,12 @@
             "Oil Pressure => Oil Press. – Check in 30s",
             "Electric Fuel Pump~2 => Electric Fuel Pump – Off",
             "Fuel Pressure => Fuel Pressure – Check",
-            "Radio Master => Radio Master – On, Set",
-            "ADS-B (GDL 88) => ADS-B – No Fail Annunc."
+            "Radio Master => Radio Master – On, Set"
           ]
         },
         "BEFORE TAXI": {
           "from": "Before Taxi",
-          "color": "green",
+          "color": "blue",
           "lines": [
             "Warm-Up => Warm-Up – 1000-1200 RPM",
             "Mixture => Mixture – Lean for Taxi",
@@ -680,7 +680,7 @@
         },
         "PRE-TAKEOFF": {
           "from": "Pre Takeoff",
-          "color": "orange",
+          "color": "green",
           "lines": [
             "Trim => Trim – Takeoff",
             "Flaps => Flaps – Up (25° Short/Soft)",
@@ -692,16 +692,18 @@
             "Master Switch => Master Switch – On",
             "Flight Instruments => Flight Instruments – Set",
             "Belts (Empty Seats Too) => Belts – Fastened (All Seats)",
-            "Controls => Controls – Free",
+            "Controls => Controls – Free, Correct",
             "Doors => Doors – Latched",
-            "Departure Briefing => Departure Briefing – Done",
-            "Lights => Lights – On",
-            "Transponder => Transponder – Alt"
+            "Transponder => Transponder – Alt",
+            "ADS-B (GDL 88) => ADS-B – No Datalink Msg",
+            "Departure Briefing => Departure Briefing – Aloud",
+            "Emergency Briefing => Emergency Briefing – Aloud",
+            "Lights => Lights – On"
           ]
         },
         "TAKEOFF": {
           "from": "Normal Takeoff",
-          "color": "orange",
+          "color": "green",
           "lines": [
             "Flaps => Flaps – Up",
             "Throttle => Throttle – Full Open",
@@ -713,7 +715,7 @@
         },
         "SHORT / SOFT TAKEOFF": {
           "from": "Short Field Takeoff",
-          "color": "yellow",
+          "color": "green",
           "lines": [
             "Flaps~1 => Flaps – 25°",
             "Brakes => Brakes – Hold",
@@ -727,7 +729,7 @@
         },
         "CLIMB": {
           "from": "Climb",
-          "color": "orange",
+          "color": "green",
           "lines": [
             "Best Rate (Vy) => Vy – 76 (87 MPH)",
             "Best Angle (Vx) => Vx – 64 (74 MPH)",
@@ -738,7 +740,7 @@
         },
         "CRUISE": {
           "from": "Cruise",
-          "color": "purple",
+          "color": "yellow",
           "lines": [
             "Power => Power – Set Per Table",
             "Mixture => Mixture – Lean",
@@ -747,7 +749,7 @@
         },
         "DESCENT": {
           "from": "Descent",
-          "color": "purple",
+          "color": "yellow",
           "lines": [
             "Throttle => Throttle – 2500 RPM",
             "Airspeed => Airspeed – Below Yellow Arc",
@@ -758,7 +760,7 @@
         },
         "BEFORE LANDING": {
           "from": "Before Landing",
-          "color": "red",
+          "color": "yellow",
           "lines": [
             "Electric Fuel Pump => Electric Fuel Pump – On",
             "Carburetor Heat => Carb Heat – As Required",
@@ -769,7 +771,7 @@
         },
         "LANDING": {
           "from": "Normal Landing",
-          "color": "red",
+          "color": "yellow",
           "lines": [
             "Flaps => Flaps – Max 102 (115 MPH)",
             "Final Approach => Final – 66 (76 MPH), Flaps",
@@ -785,7 +787,7 @@
         },
         "AFTER LANDING": {
           "from": "After Landing",
-          "color": "green",
+          "color": "blue",
           "lines": [
             "Flaps => Flaps – Up",
             "Electric Fuel Pump => Electric Fuel Pump – Off",
@@ -796,7 +798,7 @@
         },
         "SECURING": {
           "from": "Securing Airplane",
-          "color": "green",
+          "color": "blue",
           "lines": [
             "Electric Fuel Pump => Elec. Fuel Pump – Off",
             "ELT => ELT – Verify Silent (121.5)",
@@ -891,7 +893,7 @@
         },
         "ELECTRIC TRIM RUNAWAY": {
           "from": "Electric Trim Runaway",
-          "color": "orange",
+          "color": "red",
           "lines": [
             "*Control Wheel => Control Wheel – Hold Firmly",
             "*Elec Pitch Trim Switch => Elec Trim – Push Off",
@@ -900,7 +902,7 @@
         },
         "SPIN": {
           "from": "Spin Recovery",
-          "color": "orange",
+          "color": "red",
           "lines": [
             "*Throttle => Throttle – Idle",
             "*Ailerons => Ailerons – Neutral",
@@ -912,7 +914,7 @@
         },
         "GO AROUND": {
           "from": "Go Around",
-          "color": "red",
+          "color": "yellow",
           "lines": [
             "Throttle => Throttle – Full Open",
             "Carburetor Heat => Carburetor Heat – Off",
@@ -923,7 +925,7 @@
         },
         "CARB ICE": {
           "from": "Carburetor Icing",
-          "color": "orange",
+          "color": "blue",
           "lines": [
             "Carburetor Heat => Carburetor Heat – Full on",
             "Mixture => Mixture – Adjust for Smooth"
@@ -931,7 +933,7 @@
         },
         "FLOODED START": {
           "from": "Start (Flooded)",
-          "color": "orange",
+          "color": "blue",
           "lines": [
             "Throttle => Throttle – Full Open",
             "Master Switch => Master Switch – On",

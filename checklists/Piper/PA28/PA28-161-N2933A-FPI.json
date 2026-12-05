@@ -97,7 +97,7 @@
             },
             {
               "prompt": "Control Wheel",
-              "expectation": "RELEASE BELTS",
+              "expectation": "CONTROL LOCK OFF",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -729,7 +729,7 @@
             },
             {
               "prompt": "Controls",
-              "expectation": "FREE",
+              "expectation": "FREE, CORRECT",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -737,15 +737,20 @@
               "expectation": "LATCHED",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
-            {"prompt": "Departure Briefing", "expectation": "BRIEFED ALOUD", "type": "ITEM_CHALLENGE_RESPONSE"},
-            {
-              "prompt": "Lights",
-              "expectation": "ON",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
             {
               "prompt": "Transponder",
               "expectation": "ALT",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {"prompt": "Departure Briefing", "expectation": "BRIEFED ALOUD", "type": "ITEM_CHALLENGE_RESPONSE"},
+            {
+              "prompt": "Emergency Briefing",
+              "expectation": "BRIEFED ALOUD",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Lights",
+              "expectation": "ON",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {"prompt": "PRE TAKEOFF COMPLETE", "type": "ITEM_TITLE"}
@@ -1205,7 +1210,7 @@
             },
             {
               "prompt": "Control Lock",
-              "expectation": "BELT (POH)",
+              "expectation": "STRAP FITTED",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
@@ -1915,6 +1920,43 @@
             },
             {
               "prompt": "Increase airspeed to help extinguish an engine fire.",
+              "type": "ITEM_NOTE"
+            }
+          ]
+        },
+        {
+          "title": "*** Electric Trim Runaway ***",
+          "items": [
+            {
+              "prompt": "MEMORY ITEMS",
+              "type": "ITEM_TITLE"
+            },
+            {
+              "prompt": "Control Wheel",
+              "expectation": "HOLD FIRMLY",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Pitch Trim Switch",
+              "expectation": "OFF",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "CONFIRM, THEN CONTINUE",
+              "type": "ITEM_TITLE"
+            },
+            {
+              "prompt": "Trim",
+              "expectation": "RESET MANUALLY",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Electric Trim",
+              "expectation": "LEAVE OFF",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Trim switch: above the ignition switch (POH Supplement 1). Location to be confirmed.",
               "type": "ITEM_NOTE"
             }
           ]

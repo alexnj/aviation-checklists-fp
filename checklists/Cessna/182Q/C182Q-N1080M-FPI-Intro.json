@@ -760,15 +760,6 @@
               "type": "ITEM_NOTE"
             },
             {
-              "prompt": "ADS-B",
-              "expectation": "NO FAIL ANNUNCIATION",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "The GDL 88 self tests at power up and shows failures as annunciations (Garmin ICA 190-01310-01).",
-              "type": "ITEM_NOTE"
-            },
-            {
               "prompt": "Altimeter (Analog)",
               "expectation": "SET, FIELD ELEV ±75 FT",
               "type": "ITEM_CHALLENGE_RESPONSE"
@@ -1033,14 +1024,18 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Lights",
-              "expectation": "ON",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
               "prompt": "Transponder",
               "expectation": "ALT",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "ADS-B (GDL 88)",
+              "expectation": "NO DATALINK MSG",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "The GDL 88 reports through the GTN. An internal failure, antenna fault or missing input (GPS, pressure altitude or transponder squawk) makes MSG flash on the GTN touchscreen; touch it to read the DATALINK message. Messages can be normal at power-up until GPS position is acquired, so check here (GDL 88 AFMS 4.1, 4.2).",
+              "type": "ITEM_NOTE"
             },
             {
               "prompt": "# CDI Source",
@@ -1075,9 +1070,18 @@
               "type": "ITEM_NOTE"
             },
             {
+              "prompt": "Parking Brake",
+              "expectation": "RELEASE",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
               "prompt": "Departure Briefing",
               "expectation": "BRIEFED ALOUD",
               "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Departure: the runway and its heading, initial heading and altitude, first frequency, and any terrain or traffic.",
+              "type": "ITEM_NOTE"
             },
             {
               "prompt": "Emergency Briefing",
@@ -1085,14 +1089,17 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Parking Brake",
-              "expectation": "RELEASE",
+              "prompt": "Emergency: abort point. Failure on the roll: IDLE, brakes. After liftoff: 70 KIAS (65 flaps down), land ahead.",
+              "type": "ITEM_NOTE"
+            },
+            {
+              "prompt": "Lights",
+              "expectation": "ON",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Abort Plan",
-              "expectation": "READY",
-              "type": "ITEM_CHALLENGE_RESPONSE"
+              "prompt": "Club practice: strobes on when crossing the hold short line, not before.",
+              "type": "ITEM_NOTE"
             },
             {
               "prompt": "PRE TAKEOFF COMPLETE",
@@ -2417,11 +2424,6 @@
             {
               "prompt": "Master Switch",
               "expectation": "OFF",
-              "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "Tower / CTAF",
-              "expectation": "ADVISE",
               "type": "ITEM_CHALLENGE_RESPONSE"
             }
           ]

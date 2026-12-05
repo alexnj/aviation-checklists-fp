@@ -20,6 +20,7 @@
           [
             "COLD START: PRIME",
             "WARM START: NO PRIME",
+            "FLOODED START",
             "START",
             "BEFORE TAXI",
             "RUN-UP"
@@ -124,7 +125,7 @@
         },
         "BEFORE START": {
           "from": "Before Start",
-          "color": "green",
+          "color": "blue",
           "lines": [
             "Avionics Master Switch => Avionics Master – Off",
             "ELT => ELT – Arm",
@@ -141,7 +142,7 @@
         },
         "COLD START: PRIME": {
           "from": "Start (Cold)",
-          "color": "green",
+          "color": "blue",
           "lines": [
             "Mixture => Mixture – Rich",
             "Boost Pump => Boost Pump – 3-5 Sec, Off",
@@ -150,14 +151,14 @@
         },
         "WARM START: NO PRIME": {
           "from": "Before Start",
-          "color": "orange",
+          "color": "blue",
           "lines": [
             "Boost Pump => Boost Pump – Off"
           ]
         },
         "START": {
           "from": "Start (Cold)",
-          "color": "green",
+          "color": "blue",
           "lines": [
             "Recog Lights => Recog Lights – On",
             "Propeller Area => Prop Area – Clear",
@@ -170,7 +171,7 @@
         },
         "BEFORE TAXI": {
           "from": "Before Taxi",
-          "color": "green",
+          "color": "blue",
           "lines": [
             "Flaps => Flaps – Up",
             "Avionics Master => Avionics Master – On",
@@ -186,7 +187,7 @@
         },
         "RUN-UP": {
           "from": "Runup",
-          "color": "orange",
+          "color": "green",
           "lines": [
             "Brakes => Brakes – Hold",
             "Flight Controls => Flight Controls – Free",
@@ -208,7 +209,7 @@
         },
         "PRE-TAKEOFF": {
           "from": "Pre Takeoff",
-          "color": "orange",
+          "color": "green",
           "lines": [
             "Elevator Trim => Trim – Takeoff",
             "Flaps (15°) => Flaps – 15° (Count 3 Sec)",
@@ -219,14 +220,15 @@
             "Emerg Gear Handle => Emerg Gear Handle – Down",
             "Autopilot => Autopilot – Off",
             "Pitot Heat => Pitot Heat – As Reqd",
-            "Landing Light / Strobe Light => Landing Light, Strobe – On",
-            "Departure Briefing => Departure Briefing – Review",
-            "Emergency Briefing => Emergency Briefing – Review"
+            "ADS-B (GDL 88) => ADS-B – No Datalink Msg",
+            "Departure Briefing => Departure Briefing – Aloud",
+            "Emergency Briefing => Emergency Briefing – Aloud",
+            "Landing Light / Strobe Light => Landing Light, Strobe – On"
           ]
         },
         "TAKEOFF": {
           "from": "Normal Takeoff",
-          "color": "red",
+          "color": "green",
           "lines": [
             "Mixture => Mixture – Max Power",
             "Throttle => Throttle – Full (2700 RPM)",
@@ -240,7 +242,7 @@
         },
         "SHORT / SOFT TAKEOFF": {
           "from": "Short Field Takeoff",
-          "color": "yellow",
+          "color": "green",
           "lines": [
             "Wing Flaps => Flaps – 15°",
             "Brakes => Brakes – Hold",
@@ -252,7 +254,7 @@
         },
         "CLIMB": {
           "from": "Climb",
-          "color": "red",
+          "color": "green",
           "lines": [
             "Power => Power – 26\" · 2600",
             "Airspeed => Airspeed – 91-100 KIAS",
@@ -264,7 +266,7 @@
         },
         "CRUISE": {
           "from": "Cruise",
-          "color": "red",
+          "color": "yellow",
           "lines": [
             "Throttle => Throttle – 24\" MAP",
             "Propeller => Prop – 2400 RPM",
@@ -277,7 +279,7 @@
         },
         "DESCENT": {
           "from": "Before Approach / Descent",
-          "color": "purple",
+          "color": "yellow",
           "lines": [
             "ATIS / AWOS => ATIS / AWOS – Record",
             "Altimeter => Altimeter – Set",
@@ -290,7 +292,7 @@
         },
         "BEFORE LANDING": {
           "from": "Before Landing",
-          "color": "purple",
+          "color": "yellow",
           "lines": [
             "Boost Pump => Boost Pump – On",
             "Landing Gear => Gear – Down (<132)",
@@ -412,7 +414,7 @@
         },
         "PROPELLER OVERSPEED": {
           "from": "Propeller Overspeed",
-          "color": "blue",
+          "color": "yellow",
           "lines": [
             "*Throttle => Throttle – Retard",
             "*Oil Pressure => Oil Pressure – Check",
@@ -492,7 +494,7 @@
         },
         "GEAR WON'T EXTEND": {
           "from": "Failure of Landing Gear to Extend Electrically",
-          "color": "blue",
+          "color": "yellow",
           "lines": [
             "Airspeed => Airspeed – 132 KIAS or Less",
             "Gear Actuator Circuit Breaker => Gear Actuator CB – Pull",
@@ -504,7 +506,7 @@
         },
         "GEAR WON'T RETRACT": {
           "from": "Failure to Retract Landing Gear Electrically",
-          "color": "blue",
+          "color": "yellow",
           "lines": [
             "GR SAFETY BYPASS => GR Safety Bypass – Hold Until Up",
             "GR RELAYS CCTBKR => GR Relays CB – Pull, Horn Off",
@@ -514,7 +516,7 @@
         },
         "ENGINE ROUGHNESS": {
           "from": "Engine Roughness",
-          "color": "blue",
+          "color": "yellow",
           "lines": [
             "Engine Instruments => Engine Instruments – Check",
             "Fuel Selector => Fuel Selector – Other Tank",
@@ -526,7 +528,7 @@
         },
         "HIGH CHT / OIL TEMP": {
           "from": "High Cylinder Head Temperature",
-          "color": "blue",
+          "color": "yellow",
           "lines": [
             "Mixture => Mixture – Readjust",
             "Cowl Flaps => Cowl Flaps – Open",
@@ -536,7 +538,7 @@
         },
         "LOW OIL PRESSURE": {
           "from": "Low Oil Pressure",
-          "color": "blue",
+          "color": "yellow",
           "lines": [
             "Oil Temperature & Pressure => Oil Temperature & Pressure – Monitor",
             "Oil Press < 25 PSI => Oil Press <25 PSI – Expect Failure"
@@ -544,7 +546,7 @@
         },
         "FUEL PUMP FAILURE": {
           "from": "Engine Driven Fuel Pump Failure",
-          "color": "blue",
+          "color": "yellow",
           "lines": [
             "Mixture => Mixture – Idle Cutoff",
             "Throttle => Throttle – Cruise Position",
@@ -554,7 +556,7 @@
         },
         "ALTERNATOR FAILURE": {
           "from": "Alternator Failure / High Voltage",
-          "color": "blue",
+          "color": "orange",
           "lines": [
             "Volts Warning Light => Volts Light – Steady",
             "Radio / Avionics Master => Avionics Master – Off",
@@ -565,7 +567,7 @@
         },
         "AUTOPILOT / TRIM RUNAWAY": {
           "from": "Autopilot / Electric Trim Malfunction",
-          "color": "blue",
+          "color": "red",
           "lines": [
             "*Control Wheel => Control Wheel – Grasp",
             "*A/P DISC/TRIM INTER => A/P DISC/TRIM INTER – Press, Hold",
@@ -575,7 +577,7 @@
         },
         "EMERGENCY DESCENT": {
           "from": "Emergency Descent",
-          "color": "blue",
+          "color": "red",
           "lines": [
             "Power => Power – Retard",
             "Airspeed => Airspeed – 132 KIAS",
@@ -610,6 +612,19 @@
             "!Fuel: 64 gal usable (2 tanks, AFM 2-9)",
             "!Refuel: 25 gal per side (club policy)",
             "!Tires: nose 49 psi, mains 30 psi"
+          ]
+        },
+        "FLOODED START": {
+          "from": "Start (Flooded)",
+          "color": "blue",
+          "lines": [
+            "Boost Pump => Boost Pump – Off",
+            "Mixture => Mixture – Idle Cutoff",
+            "Throttle => Throttle – Full Open",
+            "Ignition Switch => Start, Release",
+            "Throttle~2 => Throttle – 1200 RPM",
+            "Mixture~2 => Mixture – Slowly Rich",
+            "Oil Pressure => Oil Press. – Green in 30s"
           ]
         }
       }

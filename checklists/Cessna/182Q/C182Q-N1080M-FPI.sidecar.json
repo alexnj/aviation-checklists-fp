@@ -18,7 +18,8 @@
             "TAIL",
             "RIGHT WING",
             "NOSE",
-            "START"
+            "START",
+            "FLOODED START"
           ],
           [
             "BEFORE TAXI",
@@ -123,7 +124,7 @@
         },
         "START": {
           "from": "Start",
-          "color": "green",
+          "color": "blue",
           "lines": [
             "Before Start|Seats, Belts, Harness => Seats · Belts – Adjust",
             "Before Start|Avionics Master => Avionics Master – Off",
@@ -147,7 +148,7 @@
         },
         "BEFORE TAXI": {
           "from": "Before Taxi",
-          "color": "green",
+          "color": "blue",
           "lines": [
             "Mixture => Mixture – Lean for Taxi",
             "Avionics Master => Avionics Master – On",
@@ -155,7 +156,6 @@
             "GI 275 ADI, HSI~1 => ADI, HSI – No Flags",
             "GI 275 Battery Icon => GI 275 Battery – No Icon",
             "Display Backup Switch => Display Backup – Auto",
-            "ADS-B => ADS-B – No Fail",
             "Altimeter (Analog) => Altimeter (Analog) – Set",
             "Altimeter (GI 275) => Altimeter (GI 275) – Set",
             "ATIS, Radios, NAV 2 => ATIS, Radios, NAV 2 – Set",
@@ -191,7 +191,7 @@
         },
         "PRE-TAKEOFF": {
           "from": "Pre Takeoff",
-          "color": "orange",
+          "color": "green",
           "lines": [
             "Trim (Elevator, Rudder) => Trim – Takeoff",
             "Flaps => Flaps – 10° (20° Short/Soft)",
@@ -201,19 +201,21 @@
             "Mixture => Mixt. – Rich (Best Pwr - Mtn)",
             "Propeller => Prop – High RPM (Full In)",
             "Autopilot => Autopilot – Off",
-            "Lights => Lights – On",
             "Transponder => Transponder – ALT",
+            "ADS-B (GDL 88) => ADS-B – No Datalink Msg",
             "CDI Source => CDI Source – Set (HSI)",
             "Altitude Preselect => Alt Preselect – Set",
             "GA Button => GA – Press (TO)",
             "FD Lateral Mode => FD – HDG or NAV",
             "Parking Brake => Parking Brake – Release",
-            "Abort Plan => Abort Plan – Ready"
+            "Departure Briefing => Departure Briefing – Aloud",
+            "Emergency Briefing => Emergency Briefing – Aloud",
+            "Lights => Lights – On"
           ]
         },
         "TAKEOFF": {
           "from": "Normal Takeoff",
-          "color": "orange",
+          "color": "green",
           "lines": [
             "Flaps~1 => Flaps – 10° (Club)",
             "Power~1 => Power – Full, 2400 RPM",
@@ -228,7 +230,7 @@
         },
         "SHORT / SOFT TAKEOFF": {
           "from": "Short / Soft Field Takeoff",
-          "color": "yellow",
+          "color": "green",
           "lines": [
             "Flaps~1 => Flaps – 20°",
             "Power => Brakes, Full, 2400 RPM",
@@ -240,7 +242,7 @@
         },
         "CLIMB": {
           "from": "Climb",
-          "color": "orange",
+          "color": "green",
           "lines": [
             "Airspeed => Airspeed – 85 to 95 KIAS",
             "Power => Power – 23 In, 2400 RPM",
@@ -253,7 +255,7 @@
         },
         "CRUISE": {
           "from": "Cruise",
-          "color": "purple",
+          "color": "yellow",
           "lines": [
             "Power => Power – 15-23 In, 2100-2400",
             "Elevator, Rudder Trim => Elevator, Rudder Trim – Set",
@@ -265,7 +267,7 @@
         },
         "DESCENT": {
           "from": "Descent",
-          "color": "purple",
+          "color": "yellow",
           "lines": [
             "Power => Power – As Desired, In Steps",
             "Carb Heat => Carb Heat – As Required",
@@ -277,7 +279,7 @@
         },
         "BEFORE LANDING": {
           "from": "Before Landing",
-          "color": "red",
+          "color": "yellow",
           "lines": [
             "Cowl Flaps => Cowl Flaps – Closed",
             "Carb Heat => Carb Heat – On Before Idle",
@@ -291,7 +293,7 @@
         },
         "LANDING": {
           "from": "Normal Landing",
-          "color": "red",
+          "color": "yellow",
           "lines": [
             "Airspeed~1 => Approach – 70-80 (Flaps Up)",
             "Flaps => Flaps – As Desired <95",
@@ -308,7 +310,7 @@
         },
         "AFTER LANDING": {
           "from": "After Landing",
-          "color": "green",
+          "color": "blue",
           "lines": [
             "Flaps => Flaps – Up",
             "Carb Heat => Carb Heat – Cold",
@@ -320,7 +322,7 @@
         },
         "SECURING": {
           "from": "Securing Airplane",
-          "color": "green",
+          "color": "blue",
           "lines": [
             "Avionics Master => Avionics Master – Off",
             "Mixture => Mixture – Idle Cutoff",
@@ -341,8 +343,7 @@
             "Flaps => Flaps – Retract",
             "Mixture => Mixture – Idle Cutoff",
             "Ignition => Ignition – Off",
-            "Master Switch => Master Switch – Off",
-            "Tower / CTAF => Tower / CTAF – Advise"
+            "Master Switch => Master Switch – Off"
           ]
         },
         "ENGINE FAILURE: AFTER TAKEOFF": {
@@ -432,7 +433,7 @@
         },
         "SPIN": {
           "from": "Spin Recovery",
-          "color": "orange",
+          "color": "red",
           "lines": [
             "*Throttle => Throttle – Idle",
             "*Ailerons => Ailerons – Neutral",
@@ -444,7 +445,7 @@
         },
         "GO AROUND": {
           "from": "Go Around",
-          "color": "red",
+          "color": "yellow",
           "lines": [
             "Power => Power – Full, 2400 RPM",
             "Pitch => Pitch – Push, Hold Attitude",
@@ -459,7 +460,7 @@
         },
         "CARB ICE": {
           "from": "Carburetor Icing",
-          "color": "orange",
+          "color": "blue",
           "lines": [
             "Throttle~1 => Throttle – Full",
             "Carb Heat~1 => Carb Heat – Full on",
@@ -491,7 +492,7 @@
         },
         "STATIC BLOCKED": {
           "from": "Static Source Blocked",
-          "color": "orange",
+          "color": "yellow",
           "lines": [
             "Alternate Static => Alternate Static – Pull on",
             "Windows, Vents => Windows, Vents – Closed"
@@ -528,6 +529,18 @@
             "!Oil: add 1 qt at 9, 12 full, 2 qt in baggage",
             "!Limits: 2400 RPM, oil 240°F, 10-100 psi. CHT club 380",
             "!Tires: nose 49 psi, mains 42 psi"
+          ]
+        },
+        "FLOODED START": {
+          "from": "Start (Flooded)",
+          "color": "blue",
+          "lines": [
+            "Mixture => Mixture – Idle Cutoff",
+            "Throttle => Throttle – Full Open",
+            "Starter => Starter – Crank Several Turns",
+            "Mixture~2 => Mixture – Rich",
+            "Throttle~2 => Throttle – Open ¼ to ½ In",
+            "Start => Restart – No Priming"
           ]
         }
       }

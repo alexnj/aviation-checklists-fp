@@ -21,6 +21,7 @@
           ],
           [
             "START",
+            "FLOODED START",
             "BEFORE TAXI",
             "RUN-UP"
           ],
@@ -55,12 +56,12 @@
           [
             "ENGINE FIRE: START",
             "FIRE IN FLIGHT",
+            "ELECTRIC TRIM RUNAWAY",
             "SPIN",
             "GO AROUND"
           ],
           [
             "CARB ICE",
-            "FLOODED START",
             "ALT FAILURE",
             "ELECTRICAL OVERLOAD"
           ]
@@ -73,7 +74,7 @@
           "color": "blue",
           "lines": [
             "Wx, W&B, Performance => Wx · W&B · Performance",
-            "Control Wheel => Control Wheel – Belts Off",
+            "Control Wheel => Control Wheel – Lock Off",
             "Mixture => Mixture – Idle Cutoff",
             "Fuel Quantity => Fuel Qty – Check",
             "Annunciator Panel => Annunciator Panel – Check",
@@ -134,7 +135,7 @@
         },
         "START": {
           "from": "Start (Cold)",
-          "color": "green",
+          "color": "blue",
           "lines": [
             "Throttle => Throttle – Open 1/4 Inch",
             "Master Switch => Master Switch – On",
@@ -153,7 +154,7 @@
         },
         "BEFORE TAXI": {
           "from": "Before Taxi",
-          "color": "green",
+          "color": "blue",
           "lines": [
             "Warm-Up => Warm-Up – 800 to 1200 RPM",
             "Mixture => Mixture – Lean for Taxi",
@@ -181,7 +182,7 @@
         },
         "PRE-TAKEOFF": {
           "from": "Pre Takeoff",
-          "color": "orange",
+          "color": "green",
           "lines": [
             "Trim => Trim – Takeoff",
             "Flaps => Flaps – Up (25° Short/Soft)",
@@ -193,16 +194,17 @@
             "Master Switch => Master Switch – On",
             "Flight Instruments => Flight Instruments – Set",
             "Belts (Empty Seats Too) => Belts – Fastened (All Seats)",
-            "Controls => Controls – Free",
+            "Controls => Controls – Free, Correct",
             "Doors => Doors – Latched",
-            "Departure Briefing => Departure Briefing – Done",
-            "Lights => Lights – On",
-            "Transponder => Transponder – Alt"
+            "Transponder => Transponder – Alt",
+            "Departure Briefing => Departure Briefing – Aloud",
+            "Emergency Briefing => Emergency Briefing – Aloud",
+            "Lights => Lights – On"
           ]
         },
         "TAKEOFF": {
           "from": "Normal Takeoff",
-          "color": "orange",
+          "color": "green",
           "lines": [
             "Flaps => Flaps – Up",
             "Throttle => Throttle – Full Open",
@@ -214,7 +216,7 @@
         },
         "SHORT / SOFT TAKEOFF": {
           "from": "Short Field Takeoff",
-          "color": "yellow",
+          "color": "green",
           "lines": [
             "Flaps~1 => Flaps – 25°",
             "Brakes => Brakes – Hold",
@@ -226,7 +228,7 @@
         },
         "CLIMB": {
           "from": "Climb",
-          "color": "orange",
+          "color": "green",
           "lines": [
             "Best Rate (Vy) => Best Rate (Vy) – 79 KIAS",
             "Best Angle (Vx) => Best Angle (Vx) – 63 KIAS",
@@ -236,7 +238,7 @@
         },
         "CRUISE": {
           "from": "Cruise",
-          "color": "purple",
+          "color": "yellow",
           "lines": [
             "Power => Power – Set Per Table",
             "Mixture~1 => Mixture – Full Rich >75% Pwr",
@@ -246,7 +248,7 @@
         },
         "DESCENT": {
           "from": "Descent",
-          "color": "purple",
+          "color": "yellow",
           "lines": [
             "Throttle => Throttle – 2500 RPM",
             "Airspeed => Airspeed – 126 KIAS Max",
@@ -257,7 +259,7 @@
         },
         "BEFORE LANDING": {
           "from": "Before Landing",
-          "color": "red",
+          "color": "yellow",
           "lines": [
             "Electric Fuel Pump => Electric Fuel Pump – On",
             "Carburetor Heat => Carb Heat – As Required",
@@ -269,7 +271,7 @@
         },
         "LANDING": {
           "from": "Normal Landing",
-          "color": "red",
+          "color": "yellow",
           "lines": [
             "Flaps => Flaps – Set (103 KIAS Max)",
             "Trim => Trim – 70 KIAS",
@@ -287,7 +289,7 @@
         },
         "AFTER LANDING": {
           "from": "After Landing",
-          "color": "green",
+          "color": "blue",
           "lines": [
             "Flaps => Flaps – Up",
             "Electric Fuel Pump => Electric Fuel Pump – Off",
@@ -298,7 +300,7 @@
         },
         "SECURING": {
           "from": "Securing Airplane",
-          "color": "green",
+          "color": "blue",
           "lines": [
             "Electric Fuel Pump => Elec. Fuel Pump – Off",
             "ELT => ELT – Verify Silent (121.5)",
@@ -307,7 +309,7 @@
             "FPI: Keys => FPI: Keys – On Dash",
             "FPI: Tach => FPI: Tach – Record",
             "Master Switch => Master – Off",
-            "Control Lock => Control Lock – Belt (POH)",
+            "Control Lock => Control Lock – Strap",
             "Oil Level => Oil Level – Check, 2 Qt Spare"
           ]
         },
@@ -393,7 +395,7 @@
         },
         "SPIN": {
           "from": "Spin Recovery",
-          "color": "orange",
+          "color": "red",
           "lines": [
             "*Throttle => Throttle – Idle",
             "*Ailerons => Ailerons – Neutral",
@@ -405,7 +407,7 @@
         },
         "GO AROUND": {
           "from": "Go Around",
-          "color": "red",
+          "color": "yellow",
           "lines": [
             "Throttle => Throttle – Full Open",
             "Carburetor Heat => Carburetor Heat – Off",
@@ -416,7 +418,7 @@
         },
         "CARB ICE": {
           "from": "Carburetor Icing",
-          "color": "orange",
+          "color": "blue",
           "lines": [
             "Carburetor Heat => Carburetor Heat – Full on",
             "Mixture => Mixture – Adjust for Smooth"
@@ -424,7 +426,7 @@
         },
         "FLOODED START": {
           "from": "Start (Flooded)",
-          "color": "orange",
+          "color": "blue",
           "lines": [
             "Throttle => Throttle – Full Open",
             "Master Switch => Master Switch – On",
@@ -472,6 +474,15 @@
             "!Oil: add 1 qt at 5, 2 qt in baggage",
             "!Limits: 2700 RPM, oil 25-100 psi, oil temp 245°F",
             "!Tires: nose 30 psi, mains 24 psi"
+          ]
+        },
+        "ELECTRIC TRIM RUNAWAY": {
+          "from": "Electric Trim Runaway",
+          "color": "red",
+          "lines": [
+            "*Control Wheel => Control Wheel – Hold Firmly",
+            "*Pitch Trim Switch => Pitch Trim – Off",
+            "Trim => Trim – Reset Manually"
           ]
         }
       }
